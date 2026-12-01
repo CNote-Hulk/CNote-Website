@@ -244,11 +244,15 @@ from the old AI Analyzer project were copied over and checked by totals and by a
 
 ## Următorii pași (Next)
 
+**CNote Play works (confirmed 2026-12-01):** 7 real sessions (Nov 26-27), 35 matches, 37 events in Supabase; `/api/play/hall` shows MK Armageddon (AndreiHulk07, Gigi).
+
 ### Tema „Notebook” — mockup pe pagina Acasă (2026-11-25)
 
 Andrei a generat cu GPT 3 machete (Acasă, Evoluție, PS1) într-un stil caiet: hârtie crem liniată, chenare cusute, spirală, butoane maro. Primul pas: mockup pe pagina reală Acasă — `/html/pages/home-notebook.html` (copie a home.html) + `css/themes/notebook.css`. Un artifact standalone făcut înainte a fost respins („nu arată nici măcar ca site-ul”) — mockup-urile se fac pe paginile reale ale site-ului. Verificat vizual pe tabletă prin ADB wireless (`adb connect <ip:port>` dat de Andrei → `am start -a android.intent.action.VIEW -d <url>` + `adb exec-out screencap -p`); Chromium headless din Playwright nu merge în proot (procesul GPU moare). După 3 runde de corecturi (biroul acoperit de fundalul crem al `.dashboard-shell` din tema light, titluri serif moștenite de la h2, chip de nivel dublat, cutie albă la Quick Start) pagina e aproape de macheta GPT. Pe tableta lui Andrei iconițele apar ca linii subțiri pentru că are „Pixel art” oprit în Setări → Aspect. Dacă e aprobat: a treia temă „Notebook” în selectorul de teme (profile-dropdown.js + restore-script din toate cele ~112 HTML + profile.js), extinsă pagină cu pagină; apoi Evoluție (carte deschisă) și pagina consolei.
 
 ### Android app handoff - course parts + certificates (2026-10-28)
+
+**Done in the app (2026-10-29, Android commit `99bc383`; confirmed 2026-12-01):** steps 1-3 and 8. Still open on the app side: step 5 (`?upcoming=1`) and drawing the inline `<svg>` lesson diagrams.
 
 Nothing breaks if the app stays as it is (Gson ignores unknown JSON fields; every old field is unchanged). To give the app the same certificates as the website, in the Android repo (`E:\Console-Notebook`, see its CLAUDE.md for the rules):
 
