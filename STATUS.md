@@ -244,6 +244,9 @@ from the old AI Analyzer project were copied over and checked by totals and by a
 
 ## Următorii pași (Next)
 
+**Discord server (2026-12-02):** "Console Notebook", English only, built through the `CNote` bot (token in `~/.config/cnote/discord-bot-token` on the tablet sandbox, never in a repo; setup scripts in `/root/Projects/CNote-Website/scripts/discord_*.py`). Categories CNOTE (welcome, announcements, introductions), RETRO GAMING (game-nights, hall-of-fame, Lobby voice), HARDWARE (repairs-and-diagnostics, ps2-modding, collections), MARKET (buy-sell, cnote-shop), GENERAL (off-topic, General voice); roles Admin, Moderator, Collector, Modder. Permanent invite https://discord.gg/HP7JYbarPU is `RETRO_DISCORD_URL` in `retro-hub.js` (and in the app). A `CNote Play` webhook exists on #game-nights; its URL is in `~/.config/cnote/discord-play-webhook` and is NOT wired into the backend yet. To post sessions/results there, add it as a Railway variable and call it from `routes/play.js`.
+**CNote Play: no "new session" form (2026-12-02, Andrei):** a session opens by itself when a game starts in the linked emulator (`POST /api/play/device/session`). My sessions = linking the emulator + the list. `POST /api/play/sessions` stays in the backend, unused by the UI.
+
 **CNote Play works (confirmed 2026-12-01):** 7 real sessions (Nov 26-27), 35 matches, 37 events in Supabase; `/api/play/hall` shows MK Armageddon (AndreiHulk07, Gigi).
 
 ### Tema „Notebook” — mockup pe pagina Acasă (2026-11-25)

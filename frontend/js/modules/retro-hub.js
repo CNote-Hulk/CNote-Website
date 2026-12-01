@@ -4,7 +4,9 @@
  * community.html#retro/…, rendered into #view-retro by renderRetro(tab, arg):
  *   live                 sessions playing right now (GET /api/play/live)
  *   hall                 Hall of Fame per game, from every session (GET /api/play/hall)
- *   mine                 my sessions, a new session, linking the emulator (GET /api/play/sessions, /api/devices)
+ *   mine                 my sessions, linking the emulator (GET /api/play/sessions, /api/devices). No "new
+ *                        session" form (2026-12-02): a session opens by itself when a game starts in the
+ *                        linked emulator (POST /api/play/device/session).
  *   session/<slug>       one session's scoreboard: matches + tonight's numbers, the fight now live
  *                        (GET /api/play/s/:slug every 4 s + socket.io 'live:now')
  *   link/<code>          the emulator's "Sign in with CNote" lands here and confirms the pairing
@@ -18,7 +20,7 @@ import { AuthModule } from './auth.js?v=20261005';
 import { I18nModule } from './i18n.js?v=20261127r';
 
 /** Set when the Discord server exists; no Discord button while empty. */
-export const RETRO_DISCORD_URL = '';
+export const RETRO_DISCORD_URL = 'https://discord.gg/HP7JYbarPU';
 
 const t = (key, vars) => {
     let s = I18nModule.t(key);
@@ -176,25 +178,11 @@ async function renderMine(body, linkCode) {
         body.innerHTML = empty(`${t('retro_login_needed')}<br><a class="hub-btn hub-btn--primary rh-gap" href="login.html">${t('retro_login')}</a>`, '🔒');
         return;
     }
-    const me = AuthModule.getCurrentUser();
     const [sessions, consoles] = await Promise.all([AuthModule._api('GET', '/play/sessions'), AuthModule._api('GET', '/devices')]);
     const list = (sessions && sessions.sessions) || [];
     const linked = (consoles && consoles.consoles) || [];
     body.innerHTML = `
         <div class="rh-two">
-            <form class="hub-detail-card rh-form" id="rh-new">
-                <h3 class="rh-h">${t('retro_new_session')}</h3>
-                <div class="hub-form-group"><label class="hub-form-label" for="rh-new-title">${t('retro_session_name')}</label>
-                    <input class="hub-form-input" id="rh-new-title" maxlength="80" placeholder="${esc(t('retro_session_ph'))}"></div>
-                <div class="hub-form-row">
-                    <div class="hub-form-group"><label class="hub-form-label" for="rh-new-p1">${t('retro_controller', { n: 1 })}</label>
-                        <input class="hub-form-input" id="rh-new-p1" maxlength="30" value="${esc((me && me.username) || '')}"></div>
-                    <div class="hub-form-group"><label class="hub-form-label" for="rh-new-p2">${t('retro_controller', { n: 2 })}</label>
-                        <input class="hub-form-input" id="rh-new-p2" maxlength="30"></div>
-                </div>
-                <button type="submit" class="hub-btn hub-btn--primary">${t('retro_start')}</button>
-                <p class="rh-note">${t('retro_start_note')}</p>
-            </form>
             <form class="hub-detail-card rh-form" id="rh-link">
                 <h3 class="rh-h">${t('retro_link_title')}</h3>
                 <p class="rh-note">${t('retro_link_help')}</p>
@@ -214,15 +202,6 @@ async function renderMine(body, linkCode) {
                 <span class="rh-card__meta">${day(s.created_at)} · ${t('retro_results_n', { n: s.events })}${s.open ? ` · <b>${t('retro_open')}</b>` : ''}</span></span></a>`).join('')}</div>`
         : empty(t('retro_mine_empty'), '📅')}`;
     fillIcons(body);
-    body.querySelector('#rh-new').addEventListener('submit', async (ev) => {
-        ev.preventDefault();
-        const res = await AuthModule._api('POST', '/play/sessions', {
-            title: body.querySelector('#rh-new-title').value,
-            p1_name: body.querySelector('#rh-new-p1').value,
-            p2_name: body.querySelector('#rh-new-p2').value,
-        });
-        if (res.success) location.hash = hash('session', res.session.slug);
-    });
     const link = async (code) => {
         const res = await AuthModule._api('POST', '/devices/pair/confirm', { user_code: code });
         body.querySelector('#rh-link-msg').textContent = res.success ? t('retro_linked') : t('retro_link_fail');
