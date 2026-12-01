@@ -222,7 +222,7 @@ descărcate, scripturi de o zi. **Nu** în `/tmp`, nu în scratchpad-ul sesiunii
 - **Commit ȘI push automat**, fără să întrebi (Andrei, 2026-08-21: „commit and push automatically
   at every project, no more asking").
 
-**Indexurile din vault (Andrei, 2026-12-01, după raportul zilnic):** când scrii jurnalul unei zile noi (`03 Jurnal/AAAA-LL-ZZ.md`), adaugă în același pas linia ei în `03 Jurnal/_Index.md` (cronologic, rezumat scurt); dacă ziua e deja listată, completeaz-o cu ce ai lucrat. Când un proiect devine terminat/complet sau trece pe pauză, schimbă în același pas și `status:` din frontmatter-ul notei, și secțiunea lui din `02 Proiecte/_Index.md` (Active → Complete / Pe pauză). Frontmatter-ul și `_Index`-ul trebuie să spună mereu același lucru.
+**Indexurile din vault (Andrei, 2026-12-01, după raportul zilnic):** când scrii jurnalul unei zile noi (`03 Jurnal/AAAA-LL-ZZ.md`), adaugă în același pas linia ei în `03 Jurnal/_Index.md` (cronologic, rezumat scurt); dacă ziua e deja listată, completeaz-o cu ce ai lucrat. Când un proiect devine terminat/complet sau trece pe pauză, schimbă în același pas și `status:` din frontmatter-ul notei (`complet` pentru terminat — verificatorul nu acceptă `terminat` —, `pauza` pentru pe pauză), și secțiunea lui din `02 Proiecte/_Index.md` (Active → Complete / Pe pauză). Frontmatter-ul și `_Index`-ul trebuie să spună mereu același lucru.
 
 ### Push din sandbox-ul Termux/proot
 
