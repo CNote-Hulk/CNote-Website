@@ -49,6 +49,7 @@ const express = require('express');
 const crypto = require('crypto');
 const pool = require('../db');
 const { authRequired } = require('../middleware/auth');
+const discordPlay = require('../services/discordPlay');
 
 const router = express.Router();
 
@@ -225,6 +226,21 @@ function buildBoards(events) {
     };
 }
 
+/* ── Discord #game-nights (services/discordPlay.js) ── */
+
+/** Post the night's summary for a session that just ended (no-op without the webhook / results). */
+async function postSessionSummary(session) {
+    if (!process.env.DISCORD_PLAY_WEBHOOK || !session) return;
+    try {
+        const ev = await pool.query(
+            `SELECT kind, p1_name, p2_name, data FROM play_events WHERE session_id = $1 ORDER BY occurred_at, id LIMIT 2000`, [session.id]
+        );
+        await discordPlay.sessionEnded({ title: session.title, slug: session.slug, total: ev.rows.length, boards: buildBoards(ev.rows) });
+    } catch (err) {
+        console.error('[play] discord summary:', err.message);
+    }
+}
+
 /* ── owner: sessions ─────────────────────── */
 
 router.post('/sessions', authRequired, async (req, res) => {
@@ -282,6 +298,7 @@ router.patch('/sessions/:id', authRequired, async (req, res) => {
             `UPDATE play_sessions SET ${sets.join(', ')} WHERE id = $1 AND user_id = $2 RETURNING *`, vals
         );
         if (!rows.length) return res.status(404).json({ success: false, error: 'Not found' });
+        if (b.end === true) void postSessionSummary(rows[0]);
         return res.json({ success: true, session: publicSession(rows[0]) });
     } catch (err) {
         console.error('[play] patch:', err.message);
@@ -384,6 +401,8 @@ router.post('/device/session', deviceAuth, async (req, res) => {
             row = rows[0] || null;
         }
         if (!row) return res.status(503).json({ success: false, error: 'Try again', retryable: true });
+        if (cur) void postSessionSummary(cur);
+        void discordPlay.sessionStarted({ host: (user.rows[0] && user.rows[0].username) || 'Someone', game, slug: row.slug });
         return res.json({ success: true, session: publicSession(row) });
     } catch (err) {
         console.error('[play] device session:', err.message);
@@ -396,6 +415,7 @@ router.post('/device/events', deviceAuth, async (req, res) => {
     if (!list.length) return res.status(400).json({ success: false, error: 'events required' });
     const accepted = [];
     const rejected = [];
+    const fresh = [];      // newly stored results, for Discord
     const now = Date.now();
     try {
         for (const raw of list) {
@@ -416,15 +436,30 @@ router.post('/device/events', deviceAuth, async (req, res) => {
                          WHERE user_id = $1 AND created_at <= $8 AND (ended_at IS NULL OR ended_at > $8)
                          ORDER BY created_at DESC LIMIT 1) s ON TRUE
                  ON CONFLICT (user_id, client_id) DO NOTHING
-                 RETURNING id`,
+                 RETURNING id, session_id, kind, p1_name, p2_name, data, game, occurred_at`,
                 [req.device.user_id, req.device.id, clientId, cleanText(raw.serial, 20), cleanText(raw.game, 60),
                     kind, JSON.stringify(cleanData(kind, raw.data)), occurred]
             );
             // Already stored (a retry after a lost response) counts as accepted too.
             accepted.push(clientId);
-            void rows;
+            if (rows[0]) fresh.push(rows[0]);
         }
-        return res.json({ success: true, accepted, rejected });
+        res.json({ success: true, accepted, rejected });
+        // Only live results go to Discord: a queue the emulator replays after being offline for
+        // hours would flood the channel with old matches.
+        const recent = fresh.filter((e) => e.session_id && now - new Date(e.occurred_at).getTime() < 15 * 60 * 1000);
+        if (recent.length && process.env.DISCORD_PLAY_WEBHOOK) {
+            try {
+                const ids = [...new Set(recent.map((e) => e.session_id))];
+                const slugs = await pool.query(`SELECT id, slug, ended_at FROM play_sessions WHERE id = ANY($1::int[])`, [ids]);
+                const open = new Map(slugs.rows.filter((x) => !x.ended_at).map((x) => [x.id, x.slug]));
+                const items = recent.filter((e) => open.has(e.session_id)).map((e) => ({ ...e, slug: open.get(e.session_id) }));
+                if (items.length) void discordPlay.results(items);
+            } catch (err) {
+                console.error('[play] discord results:', err.message);
+            }
+        }
+        return undefined;
     } catch (err) {
         console.error('[play] events:', err.message);
         return res.status(503).json({ success: false, error: 'Database unavailable', retryable: true, accepted });

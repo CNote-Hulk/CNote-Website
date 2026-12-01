@@ -146,14 +146,17 @@ async function renderLive(body) {
 
 /* ── hall of fame ─────────────────────────── */
 
+/** A leaderboard: tracked caps title over a hairline, the place as a serif numeral, the value
+ *  right-aligned. [fmt] returns HTML (already escaped). */
 function board(title, list, fmt) {
     if (!list || !list.length) return '';
-    return `<div class="rh-board"><h4>${title}</h4><ol>${list.map((r, i) =>
-        `<li><span class="rh-board__rank">${medal(i)}</span><span class="rh-board__name">${esc(r.name)}</span><span class="rh-board__val">${fmt(r)}</span></li>`).join('')}</ol></div>`;
+    return `<div class="rh-board"><h4 class="rh-label">${title}</h4><ol>${list.map((r, i) =>
+        `<li${i === 0 ? ' class="rh-board__first"' : ''}><span class="rh-board__rank">${i + 1}</span><span class="rh-board__name">${esc(r.name)}</span><span class="rh-board__val">${fmt(r)}</span></li>`).join('')}</ol></div>`;
 }
 
-const wl = (r) => t('retro_wl', { w: r.wins, l: r.losses });
-const arcadeVal = (r) => (r.cleared ? t('retro_cleared') : t('retro_fight_of', { n: r.reached, m: 8 })) + (r.char ? ` · ${esc(r.char)}` : '');
+/** Wins and losses as numbers with small letters: 1<small>W</small> 0<small>L</small>. */
+const wl = (r) => `<span class="rh-wl"><b>${r.wins}</b><small>W</small> <b>${r.losses}</b><small>L</small></span>`;
+const arcadeVal = (r) => (r.cleared ? `🏆 ${t('retro_cleared')}` : `<span class="rh-wl">${t('retro_fight_of', { n: `<b>${r.reached}</b>`, m: 8 })}</span>`) + (r.char ? ` <small class="rh-char">${esc(r.char)}</small>` : '');
 
 async function renderHall(body) {
     const res = await AuthModule._api('GET', '/play/hall');
@@ -213,32 +216,38 @@ async function renderMine(body, linkCode) {
 
 /* ── one session: the scoreboard ──────────── */
 
+/** One finished match as a line on the score sheet (ruled paper): time in the margin, the two
+ *  sides with their fighters, the score in the middle; the winner in ink, the loser faded. */
 function matchRow(e) {
     const d = e.data || {};
     const n1 = e.p1_name || 'P1';
     const n2 = d.vs_cpu ? 'CPU' : (e.p2_name || 'P2');
     const time = `<span class="rh-m__time">${when(e.occurred_at)}</span>`;
-    const ch = (c) => (c ? `<small>${esc(c)}</small>` : '');
+    const side = (name, ch, win, right) => `<span class="rh-m__p${right ? ' rh-m__p--r' : ''}${win ? ' win' : ''}">`
+        + `<b>${esc(name)}</b>${ch ? `<small>${esc(ch)}</small>` : ''}</span>`;
     if ((e.kind === 'fight' || e.kind === 'race') && d.winner) {
-        const sc = Array.isArray(d.rounds) ? `${d.rounds[0]}–${d.rounds[1]}` : '🏁';
-        return `<li class="rh-m">${time}<span class="rh-m__p${d.winner === 1 ? ' win' : ''}">${esc(n1)}${ch(d.p1_char)}</span>
-            <span class="rh-m__s">${sc}</span><span class="rh-m__p rh-m__p--r${d.winner === 2 ? ' win' : ''}">${esc(n2)}${ch(d.p2_char)}</span></li>`;
+        const sc = Array.isArray(d.rounds) ? `${d.rounds[0]}<i>–</i>${d.rounds[1]}` : '🏁';
+        return `<li class="rh-m">${time}${side(n1, d.p1_char, d.winner === 1)}<span class="rh-m__s">${sc}</span>${side(n2, d.p2_char, d.winner === 2, true)}</li>`;
     }
     if (e.kind === 'arcade_run') {
         const who = (d.player === 2 ? e.p2_name : e.p1_name) || 'P1';
-        return `<li class="rh-m">${time}<span class="rh-m__p win">${esc(who)}${ch(d.char)}</span>
-            <span class="rh-m__s">${d.cleared ? '🏆' : `${d.reached}/8`}</span><span class="rh-m__p rh-m__p--r">${d.cleared ? t('retro_arcade_cleared') : 'Arcade'}</span></li>`;
+        return `<li class="rh-m">${time}${side(who, d.char, true)}<span class="rh-m__s">${d.cleared ? '🏆' : `${d.reached}<i>/</i>8`}</span>`
+            + `<span class="rh-m__p rh-m__p--r"><b>${d.cleared ? t('retro_arcade_cleared') : 'Arcade'}</b></span></li>`;
     }
     if (e.kind === 'race' && d.position) {
-        return `<li class="rh-m">${time}<span class="rh-m__p">${esc(n1)}</span><span class="rh-m__s">#${d.position}</span><span class="rh-m__p rh-m__p--r">${t('retro_race')}</span></li>`;
+        return `<li class="rh-m">${time}${side(n1, '', false)}<span class="rh-m__s">#${d.position}</span><span class="rh-m__p rh-m__p--r"><b>${t('retro_race')}</b></span></li>`;
     }
     return '';
 }
 
 function fighterHtml(k) {
     return `<div class="rh-fighter rh-fighter--p${k}">
-        <div class="rh-fighter__head"><span class="rh-tag">P${k}</span> <b id="rh-n${k}"></b> <span class="rh-char" id="rh-c${k}"></span></div>
-        <div class="rh-bar"><i id="rh-h${k}"></i></div><div class="rh-pips" id="rh-r${k}"></div></div>`;
+        <span class="rh-fighter__tag">P${k}</span>
+        <b class="rh-fighter__name" id="rh-n${k}"></b>
+        <span class="rh-fighter__char" id="rh-c${k}"></span>
+        <div class="rh-bar"><i id="rh-h${k}"></i></div>
+        <div class="rh-pips" id="rh-r${k}"></div>
+    </div>`;
 }
 
 async function renderSession(body, slug) {
@@ -250,42 +259,44 @@ async function renderSession(body, slug) {
 
     body.innerHTML = `
         <div class="rh-session">
-            <div class="hub-detail-card rh-top">
-                <span id="rh-icon-slot">${icon('', true)}</span>
-                <span class="rh-top__text"><span class="rh-top__title" id="rh-title"></span>
-                    <span class="rh-card__meta"><span class="rh-live" id="rh-live"><span class="rh-dot"></span> <span id="rh-live-text"></span></span> · <span id="rh-sub"></span></span>
-                    <span class="rh-card__presence" id="rh-presence" hidden></span></span>
-                <span class="rh-ach" id="rh-ach" hidden></span>
-            </div>
-            <div class="rh-owner" id="rh-owner" hidden>
-                <button type="button" class="hub-btn hub-btn--secondary hub-btn--sm" id="rh-swap">${t('retro_swap')}</button>
-                <button type="button" class="hub-btn hub-btn--secondary hub-btn--sm" id="rh-rename">${t('retro_players_btn')}</button>
-                <button type="button" class="hub-btn hub-btn--secondary hub-btn--sm" id="rh-share">${t('retro_share')}</button>
-                <button type="button" class="hub-btn hub-btn--danger hub-btn--sm" id="rh-end">${t('retro_end')}</button>
-            </div>
-            <div class="rh-stats">
-                <div class="hub-detail-card rh-stat"><b id="rh-st-matches">0</b><span>${t('retro_stat_matches')}</span></div>
-                <div class="hub-detail-card rh-stat"><b id="rh-st-leader">—</b><span>${t('retro_stat_leader')}</span></div>
-                <div class="hub-detail-card rh-stat"><b id="rh-st-arcade">—</b><span>${t('retro_stat_arcade')}</span></div>
-                <div class="hub-detail-card rh-stat"><b id="rh-st-players">0</b><span>${t('retro_stat_players')}</span></div>
+            <section class="rh-stage rh-stage--idle" id="rh-stage" aria-live="polite">
+                <img class="rh-stage__frame" id="rh-frame" alt="" hidden>
+                <div class="rh-stage__top">
+                    <span id="rh-icon-slot">${icon('', true)}</span>
+                    <div class="rh-stage__head">
+                        <span class="rh-label"><span class="rh-live" id="rh-live"><span class="rh-dot"></span> <span id="rh-live-text"></span></span> · <span id="rh-sub"></span></span>
+                        <h2 class="rh-stage__title" id="rh-title"></h2>
+                        <span class="rh-stage__presence" id="rh-presence" hidden></span>
+                    </div>
+                    <span class="rh-ach" id="rh-ach" hidden></span>
+                </div>
+                <div class="rh-vsrow">
+                    ${fighterHtml(1)}
+                    <div class="rh-vs"><span class="rh-vs__big">VS</span><span class="rh-vs__phase" id="rh-phase"></span></div>
+                    ${fighterHtml(2)}
+                </div>
+                <div class="rh-ladder" id="rh-ladder" hidden></div>
+                <div class="rh-owner" id="rh-owner" hidden>
+                    <button type="button" class="rh-pill" id="rh-swap">${t('retro_swap')}</button>
+                    <button type="button" class="rh-pill" id="rh-rename">${t('retro_players_btn')}</button>
+                    <button type="button" class="rh-pill" id="rh-share">${t('retro_share')}</button>
+                    <button type="button" class="rh-pill rh-pill--end" id="rh-end">${t('retro_end')}</button>
+                </div>
+            </section>
+            <div class="rh-strip">
+                <div class="rh-strip__cell"><b id="rh-st-matches">0</b><span class="rh-label">${t('retro_stat_matches')}</span></div>
+                <div class="rh-strip__cell"><b id="rh-st-leader">—</b><span class="rh-label">${t('retro_stat_leader')}</span></div>
+                <div class="rh-strip__cell"><b id="rh-st-arcade">—</b><span class="rh-label">${t('retro_stat_arcade')}</span></div>
+                <div class="rh-strip__cell"><b id="rh-st-players">0</b><span class="rh-label">${t('retro_stat_players')}</span></div>
             </div>
             <div class="rh-grid">
-                <section class="hub-detail-card rh-col">
-                    <h3 class="rh-h">${t('retro_matches')}</h3>
+                <section class="rh-sheet">
+                    <span class="rh-sheet__eyebrow">${t('retro_heading')}</span>
+                    <h3 class="rh-sheet__title">${t('retro_matches')}</h3>
                     <ol class="rh-matches" id="rh-matches"></ol>
-                    <div id="rh-no-matches" hidden>${empty(t('retro_no_matches'))}</div>
-                    <div class="rh-boards" id="rh-boards"></div>
+                    <p class="rh-sheet__empty" id="rh-no-matches" hidden>${t('retro_no_matches')}</p>
                 </section>
-                <section class="hub-detail-card rh-col rh-now" aria-live="polite">
-                    <h3 class="rh-h">${t('retro_now')}</h3>
-                    <div class="rh-fight" id="rh-fight" hidden>
-                        ${fighterHtml(1)}
-                        <div class="rh-vs" id="rh-phase">VS</div>
-                        ${fighterHtml(2)}
-                        <div class="rh-ladder" id="rh-ladder" hidden></div>
-                    </div>
-                    <div id="rh-idle">${empty(t('retro_waiting'), '🕹️')}</div>
-                </section>
+                <section class="hub-detail-card rh-boards rh-boards--col" id="rh-boards"></section>
             </div>
         </div>`;
     const $ = (id) => body.querySelector('#' + id);
@@ -310,18 +321,24 @@ async function renderSession(body, slug) {
         }
         const leader = b.versus[0] || b.races[0] || b.vs_cpu[0];
         $('rh-st-matches').textContent = res.total_events;
-        $('rh-st-leader').textContent = leader ? `${leader.name} · ${wl(leader)}` : '—';
-        $('rh-st-arcade').textContent = b.arcade[0] ? `${b.arcade[0].name} · ${b.arcade[0].cleared ? '🏆' : b.arcade[0].reached + '/8'}` : '—';
+        $('rh-st-leader').innerHTML = leader ? `${esc(leader.name)}<small>${wl(leader)}</small>` : '—';
+        $('rh-st-arcade').innerHTML = b.arcade[0] ? `${esc(b.arcade[0].name)}<small>${b.arcade[0].cleared ? '🏆' : `<span class="rh-wl"><b>${b.arcade[0].reached}</b>/8</span>`}</small>` : '—';
         $('rh-st-players').textContent = names.size;
-        $('rh-boards').innerHTML = board(t('retro_board_versus'), b.versus, wl) + board(t('retro_board_arcade'), b.arcade, arcadeVal)
+        const boards = board(t('retro_board_versus'), b.versus, wl) + board(t('retro_board_arcade'), b.arcade, arcadeVal)
             + board(t('retro_board_races'), b.races, wl) + board(t('retro_board_cpu'), b.vs_cpu, wl);
+        $('rh-boards').innerHTML = boards;
+        $('rh-boards').hidden = !boards;
     };
 
     const fight = (f) => {
         const has = f && (f.h1 != null || f.h2 != null || f.place != null);
-        $('rh-fight').hidden = !has;
-        $('rh-idle').hidden = !!has;
-        if (!has) return;
+        $('rh-stage').classList.toggle('rh-stage--idle', !has);
+        if (!has) {
+            for (const k of [1, 2]) { $('rh-h' + k).style.width = '100%'; $('rh-h' + k).classList.remove('low'); $('rh-c' + k).textContent = ''; $('rh-r' + k).innerHTML = pips(0); }
+            $('rh-phase').textContent = t('retro_waiting');
+            $('rh-ladder').hidden = true;
+            return;
+        }
         fightSeen = Date.now();
         for (const k of [1, 2]) {
             const h = f['h' + k];
@@ -369,7 +386,17 @@ async function renderSession(body, slug) {
         if (res.now && iconSerial === null) now(res.now);
         return true;
     };
+    fight(null);
     if (!(await load())) return;
+
+    const frame = () => {
+        if (!session || !session.open) return;
+        const next = new Image();
+        next.onload = () => { const img = $('rh-frame'); img.src = next.src; img.hidden = false; };
+        next.onerror = () => { $('rh-frame').hidden = true; };
+        next.src = `/api/play/s/${encodeURIComponent(slug)}/frame?t=${Date.now()}`;
+    };
+    frame();
 
     const patch = async (change) => {
         const res = await AuthModule._api('PATCH', `/play/sessions/${session.id}`, change);
@@ -391,6 +418,7 @@ async function renderSession(body, slug) {
     if (session && session.open) {
         listen((s) => s.emit('live:watch', slug), [['live:now', now]]);
         every(4000, load);
+        every(4000, frame);
         every(5000, () => { if (fightSeen && Date.now() - fightSeen > 15000) { fightSeen = 0; fight(null); } });
     }
 }
