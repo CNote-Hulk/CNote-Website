@@ -140,7 +140,7 @@ Varianta „are vreun LF simplu?" dă alarmă falsă la **fiecare** fișier mixt
 
 ---
 
-## Reguli comune — identice în toate proiectele (actualizat 2026-10-13)
+## Reguli comune — identice în toate proiectele (actualizat 2026-12-01)
 
 Blocul ăsta e **același text** în `CLAUDE.md`-ul fiecărui proiect (CNote-Application,
 CNote-PS2-ModdingTool, CNote-Website, Mali-Driver-Patch, Mind-Tree-Application, VSCode-S11,
@@ -176,6 +176,17 @@ la a doua verificare, cu `find | sort` + `comm -23`.
 Când recuperezi sau migrezi date: **confirmă cu două metode independente** înainte să ștergi sau să
 suprascrii, și ține backup-urile până confirmă Andrei că e bine.
 
+### Mind-Tree-Vault e în `Documents`, pe sdcard (Andrei, 2026-12-01)
+
+Andrei: „MIND TREE ESTE IN DOCUMENTS IN SDCARD”. Pe tabletă, vaultul se citește și se editează
+**doar** în `/mnt/sdcard/Documents/Mind-Tree-Vault`. Nu se clonează în altă parte: nici în
+`/root/Projects/`, nici în scratchpad, nici în `/tmp`. Pe 2026-12-01 a fost clonat greșit în
+`/root/Projects/Mind-Tree-Vault/`, deși copia era deja în Documents.
+
+Fluxul, totul în copia din Documents: `fsck` (vezi regula de mai jos) → `git pull --ff-only` →
+editare → commit → push. GitHub API e doar rezerva, când copia din Documents nu e accesibilă
+(de ex. o sesiune pe alt calculator); nici atunci nu faci o clonă nouă.
+
 ### Mind-Tree-Vault: verifică integritatea înainte de push/pull
 
 Vaultul are o copie locală la `/mnt/sdcard/Documents/Mind-Tree-Vault`, pe FUSE. Pe 2026-10-13 baza
@@ -190,8 +201,8 @@ ar fi șters muncă necomisă.
   clonă curată din GitHub → comparație fișier cu fișier (vezi regula de mai sus) → reaplici doar
   diferențele reale de conținut → push.
 - **GitHub e sursa de adevăr** pentru vault, nu copia de pe tabletă.
-- Actualizarea Jurnalului și a notelor de proiect **prin GitHub API** nu are problema asta și
-  rămâne varianta implicită.
+- Jurnalul și notele de proiect se editează în copia din `Documents` (regula de mai sus), după
+  `fsck`. **GitHub API** e doar rezerva, când copia aceea nu e accesibilă.
 
 ### Unde se lucrează pe tabletă: `/root/Projects/` (Andrei, 2026-11-26)
 
