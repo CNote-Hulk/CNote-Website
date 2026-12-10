@@ -311,7 +311,7 @@
                     <div class="settings-row">
                         <div class="settings-row__meta">
                             <div class="settings-row__title" data-i18n="settings_consoles_title">Collection</div>
-                            <div class="settings-row__desc" data-i18n="settings_consoles_desc">Your collection is edited in the CNote app: Personal → Collection. It shows on your profile.</div>
+                            <div class="settings-row__desc" data-i18n="settings_consoles_desc">Your collection is edited in the CNote app: Personal → Collection. Each console page shows it in My Space, as a notebook.</div>
                         </div>
                     </div>
 
@@ -337,34 +337,36 @@
                             <div class="settings-row__desc" data-i18n="settings_social_desc">Add your social media profiles.</div>
                         </div>
                         <div class="settings-row__body">
+                            <!-- (2026-12-10) ids cn-sl-*, not social-youtube/social-instagram: browser content blockers (social-widget
+                                 lists) hid those two inputs on desktop. -->
                             <div class="social-links-grid">
                                 <div class="auth-field">
-                                    <label for="social-discord">
+                                    <label for="cn-sl-dc">
                                         <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" data-px="52"><path d="M9 21H5v-2h4v2Zm10 0h-4v-2h4v2ZM5 19H3v-2h2v2Zm12-2h-2v2h-2v-2h-2v2H9v-2H7v-2h10v2Zm4 2h-2v-2h2v2ZM3 17H1V7h2v10Zm20 0h-2V7h2v10Zm-12-4H8v-3h3v3Zm5 0h-3v-3h3v3ZM5 7H3V5h2v2Zm10 0H9V5h6v2Zm6 0h-2V5h2v2ZM9 5H5V3h4v2Zm10 0h-4V3h4v2Z"/></svg>
                                         <span data-i18n="settings_social_discord">Discord</span>
                                     </label>
-                                    <input type="text" id="social-discord" placeholder="username#1234" maxlength="100" data-i18n="settings_social_discord_placeholder" data-i18n-attr="placeholder">
+                                    <input type="text" id="cn-sl-dc" placeholder="username#1234" maxlength="100" data-i18n="settings_social_discord_placeholder" data-i18n-attr="placeholder">
                                 </div>
                                 <div class="auth-field">
-                                    <label for="social-twitter">
+                                    <label for="cn-sl-tw">
                                         <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" data-px="53"><path d="M6 20H4v-2h2v2Zm14-2h2v2h-6v-2h2v-2h2v2ZM8 18H6v-2h2v2Zm8 0h-2v-2h2v2Zm-6-2H8v-2h2v2Zm4 0h-2v-2h2v2Zm4 0h-2v-2h2v2Zm-6-2h-2v-2h2v2Zm4 0h-2v-2h2v2Zm-6-2H8v-2h2v2Zm4 0h-2v-2h2v2Zm-6-2H6V8h2v2Zm4 0h-2V8h2v2Zm4 0h-2V8h2v2ZM8 6H6v2H4V6H2V4h6v2Zm2 2H8V6h2v2Zm8 0h-2V6h2v2Zm2-2h-2V4h2v2Z"/></svg>
                                         <span data-i18n="settings_social_twitter">X (Twitter)</span>
                                     </label>
-                                    <input type="text" id="social-twitter" placeholder="@username" maxlength="100" data-i18n="settings_social_twitter_placeholder" data-i18n-attr="placeholder">
+                                    <input type="text" id="cn-sl-tw" placeholder="@username" maxlength="100" data-i18n="settings_social_twitter_placeholder" data-i18n-attr="placeholder">
                                 </div>
                                 <div class="auth-field">
-                                    <label for="social-youtube">
+                                    <label for="cn-sl-yt">
                                         <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" data-px="54"><path d="M20 20H4v-2h16v2ZM4 18H2V6h2v12Zm18 0h-2V6h2v12ZM12 9h-2v6h2v2H8V7h4v2Zm3 6h-3v-2h3v2Zm2-2h-2v-2h2v2Zm-2-2h-3V9h3v2Zm5-5H4V4h16v2Z"/></svg>
                                         <span data-i18n="settings_social_youtube">YouTube</span>
                                     </label>
-                                    <input type="text" id="social-youtube" placeholder="Channel URL" maxlength="200" data-i18n="settings_social_youtube_placeholder" data-i18n-attr="placeholder">
+                                    <input type="text" id="cn-sl-yt" placeholder="Channel URL" maxlength="200" data-i18n="settings_social_youtube_placeholder" data-i18n-attr="placeholder">
                                 </div>
                                 <div class="auth-field">
-                                    <label for="social-instagram">
+                                    <label for="cn-sl-ig">
                                         <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" data-px="55"><path d="M18 22H6v-2h12v2ZM6 20H4v-2h2v2Zm14 0h-2v-2h2v2ZM4 18H2V6h2v12Zm18 0h-2V6h2v12Zm-8-2h-4v-2h4v2Zm-4-2H8v-4h2v4Zm6 0h-2v-4h2v4Zm-2-4h-4V8h4v2Zm4-2h-2V6h2v2ZM6 6H4V4h2v2Zm14 0h-2V4h2v2Zm-2-2H6V2h12v2Z"/></svg>
                                         <span data-i18n="settings_social_instagram">Instagram</span>
                                     </label>
-                                    <input type="text" id="social-instagram" placeholder="@username" maxlength="100" data-i18n="settings_social_instagram_placeholder" data-i18n-attr="placeholder">
+                                    <input type="text" id="cn-sl-ig" placeholder="@username" maxlength="100" data-i18n="settings_social_instagram_placeholder" data-i18n-attr="placeholder">
                                 </div>
                             </div>
                             <button type="button" class="auth-btn settings-row__btn" id="save-social-btn" data-i18n="settings_save_social">Save social links</button>
@@ -668,7 +670,7 @@
     <script src="../../js/data/city-name-overrides.js"></script>
     <script src="../../js/modules/gamification-data.js?v=2"></script>
     <script type="module" src="../../js/main.js?v=20261127u"></script>
-    <script type="module" src="../../js/pages/profile.js?v=20261210"></script>
+    <script type="module" src="../../js/pages/profile.js?v=20261210b"></script>
     <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
     <script src="../../js/fallback/search-profile.js"></script>
 

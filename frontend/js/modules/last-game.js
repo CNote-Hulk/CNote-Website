@@ -5,7 +5,7 @@
    (CNote Games writes it to the memory card, CNote Link reports it — routes/devices.js).
    null (nothing played, or stats hidden) leaves the pill hidden.
    ───────────────────────────────────────── */
-import { I18nModule } from './i18n.js?v=20261210';
+import { I18nModule } from './i18n.js?v=20261210b';
 
 const t = (key) => I18nModule.t(key);
 
