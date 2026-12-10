@@ -7,9 +7,9 @@ import { getConsoleById, getConsoleIdFromUrl, resolveImagePath, invalidateCache 
 import { MODEL_DIRECTORY_GROUPS } from '../data/console-models.js?v=20261127s';
 import { AchievementsModule } from '../modules/achievements.js';
 import { AuthModule } from '../modules/auth.js?v=20261005';
-import { I18nModule } from '../modules/i18n.js?v=20261210b';
+import { I18nModule } from '../modules/i18n.js?v=20261210c';
 import { API_BASE_URL } from '../config.js';
-import { MySpaceModule } from '../modules/my-space.js?v=20261126j';
+import { MySpaceModule } from '../modules/my-space.js?v=20261210';
 import { openImageViewer } from '../modules/image-viewer.js?v=20261126j';
 import { ConsoleArticlesModule } from '../modules/console-articles.js?v=20261126j';
 import { ConsoleShopModule } from '../modules/console-shop.js?v=20261126j';
@@ -1175,7 +1175,7 @@ async function init() {
     initFavoriteButton(consoleId);
     // Read-only here by design: the app is the only editor of My Space. Not awaited - it makes
     // two network calls and the page should not hold its first paint for someone else's shelf.
-    MySpaceModule.render(consoleId);
+    MySpaceModule.render(consoleId, currentConsole);
     // Not awaited either: the articles section appears below the specs once loaded,
     // the CNote stock block right under the hero.
     ConsoleArticlesModule.render(consoleId);
@@ -1213,7 +1213,7 @@ async function init() {
         initAdminEditButton();
         injectStructuredData(currentConsole, consoleId);
         loadRating(consoleId);
-        MySpaceModule.render(consoleId);
+        MySpaceModule.render(consoleId, currentConsole);
         ConsoleArticlesModule.render(consoleId);
         ConsoleShopModule.render(consoleId);
     });

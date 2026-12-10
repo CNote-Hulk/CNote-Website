@@ -13,8 +13,9 @@
  * single interpolated string becomes someone else's script.
  */
 import { API_BASE_URL } from '../config.js';
-import { I18nModule } from './i18n.js?v=20261210b';
+import { I18nModule } from './i18n.js?v=20261210c';
 import { openImageViewer } from './image-viewer.js?v=20261126j';
+import { notebookShelf } from './notebook.js?v=20261210';
 
 const t = (key, fallback) => {
     const value = I18nModule && typeof I18nModule.t === 'function' ? I18nModule.t(key) : null;
@@ -53,7 +54,7 @@ async function resolveViewer() {
     const profile = await getJson(`${API_BASE_URL}/users/${encodeURIComponent(username)}`);
     const user = profile && profile.user;
     if (!user) return null;
-    return { userId: user.id, name: user.nickname || user.username, own: false };
+    return { userId: user.id, name: user.nickname || user.username, username: user.username, own: false };
 }
 
 function section(titleText) {
@@ -195,7 +196,7 @@ function aboutSections() {
 }
 
 export const MySpaceModule = {
-    async render(consoleId) {
+    async render(consoleId, consoleInfo) {
         document.querySelectorAll('.myspace-section, .console-tabs').forEach(n => n.remove());
 
         const anchor = document.querySelector('.specs-section');
@@ -215,14 +216,19 @@ export const MySpaceModule = {
                 t('myspace_sign_in', 'Sign in to see your own space for this console.')));
         } else {
             const query = viewer.userId ? `?userId=${encodeURIComponent(viewer.userId)}` : '';
-            const [spaceRes, gamesRes] = await Promise.all([
+            // (2026-12-10) the collection too: its console rows are this page's notebooks
+            const [spaceRes, gamesRes, collectionRes] = await Promise.all([
                 getJson(`${API_BASE_URL}/my-space/${encodeURIComponent(consoleId)}${query}`),
                 getJson(`${API_BASE_URL}/games/${encodeURIComponent(consoleId)}/mine${query}`),
+                getJson(viewer.own ? `${API_BASE_URL}/collection`
+                    : `${API_BASE_URL}/collection/user/${encodeURIComponent(viewer.username)}`),
             ]);
             const space = spaceRes && spaceRes.success ? spaceRes : { modelCodes: [], photos: [] };
             const shelf = gamesRes && gamesRes.success ? gamesRes.games : [];
 
-            const parts = [badges(space), note(space.note), pills(space.modelCodes),
+            const notebooks = collectionRes && collectionRes.success
+                ? notebookShelf(collectionRes.items, consoleId, consoleInfo, viewer.own) : null;
+            const parts = [badges(space), notebooks, note(space.note), pills(space.modelCodes),
                            photos(space.photos), games(shelf)].filter(Boolean);
             if (!parts.length) {
                 container.appendChild(el('p', 'myspace-note', t('myspace_empty', 'Nothing here yet.')));
