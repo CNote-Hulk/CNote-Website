@@ -48,7 +48,6 @@ export function renderLastGame(box, lastGame) {
         const img = document.createElement('img');
         img.src = lastGame.cover_url;
         img.alt = '';
-        img.loading = 'lazy';
         img.onerror = () => { img.remove(); cover.textContent = '🕹️'; };
         cover.appendChild(img);
     } else {
