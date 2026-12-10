@@ -17,7 +17,7 @@
  * Backend: backend/routes/play.js. Texts: i18n keys retro_*.
  */
 import { AuthModule } from './auth.js?v=20261005';
-import { I18nModule } from './i18n.js?v=20261127r';
+import { I18nModule } from './i18n.js?v=20261210';
 
 /** Set when the Discord server exists; no Discord button while empty. */
 export const RETRO_DISCORD_URL = 'https://discord.gg/HP7JYbarPU';

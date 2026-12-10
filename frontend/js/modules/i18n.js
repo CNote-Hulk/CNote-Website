@@ -625,6 +625,7 @@ const MESSAGES = {
         // ── User Public Profile (user-profile.html) ──
         up_loading: 'Loading profile...',
         up_stats_title: 'Stats',
+        up_last_played: 'Last played',
         up_stat_courses: 'Course progress',
         up_stat_achievements: 'Achievements',
         up_stat_ratings: 'Ratings given',
@@ -2873,6 +2874,7 @@ const MESSAGES = {
         // ── Profil public utilizator (user-profile.html) ──
         up_loading: 'Se încarcă profilul...',
         up_stats_title: 'Statistici',
+        up_last_played: 'Ultimul joc',
         up_stat_courses: 'Progres cursuri',
         up_stat_achievements: 'Realizări',
         up_stat_ratings: 'Evaluări acordate',
@@ -5120,6 +5122,7 @@ const MESSAGES = {
         // ── Perfil público de usuario (user-profile.html) ──
         up_loading: 'Cargando perfil...',
         up_stats_title: 'Estadísticas',
+        up_last_played: 'Último juego',
         up_stat_courses: 'Progreso de cursos',
         up_stat_achievements: 'Logros',
         up_stat_ratings: 'Valoraciones dadas',
@@ -7367,6 +7370,7 @@ const MESSAGES = {
         // ── Profil public utilisateur (user-profile.html) ──
         up_loading: 'Chargement du profil...',
         up_stats_title: 'Statistiques',
+        up_last_played: 'Dernier jeu',
         up_stat_courses: 'Progression des cours',
         up_stat_achievements: 'Succès',
         up_stat_ratings: 'Notes attribuées',
@@ -9613,6 +9617,7 @@ const MESSAGES = {
         // ── Profilo pubblico utente (user-profile.html) ──
         up_loading: 'Caricamento profilo...',
         up_stats_title: 'Statistiche',
+        up_last_played: 'Ultimo gioco',
         up_stat_courses: 'Progressione corsi',
         up_stat_achievements: 'Traguardi',
         up_stat_ratings: 'Valutazioni date',
@@ -11860,6 +11865,7 @@ const MESSAGES = {
         chat_muted_notice: 'Du bist noch {hours}Std. stummgeschaltet — bis dahin kannst du keine Nachrichten senden.',
         up_loading: 'Profil wird geladen...',
         up_stats_title: 'Statistiken',
+        up_last_played: 'Zuletzt gespielt',
         up_stat_courses: 'Kursfortschritt',
         up_stat_achievements: 'Erfolge',
         up_stat_ratings: 'Abgegebene Bewertungen',

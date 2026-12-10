@@ -6,9 +6,10 @@
 import { AuthModule } from '/js/modules/auth.js?v=20261005';
 import { API_BASE_URL } from '/js/config.js';
 import { AchievementsModule } from '/js/modules/achievements.js';
-import { I18nModule } from '/js/modules/i18n.js?v=20261127u';
+import { I18nModule } from '/js/modules/i18n.js?v=20261210';
+import { renderLastGame } from '/js/modules/last-game.js?v=20261210';
 import { shareOrCopy } from '/js/utils/share.js';
-import { certT, certName, certDate } from '/js/modules/cert-i18n.js?v=20261127r';
+import { certT, certName, certDate } from '/js/modules/cert-i18n.js?v=20261210';
 import { confirmModal, promptModal } from '/js/utils/confirm-modal.js';
 import { NO_IMAGE_PLACEHOLDER } from '/js/utils/no-image-placeholder.js';
 
@@ -452,6 +453,9 @@ const t = key => I18nModule.t(key);
                         userLevelEl.hidden = true;
                     }
                 }
+
+                // Last game played on a linked console (null when stats are hidden)
+                renderLastGame(document.getElementById('user-last-game'), profile.last_game);
 
                 // Console lists
                 const consolesSection = document.getElementById('user-profile-consoles');

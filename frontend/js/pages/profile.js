@@ -8,7 +8,8 @@ import { AchievementsModule } from '../../js/modules/achievements.js';
 import { SearchModule } from '../../js/modules/search.js';
 import { API_BASE_URL } from '../../js/config.js';
 import { confirmModal, promptModal } from '../../js/utils/confirm-modal.js';
-import { I18nModule } from '../../js/modules/i18n.js?v=20261127u';
+import { I18nModule } from '../../js/modules/i18n.js?v=20261210';
+import { renderLastGame } from '../../js/modules/last-game.js?v=20261210';
 import { createDatePicker } from '../../js/utils/date-picker.js';
 import { openAvatarCropper } from '../../js/modules/avatar-cropper.js';
 // Same URL as main.js's import on purpose — one module instance, one shared on/off state.
@@ -148,6 +149,14 @@ function initSettings() {
     // Show admin tabs (sidebar + mobile dropdown) for admins
     if (user.role === 'admin') {
         document.querySelectorAll('.admin-only-tab').forEach(el => { el.hidden = false; });
+    }
+
+    // Last game played on one of my linked consoles (same field the public profile shows)
+    if (user.username) {
+        fetch(`${API_BASE_URL}/users/${encodeURIComponent(user.username)}`)
+            .then(r => r.json())
+            .then(d => renderLastGame(document.getElementById('profile-last-game'), d && d.user && d.user.last_game))
+            .catch(() => {});
     }
 
     const levelEl = document.getElementById('profile-level');

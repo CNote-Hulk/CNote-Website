@@ -108,6 +108,31 @@ router.get('/users/:username', async (req, res) => {
             'SELECT COUNT(*) AS count FROM friends WHERE user1_id = $1 OR user2_id = $1',
             [user.id]
         );
+        // (2026-12-10) Last game played on one of the user's linked consoles (CNote on the PS2
+        // memory card writes it, CNote Link reports it with the heartbeat — routes/devices.js).
+        // Shown with the stats, so show_stats = false hides it too.
+        let lastGame = null;
+        if (user.show_stats !== false) {
+            try {
+                const lg = await pool.query(
+                    `SELECT last_game_serial, last_game_title, last_game_at, platform, model, region, name
+                       FROM connected_consoles
+                      WHERE user_id = $1 AND token_hash IS NOT NULL AND last_game_serial <> ''
+                      ORDER BY last_game_at DESC NULLS LAST LIMIT 1`,
+                    [user.id]);
+                const r = lg.rows && lg.rows[0];
+                if (r) {
+                    lastGame = {
+                        serial: r.last_game_serial,
+                        title: r.last_game_title || '',
+                        played_at: r.last_game_at,
+                        console: { platform: r.platform || 'ps2', model: r.model || '', region: r.region || '', name: r.name || '' },
+                    };
+                }
+            } catch (e) {
+                console.error('User profile last game:', e.message); // the profile still loads
+            }
+        }
         res.json({
             success: true,
             user: {
@@ -137,7 +162,8 @@ router.get('/users/:username', async (req, res) => {
                 show_stats: user.show_stats !== false,
                 show_friends: user.show_friends !== false,
                 show_social_links: user.show_social_links !== false,
-                level: user.show_stats !== false ? getLevelFromXP(user.xp) : null
+                level: user.show_stats !== false ? getLevelFromXP(user.xp) : null,
+                last_game: lastGame
             }
         });
     } catch (err) {
