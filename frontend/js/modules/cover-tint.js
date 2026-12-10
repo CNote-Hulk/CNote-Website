@@ -26,7 +26,6 @@ function readableUrl(bg) {
     }
     return bg.url;
 }
-const K = 6; // colour groups
 
 function loadImage(url) {
     return new Promise((resolve, reject) => {
@@ -41,47 +40,62 @@ function loadImage(url) {
 
 const lum = ([r, g, b]) => 0.2126 * r + 0.7152 * g + 0.0722 * b;
 const sat = ([r, g, b]) => { const mx = Math.max(r, g, b), mn = Math.min(r, g, b); return mx ? (mx - mn) / mx : 0; };
-const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 const css = (c) => `rgb(${c.map(Math.round).join(', ')})`;
 
+/** Hue 0-360 of an RGB colour. */
+function hue([r, g, b]) {
+    const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
+    if (!d) return 0;
+    let h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    h *= 60;
+    return h < 0 ? h + 360 : h;
+}
+const avg = (list) => [0, 1, 2].map(i => list.reduce((s, p) => s + p[i], 0) / list.length);
+
 /**
- * (2026-12-10, Andrei: "în culorile fundalului, de ex albastru, galben, alb") The picture's own
- * main colours, not a dark → light ramp: the pixels are grouped (k-means, K groups), the groups
- * that cover a fair part of the picture are ranked by size × colourfulness (near-black ones
- * weigh less), and up to three clearly different ones are kept, dark to light. Zelda BOTW →
- * sky blue, gold, cream. null when the picture has fewer than two usable colours.
+ * (2026-12-10, Andrei: "în culorile fundalului, de ex albastru, galben, alb"; then, on a Stardew
+ * Valley background that came out only orange: "ar putea să ia și verde") The picture's own
+ * colours, grouped by HUE, not by RGB distance: by RGB, a big orange area split into several
+ * oranges and pushed the green out. Colourful pixels go into 12 hue slices of 30°; slices with at
+ * least 3 % of the picture count, the biggest first, skipping a slice next to one already taken
+ * (orange-red beside orange is one colour) and near-black averages; up to three, each the average
+ * of its more saturated half. A light (near-white) part of ≥ 3 % is added as the last stop.
+ * Sorted dark → light. Stardew → green, orange; Zelda BOTW → blue, gold, cream.
+ * null when fewer than two colours come out (a grey picture keeps the default banner).
  */
 export function paletteFromPixels(data) {
-    const px = [];
+    const slices = Array.from({ length: 12 }, () => []);
+    const light = [];
+    let n = 0;
     for (let i = 0; i < data.length; i += 4) {
         if (data[i + 3] < 128) continue;
-        px.push([data[i], data[i + 1], data[i + 2]]);
-    }
-    if (px.length < 32) return null;
-    const sorted = [...px].sort((a, b) => lum(a) - lum(b));
-    let cent = Array.from({ length: K }, (_, i) => sorted[Math.floor((i + 0.5) * sorted.length / K)].slice());
-    let groups = [];
-    for (let it = 0; it < 10; it++) {
-        groups = cent.map(() => []);
-        for (const p of px) {
-            let best = 0;
-            for (let k = 1; k < K; k++) if (dist(p, cent[k]) < dist(p, cent[best])) best = k;
-            groups[best].push(p);
+        n++;
+        const p = [data[i], data[i + 1], data[i + 2]];
+        if (sat(p) < 0.2 || Math.max(...p) < 40) {
+            if (lum(p) > 200) light.push(p);
+            continue;
         }
-        cent = groups.map((g, k) => g.length
-            ? [0, 1, 2].map(i => g.reduce((s, p) => s + p[i], 0) / g.length) : cent[k]);
+        slices[Math.floor(hue(p) / 30) % 12].push(p);
     }
-    const clusters = cent.map((c, k) => {
-        const share = groups[k].length / px.length;
-        return { c, share, score: share * (0.1 + 2 * sat(c)) * (lum(c) < 40 ? 0.4 : 1) };
-    }).filter(d => d.share >= 0.06).sort((a, b) => b.score - a.score);
+    if (n < 32) return null;
+    const cand = [];
+    slices.forEach((list, i) => {
+        if (list.length / n < 0.03) return;
+        const vivid = [...list].sort((a, b) => sat(b) - sat(a)).slice(0, Math.max(1, list.length >> 1));
+        const c = avg(vivid);
+        if (lum(c) < 45) return;
+        cand.push({ i, share: list.length / n, c });
+    });
+    cand.sort((a, b) => b.share - a.share);
     const pick = [];
-    for (const d of clusters) {
-        if (pick.every(p => dist(p.c, d.c) > 60)) pick.push(d);
+    for (const d of cand) {
+        if (pick.every(p => { const g = Math.abs(p.i - d.i); return Math.min(g, 12 - g) >= 2; })) pick.push(d);
         if (pick.length === 3) break;
     }
-    if (pick.length < 2) return null;
-    return pick.sort((a, b) => lum(a.c) - lum(b.c)).map(d => d.c);
+    const out = pick.map(d => d.c);
+    if (light.length / n >= 0.03) out.push(avg(light));
+    if (out.length < 2) return null;
+    return out.sort((a, b) => lum(a) - lum(b));
 }
 
 /** Tints `el` (the cover) from background `bg` ({ url }); restores the default when bg is empty. */
