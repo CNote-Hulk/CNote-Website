@@ -5,7 +5,7 @@
    a picture that will not load, or one that is almost colourless → the banner keeps the
    default gradient from user-profile.css.
 
-   Reads pixels from a small IGDB size (images.igdb.com sends
+   Reads pixels from the background picture itself (images.igdb.com sends
    Access-Control-Allow-Origin: *), so the canvas is not tainted.
    ───────────────────────────────────────── */
 
@@ -13,11 +13,6 @@
 // colours into beige (tested on Zelda BOTW: 48 px → tan, 96 px → the gold of the picture).
 const SAMPLE_W = 96;
 const K = 6; // colour groups
-
-/** A small, whole-picture size of the same IGDB image: t_1080p → t_screenshot_med (569 × 320). */
-function sampleUrl(url) {
-    return /^https:\/\/images\.igdb\.com\//.test(url) ? url.replace(/\/t_[a-z0-9_]+\//, '/t_screenshot_med/') : url;
-}
 
 function loadImage(url) {
     return new Promise((resolve, reject) => {
@@ -81,7 +76,7 @@ export async function tintCover(el, bg) {
     el.style.background = '';
     if (!bg || !bg.url) return;
     try {
-        const img = await loadImage(sampleUrl(bg.url));
+        const img = await loadImage(bg.url) /* the background itself: already in the cache, and never cropped */;
         const canvas = document.createElement('canvas');
         const h = Math.max(8, Math.round(SAMPLE_W * img.naturalHeight / Math.max(1, img.naturalWidth)));
         canvas.width = SAMPLE_W;
