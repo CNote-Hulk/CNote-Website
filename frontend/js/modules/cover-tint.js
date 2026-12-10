@@ -9,8 +9,9 @@
    Access-Control-Allow-Origin: *), so the canvas is not tainted.
    ───────────────────────────────────────── */
 
-// The picture is shrunk to SAMPLE_W × SAMPLE_H (the IGDB t_screenshot_med size is 16:9).
-const SAMPLE_W = 48, SAMPLE_H = 27;
+// The picture is shrunk to SAMPLE_W px wide, keeping its shape. Smaller samples average the
+// colours into beige (tested on Zelda BOTW: 48 px → tan, 96 px → the gold of the picture).
+const SAMPLE_W = 96;
 const K = 6; // colour groups
 
 /** A small, whole-picture size of the same IGDB image: t_1080p → t_screenshot_med (569 × 320). */
@@ -82,11 +83,12 @@ export async function tintCover(el, bg) {
     try {
         const img = await loadImage(sampleUrl(bg.url));
         const canvas = document.createElement('canvas');
+        const h = Math.max(8, Math.round(SAMPLE_W * img.naturalHeight / Math.max(1, img.naturalWidth)));
         canvas.width = SAMPLE_W;
-        canvas.height = SAMPLE_H;
+        canvas.height = h;
         const ctx = canvas.getContext('2d', { willReadFrequently: true });
-        ctx.drawImage(img, 0, 0, SAMPLE_W, SAMPLE_H);
-        const stops = paletteFromPixels(ctx.getImageData(0, 0, SAMPLE_W, SAMPLE_H).data);
+        ctx.drawImage(img, 0, 0, SAMPLE_W, h);
+        const stops = paletteFromPixels(ctx.getImageData(0, 0, SAMPLE_W, h).data);
         if (!stops) return;
         el.style.background = `linear-gradient(135deg, ${stops.map(css).join(', ')})`;
     } catch {
