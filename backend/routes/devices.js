@@ -63,6 +63,20 @@ function consoleInfo(body) {
     };
 }
 
+/**
+ * Last game played, as the console reports it (flat JSON from the PS2):
+ * last_game_serial ("SLUS-21351"), last_game_title, last_game_at (ISO-8601 UTC from the console clock).
+ * A time that is unreadable or in the future (wrong console clock) becomes "now".
+ */
+function lastGameInfo(body) {
+    const b = body || {};
+    const serial = cleanField(b.last_game_serial, 16).toUpperCase();
+    if (!/^[A-Z]{4}-\d{5}$/.test(serial)) return { serial: '', title: '', at: null };
+    let at = new Date(cleanField(b.last_game_at, 40));
+    if (Number.isNaN(at.getTime()) || at.getTime() > Date.now() + 60 * 1000) at = new Date();
+    return { serial, title: cleanField(b.last_game_title, 96), at };
+}
+
 /** What the account owner sees about one of their consoles. */
 function publicConsole(row) {
     return {
@@ -74,6 +88,9 @@ function publicConsole(row) {
         region: row.region || '',
         linked_at: row.linked_at,
         last_seen_at: row.last_seen_at,
+        last_game: row.last_game_serial
+            ? { serial: row.last_game_serial, title: row.last_game_title || '', played_at: row.last_game_at }
+            : null,
     };
 }
 
@@ -225,12 +242,14 @@ router.delete('/:id', authRequired, async (req, res) => {
 
 /**
  * POST /api/devices/heartbeat — the console reports in with its device token
- * (header X-Device-Token); may refresh model/romver/region/name.
+ * (header X-Device-Token); may refresh model/romver/region/name and the last game played
+ * (last_game_serial / last_game_title / last_game_at).
  */
 router.post('/heartbeat', async (req, res) => {
     const token = String(req.get('x-device-token') || '');
     if (!/^[0-9a-f]{64}$/.test(token)) return res.status(401).json({ success: false, error: 'Device token required' });
     const info = consoleInfo(req.body);
+    const game = lastGameInfo(req.body);
     try {
         const { rows } = await pool.query(
             `UPDATE connected_consoles c
@@ -238,11 +257,15 @@ router.post('/heartbeat', async (req, res) => {
                     model  = COALESCE(NULLIF($2, ''), c.model),
                     romver = COALESCE(NULLIF($3, ''), c.romver),
                     region = COALESCE(NULLIF($4, ''), c.region),
-                    name   = COALESCE(NULLIF($5, ''), c.name)
+                    name   = COALESCE(NULLIF($5, ''), c.name),
+                    last_game_serial = CASE WHEN $6 <> '' THEN $6 ELSE c.last_game_serial END,
+                    last_game_title  = CASE WHEN $6 <> '' THEN $7 ELSE c.last_game_title END,
+                    last_game_at     = CASE WHEN $6 <> '' THEN $8::timestamptz ELSE c.last_game_at END
                FROM users u
               WHERE c.token_hash = $1 AND u.id = c.user_id
               RETURNING c.id, u.username`,
-            [hashSecret(token), info.model, info.romver, info.region, info.name]
+            [hashSecret(token), info.model, info.romver, info.region, info.name,
+                game.serial, game.title, game.at]
         );
         if (!rows.length) return res.status(401).json({ success: false, error: 'Console not linked' });
         return res.json({ success: true, console_id: rows[0].id, user: { username: rows[0].username } });
@@ -252,6 +275,6 @@ router.post('/heartbeat', async (req, res) => {
     }
 });
 
-router._test = { normalizeUserCode, newUserCode, hashSecret, USER_CODE_ALPHABET };
+router._test = { lastGameInfo, normalizeUserCode, newUserCode, hashSecret, USER_CODE_ALPHABET };
 
 module.exports = router;

@@ -837,6 +837,11 @@ async function initializeSchema() {
 			created_at       TIMESTAMP DEFAULT NOW()
 		)`,
 		`CREATE INDEX IF NOT EXISTS idx_connected_consoles_user ON connected_consoles(user_id)`,
+		// Last game played on the console (CNote mod on the memory card: GAMES.ELF writes it to the card,
+		// CNote Link sends it with the heartbeat). 2026-12-10.
+		`ALTER TABLE connected_consoles ADD COLUMN IF NOT EXISTS last_game_serial TEXT DEFAULT ''`,
+		`ALTER TABLE connected_consoles ADD COLUMN IF NOT EXISTS last_game_title  TEXT DEFAULT ''`,
+		`ALTER TABLE connected_consoles ADD COLUMN IF NOT EXISTS last_game_at     TIMESTAMP`,
 		// Quiz translations: one row per (question, lang). quiz_questions stays the EN canonical row;
 		// options must keep the SAME ORDER as the EN options (correct_option is an index into them).
 		// Course parts: a course can be split into named parts (modules.part, e.g. 'basics' / 'deep-dive'); a part has its own

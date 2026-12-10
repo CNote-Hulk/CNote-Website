@@ -87,6 +87,11 @@ function fakeConsolesTable() {
             const r = rows.find((x) => x.token_hash === params[0] && x.user_id);
             if (!r) return { rows: [] };
             if (params[1]) r.model = params[1];
+            if (params[5]) {
+                r.last_game_serial = params[5];
+                r.last_game_title = params[6];
+                r.last_game_at = params[7];
+            }
             return { rows: [{ id: r.id, username: USER.username }] };
         }
         if (/DELETE FROM connected_consoles WHERE id = \$1 AND user_id = \$2/.test(sql)) {
@@ -143,14 +148,36 @@ test('full pairing flow: start → pending → confirm → linked once → heart
         assert.equal(hb.status, 200);
         assert.equal((await post(`${base}/api/devices/heartbeat`, {}, { 'X-Device-Token': 'f'.repeat(64) })).status, 401);
 
-        const list = await (await fetch(`${base}/api/devices`, { headers: auth })).json();
+        let list = await (await fetch(`${base}/api/devices`, { headers: auth })).json();
         assert.equal(list.consoles.length, 1);
         assert.equal(list.consoles[0].id, linked.console_id);
+        assert.equal(list.consoles[0].last_game, null);
+
+        // The last game played rides along with the heartbeat.
+        assert.equal((await post(`${base}/api/devices/heartbeat`,
+            { last_game_serial: 'slus-21351', last_game_title: 'Need for Speed: Most Wanted',
+                last_game_at: '2026-12-10T14:00:00Z' },
+            { 'X-Device-Token': linked.device_token })).status, 200);
+        list = await (await fetch(`${base}/api/devices`, { headers: auth })).json();
+        assert.equal(list.consoles[0].last_game.serial, 'SLUS-21351');
+        assert.equal(list.consoles[0].last_game.title, 'Need for Speed: Most Wanted');
+        assert.equal(new Date(list.consoles[0].last_game.played_at).toISOString(), '2026-12-10T14:00:00.000Z');
 
         const del = await fetch(`${base}/api/devices/${linked.console_id}`, { method: 'DELETE', headers: auth });
         assert.equal(del.status, 200);
         assert.equal((await post(`${base}/api/devices/heartbeat`, {}, { 'X-Device-Token': linked.device_token })).status, 401);
     });
+});
+
+test('lastGameInfo: serial checked, future or bad time becomes now', () => {
+    const { lastGameInfo } = devicesRoutes._test;
+    assert.equal(lastGameInfo({ last_game_serial: 'nope' }).serial, '');
+    assert.equal(lastGameInfo({}).serial, '');
+    const g = lastGameInfo({ last_game_serial: 'SLES-53558', last_game_title: 'NFS\u0007 MW', last_game_at: '2099-01-01T00:00:00Z' });
+    assert.equal(g.serial, 'SLES-53558');
+    assert.equal(g.title, 'NFS MW');
+    assert.ok(Math.abs(g.at.getTime() - Date.now()) < 5000);
+    assert.ok(Math.abs(lastGameInfo({ last_game_serial: 'SLUS-20946', last_game_at: 'x' }).at.getTime() - Date.now()) < 5000);
 });
 
 test('confirm rejects an unknown or malformed code', async () => {
