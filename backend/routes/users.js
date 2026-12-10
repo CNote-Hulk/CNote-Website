@@ -21,6 +21,37 @@ const { toPublic: profileBackgroundOf, mobileOf: profileBackgroundMobileOf } = r
 
 const router = express.Router();
 
+// (2026-12-10) The box art of the last game played, from the games catalogue. The title comes
+// from the game's file name on the stick ("Need for Speed - Most Wanted [Black Edition]"), not
+// from the catalogue ("Need for Speed: Most Wanted"), so it is matched by trigram similarity on
+// the console's shelf, after dropping tags in brackets. Cached per title: it never changes.
+const LAST_GAME_CONSOLE = { ps2: 'playstation-2' };
+const lastGameCoverCache = new Map();
+function cleanGameTitle(t) {
+    return String(t || '').replace(/\[[^\]]*\]|\([^)]*\)/g, ' ').replace(/\s+-\s+/g, ': ')
+        .replace(/\s+/g, ' ').trim();
+}
+async function lastGameCover(platform, title) {
+    const consoleId = LAST_GAME_CONSOLE[platform || 'ps2'];
+    const clean = cleanGameTitle(title);
+    if (!consoleId || clean.length < 2) return null;
+    const key = consoleId + '|' + clean.toLowerCase();
+    if (lastGameCoverCache.has(key)) return lastGameCoverCache.get(key);
+    const { rows } = await pool.query(
+        `SELECT g.id, g.title, gp.cover_key, similarity(g.title, $2) AS s
+           FROM games g JOIN game_platforms gp ON gp.game_id = g.id
+          WHERE gp.console_id = $1 AND g.title % $2
+          ORDER BY s DESC, (gp.cover_key IS NULL) LIMIT 1`,
+        [consoleId, clean]);
+    const r = rows[0];
+    const hit = r && r.s >= 0.45 && r.cover_key
+        ? { game_id: r.id, title: r.title, cover_url: require('./games').coverUrlFor(r.cover_key, r.id, consoleId) }
+        : null;
+    if (lastGameCoverCache.size > 500) lastGameCoverCache.clear();
+    lastGameCoverCache.set(key, hit);
+    return hit;
+}
+
 // GET /api/users/count — Return total active user count (for community card)
 router.get('/active-count', async (req, res) => {
     try {
@@ -127,7 +158,15 @@ router.get('/users/:username', async (req, res) => {
                         title: r.last_game_title || '',
                         played_at: r.last_game_at,
                         console: { platform: r.platform || 'ps2', model: r.model || '', region: r.region || '', name: r.name || '' },
+                        cover_url: null,
+                        catalogue_title: null,
                     };
+                    try {
+                        const cover = await lastGameCover(r.platform, r.last_game_title);
+                        if (cover) { lastGame.cover_url = cover.cover_url; lastGame.catalogue_title = cover.title; }
+                    } catch (e) {
+                        console.error('Last game cover:', e.message); // the card falls back to a plain one
+                    }
                 }
             } catch (e) {
                 console.error('User profile last game:', e.message); // the profile still loads

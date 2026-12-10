@@ -258,3 +258,5 @@ router.put('/:consoleId/mine', authRequired, async (req, res) => {
 });
 
 module.exports = router;
+// (2026-12-10) for the profile's "last played" card (routes/users.js)
+module.exports.coverUrlFor = coverUrlFor;

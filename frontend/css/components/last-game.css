@@ -1,0 +1,28 @@
+/* "Last played" card (2026-12-10) inside the profile card — js/modules/last-game.js.
+   The game's box art on the left (games catalogue), what / where / when on the right. */
+.last-game-card {
+    display: flex; align-items: center; gap: 14px;
+    margin: 12px 0 4px; padding: 10px 14px 10px 10px;
+    border-radius: 12px;
+    background: rgba(var(--accent-rgb, 196, 174, 140), 0.08);
+    border: 1px solid rgba(var(--accent-rgb, 196, 174, 140), 0.2);
+    max-width: 420px; text-align: left;
+}
+.last-game-card[hidden] { display: none; }
+.last-game-card__cover {
+    width: 58px; aspect-ratio: 3 / 4; flex-shrink: 0; border-radius: 6px; overflow: hidden;
+    background: rgba(0, 0, 0, 0.3); box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+    display: flex; align-items: center; justify-content: center; font-size: 1.6rem;
+}
+.last-game-card__cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.last-game-card__text { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.last-game-card__label {
+    font-size: 0.66rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent-color, #C4AE8C);
+}
+.last-game-card__title {
+    font-family: var(--font-serif, 'Playfair Display', serif); font-weight: 700; font-size: 1rem; line-height: 1.2;
+    color: var(--text-light, #F5F0E8);
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.last-game-card__meta { font-size: 0.76rem; color: var(--text-gray, rgba(245, 240, 232, 0.6)); }
