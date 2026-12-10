@@ -9,9 +9,23 @@
    Access-Control-Allow-Origin: *), so the canvas is not tainted.
    ───────────────────────────────────────── */
 
+import { API_BASE_URL } from '../config.js';
+
 // The picture is shrunk to SAMPLE_W px wide, keeping its shape. Smaller samples average the
 // colours into beige (tested on Zelda BOTW: 48 px → tan, 96 px → the gold of the picture).
 const SAMPLE_W = 96;
+
+/**
+ * Where the pixels can be read from. IGDB sends Access-Control-Allow-Origin: *, so its picture
+ * is read as is (already in the cache). TheGamesDB sends no CORS header - its canvas would be
+ * tainted - so its small size comes through our own API (routes/profileBackground.js).
+ */
+function readableUrl(bg) {
+    if (/^tgdb:/.test(bg.imageId || '') || /^https:\/\/cdn\.thegamesdb\.net\//.test(bg.url || '')) {
+        return bg.imageId ? `${API_BASE_URL}/profile-background/thumb?id=${encodeURIComponent(bg.imageId)}` : null;
+    }
+    return bg.url;
+}
 const K = 6; // colour groups
 
 function loadImage(url) {
@@ -76,7 +90,9 @@ export async function tintCover(el, bg) {
     el.style.background = '';
     if (!bg || !bg.url) return;
     try {
-        const img = await loadImage(bg.url) /* the background itself: already in the cache, and never cropped */;
+        const src = readableUrl(bg);
+        if (!src) return;
+        const img = await loadImage(src);;
         const canvas = document.createElement('canvas');
         const h = Math.max(8, Math.round(SAMPLE_W * img.naturalHeight / Math.max(1, img.naturalWidth)));
         canvas.width = SAMPLE_W;

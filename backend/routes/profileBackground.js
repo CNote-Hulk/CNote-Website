@@ -98,6 +98,37 @@ router.get('/profile-background/search', authRequired, async (req, res) => {
     }
 });
 
+// GET /api/profile-background/thumb?id=tgdb:fanart/103957-1.jpg (2026-12-10) - the small
+// TheGamesDB size of a background, served from our origin. cdn.thegamesdb.net sends no CORS
+// header, so the profile page cannot read its pixels for the banner colours
+// (frontend/js/modules/cover-tint.js); IGDB images do not need this. Public, TheGamesDB ids
+// only (the URL is built here, never taken from the request), kept in memory for a day.
+const thumbCache = new Map();
+router.get('/profile-background/thumb', async (req, res) => {
+    const id = String(req.query.id || '');
+    if (!TGDB_ID.test(id)) return res.status(400).json({ success: false, error: 'Invalid image.' });
+    try {
+        let hit = thumbCache.get(id);
+        if (!hit || hit.at < Date.now() - 86400000) {
+            const up = await fetch(urlOf(id, 'thumb'));
+            if (!up.ok) return res.status(502).json({ success: false, error: 'Image unavailable.' });
+            const type = up.headers.get('content-type') || '';
+            if (!/^image\//.test(type)) return res.status(502).json({ success: false, error: 'Image unavailable.' });
+            const body = Buffer.from(await up.arrayBuffer());
+            if (body.length > 512 * 1024) return res.status(502).json({ success: false, error: 'Image too large.' });
+            hit = { type, body, at: Date.now() };
+            if (thumbCache.size > 300) thumbCache.clear();
+            thumbCache.set(id, hit);
+        }
+        res.set('Content-Type', hit.type);
+        res.set('Cache-Control', 'public, max-age=86400');
+        res.send(hit.body);
+    } catch (err) {
+        console.error('Profile background thumb:', err.message);
+        res.status(502).json({ success: false, error: 'Image unavailable.' });
+    }
+});
+
 router.get('/me/profile-background', authRequired, async (req, res) => {
     try {
         const { rows } = await pool.query(`SELECT ${COLS} FROM users WHERE id = $1`, [req.user.id]);

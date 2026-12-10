@@ -8,7 +8,7 @@ import { API_BASE_URL } from '/js/config.js';
 import { AchievementsModule } from '/js/modules/achievements.js';
 import { I18nModule } from '/js/modules/i18n.js?v=20261210c';
 import { renderLastGame } from '/js/modules/last-game.js?v=20261210d';
-import { tintCover } from '/js/modules/cover-tint.js?v=20261210d';
+import { tintCover } from '/js/modules/cover-tint.js?v=20261210e';
 import { shareOrCopy } from '/js/utils/share.js';
 import { certT, certName, certDate } from '/js/modules/cert-i18n.js?v=20261210c';
 import { confirmModal, promptModal } from '/js/utils/confirm-modal.js';
