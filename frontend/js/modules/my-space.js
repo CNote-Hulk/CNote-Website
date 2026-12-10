@@ -228,7 +228,10 @@ export const MySpaceModule = {
 
             const notebooks = collectionRes && collectionRes.success
                 ? notebookShelf(collectionRes.items, consoleId, consoleInfo, viewer.own) : null;
-            const parts = [badges(space), notebooks, note(space.note), pills(space.modelCodes),
+            // (2026-12-10, Andrei) with notebooks, the hardware revisions list says nothing more:
+            // each notebook's cover already names its model.
+            const hasNotebooks = !!(notebooks && notebooks.querySelector('.nb-shelf'));
+            const parts = [badges(space), notebooks, note(space.note), hasNotebooks ? null : pills(space.modelCodes),
                            photos(space.photos), games(shelf)].filter(Boolean);
             if (!parts.length) {
                 container.appendChild(el('p', 'myspace-note', t('myspace_empty', 'Nothing here yet.')));

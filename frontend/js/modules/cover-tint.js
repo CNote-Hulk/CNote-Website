@@ -1,19 +1,21 @@
 /* ─────────────────────────────────────────
    Cover tint (2026-12-10) — the banner above the avatar (.up-cover on user-profile.html) takes
-   its colours from the profile background (game artwork): the same 135° four-stop gradient
-   as the default, built from the picture's own dark / middle / light tones. No background,
+   its colours from the profile background (game artwork): a 135° gradient through the
+   picture's main colours (paletteFromPixels). No background,
    a picture that will not load, or one that is almost colourless → the banner keeps the
    default gradient from user-profile.css.
 
-   Reads pixels from a small IGDB thumbnail (images.igdb.com sends
+   Reads pixels from a small IGDB size (images.igdb.com sends
    Access-Control-Allow-Origin: *), so the canvas is not tainted.
    ───────────────────────────────────────── */
 
-const SAMPLE = 32; // the picture is shrunk to SAMPLE × SAMPLE before reading it
+// The picture is shrunk to SAMPLE_W × SAMPLE_H (the IGDB t_screenshot_med size is 16:9).
+const SAMPLE_W = 48, SAMPLE_H = 27;
+const K = 6; // colour groups
 
-/** The smallest IGDB size of the same picture: t_1080p → t_thumb (90 × 90). */
-function thumbUrl(url) {
-    return /^https:\/\/images\.igdb\.com\//.test(url) ? url.replace(/\/t_[a-z0-9_]+\//, '/t_thumb/') : url;
+/** A small, whole-picture size of the same IGDB image: t_1080p → t_screenshot_med (569 × 320). */
+function sampleUrl(url) {
+    return /^https:\/\/images\.igdb\.com\//.test(url) ? url.replace(/\/t_[a-z0-9_]+\//, '/t_screenshot_med/') : url;
 }
 
 function loadImage(url) {
@@ -29,27 +31,47 @@ function loadImage(url) {
 
 const lum = ([r, g, b]) => 0.2126 * r + 0.7152 * g + 0.0722 * b;
 const sat = ([r, g, b]) => { const mx = Math.max(r, g, b), mn = Math.min(r, g, b); return mx ? (mx - mn) / mx : 0; };
-const avg = (px) => px.reduce((a, p) => [a[0] + p[0], a[1] + p[1], a[2] + p[2]], [0, 0, 0]).map(v => Math.round(v / px.length));
-const mix = (c, t, k) => c.map((v, i) => Math.round(v + (t[i] - v) * k));
-const css = (c) => `rgb(${c[0]}, ${c[1]}, ${c[2]})`;
+const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
+const css = (c) => `rgb(${c.map(Math.round).join(', ')})`;
 
-/** Four stops (dark → light) from the picture, or null when it has no usable colour. */
+/**
+ * (2026-12-10, Andrei: "în culorile fundalului, de ex albastru, galben, alb") The picture's own
+ * main colours, not a dark → light ramp: the pixels are grouped (k-means, K groups), the groups
+ * that cover a fair part of the picture are ranked by size × colourfulness (near-black ones
+ * weigh less), and up to three clearly different ones are kept, dark to light. Zelda BOTW →
+ * sky blue, gold, cream. null when the picture has fewer than two usable colours.
+ */
 export function paletteFromPixels(data) {
     const px = [];
     for (let i = 0; i < data.length; i += 4) {
         if (data[i + 3] < 128) continue;
         px.push([data[i], data[i + 1], data[i + 2]]);
     }
-    if (px.length < 16) return null;
-    px.sort((a, b) => lum(a) - lum(b));
-    const band = (from, to) => px.slice(Math.floor(px.length * from), Math.max(Math.floor(px.length * from) + 1, Math.floor(px.length * to)));
-    // the middle tones carry the picture's colour: of those, the more saturated half
-    const mids = band(0.35, 0.8).sort((a, b) => sat(b) - sat(a));
-    const vivid = avg(mids.slice(0, Math.max(1, mids.length >> 1)));
-    if (sat(vivid) < 0.12) return null; // grey artwork: the default looks better
-    const dark = mix(avg(band(0.05, 0.25)), [0, 0, 0], 0.55);   // deep shade, like #1a120a
-    const light = mix(avg(band(0.8, 0.98)), [255, 255, 255], 0.25);
-    return [dark, mix(dark, vivid, 0.75), vivid, light];
+    if (px.length < 32) return null;
+    const sorted = [...px].sort((a, b) => lum(a) - lum(b));
+    let cent = Array.from({ length: K }, (_, i) => sorted[Math.floor((i + 0.5) * sorted.length / K)].slice());
+    let groups = [];
+    for (let it = 0; it < 10; it++) {
+        groups = cent.map(() => []);
+        for (const p of px) {
+            let best = 0;
+            for (let k = 1; k < K; k++) if (dist(p, cent[k]) < dist(p, cent[best])) best = k;
+            groups[best].push(p);
+        }
+        cent = groups.map((g, k) => g.length
+            ? [0, 1, 2].map(i => g.reduce((s, p) => s + p[i], 0) / g.length) : cent[k]);
+    }
+    const clusters = cent.map((c, k) => {
+        const share = groups[k].length / px.length;
+        return { c, share, score: share * (0.1 + 2 * sat(c)) * (lum(c) < 40 ? 0.4 : 1) };
+    }).filter(d => d.share >= 0.06).sort((a, b) => b.score - a.score);
+    const pick = [];
+    for (const d of clusters) {
+        if (pick.every(p => dist(p.c, d.c) > 60)) pick.push(d);
+        if (pick.length === 3) break;
+    }
+    if (pick.length < 2) return null;
+    return pick.sort((a, b) => lum(a.c) - lum(b.c)).map(d => d.c);
 }
 
 /** Tints `el` (the cover) from background `bg` ({ url }); restores the default when bg is empty. */
@@ -58,14 +80,15 @@ export async function tintCover(el, bg) {
     el.style.background = '';
     if (!bg || !bg.url) return;
     try {
-        const img = await loadImage(thumbUrl(bg.url));
+        const img = await loadImage(sampleUrl(bg.url));
         const canvas = document.createElement('canvas');
-        canvas.width = canvas.height = SAMPLE;
+        canvas.width = SAMPLE_W;
+        canvas.height = SAMPLE_H;
         const ctx = canvas.getContext('2d', { willReadFrequently: true });
-        ctx.drawImage(img, 0, 0, SAMPLE, SAMPLE);
-        const stops = paletteFromPixels(ctx.getImageData(0, 0, SAMPLE, SAMPLE).data);
+        ctx.drawImage(img, 0, 0, SAMPLE_W, SAMPLE_H);
+        const stops = paletteFromPixels(ctx.getImageData(0, 0, SAMPLE_W, SAMPLE_H).data);
         if (!stops) return;
-        el.style.background = `linear-gradient(135deg, ${css(stops[0])} 0%, ${css(stops[1])} 35%, ${css(stops[2])} 68%, ${css(stops[3])} 100%)`;
+        el.style.background = `linear-gradient(135deg, ${stops.map(css).join(', ')})`;
     } catch {
         /* CORS / network: the default gradient stays */
     }
