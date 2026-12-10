@@ -8,6 +8,7 @@ import { API_BASE_URL } from '/js/config.js';
 import { AchievementsModule } from '/js/modules/achievements.js';
 import { I18nModule } from '/js/modules/i18n.js?v=20261210b';
 import { renderLastGame } from '/js/modules/last-game.js?v=20261210b';
+import { tintCover } from '/js/modules/cover-tint.js?v=20261210';
 import { shareOrCopy } from '/js/utils/share.js';
 import { certT, certName, certDate } from '/js/modules/cert-i18n.js?v=20261210b';
 import { confirmModal, promptModal } from '/js/utils/confirm-modal.js';
@@ -368,7 +369,12 @@ const t = key => I18nModule.t(key);
                 // Two slots: landscape for a wide screen, portrait for a phone; one alone serves both.
                 const bgDesktop = profile.profile_background, bgMobile = profile.profile_background_mobile;
                 const narrow = window.matchMedia('(max-width: 768px), (orientation: portrait)');
-                const pickBg = () => applyProfileBackground(narrow.matches ? (bgMobile || bgDesktop) : (bgDesktop || bgMobile));
+                // (2026-12-10) the banner above the avatar takes its colours from the same picture
+                const pickBg = () => {
+                    const bg = narrow.matches ? (bgMobile || bgDesktop) : (bgDesktop || bgMobile);
+                    applyProfileBackground(bg);
+                    tintCover(document.querySelector('#user-profile-page .up-cover'), bg);
+                };
                 pickBg();
                 narrow.addEventListener?.('change', pickBg);
 
