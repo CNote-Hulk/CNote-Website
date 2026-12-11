@@ -7,6 +7,12 @@ own notes.
 
 ## Gata (Done)
 
+### Last game played: covers that 404 upstream are skipped (2026-12-11)
+- `lastGameCover` (`routes/users.js`) takes the 5 closest catalogue rows (similarity ≥ 0.45) and uses the first whose cover
+  actually loads (`HEAD` on the libretro/IGDB/TGDB URL; mirrored R2 keys trusted). Title shown = closest row's. Cause: Crash
+  Bandicoot: The Wrath of Cortex (game 27843) points at a libretro scan that is gone (404); Greatest Hits/Platinum rows load.
+- The catalogue row itself still has the broken key (shelves show the placeholder for it) — a data fix is still open.
+
 ### Collection replaces "owned consoles" (2026-11-27, evening)
 Andrei: every user shows exactly what they own — consoles, controllers, memory cards, how many, special editions — edited only in the app (Personal → Collection), and the profile follows from it.
 - `user_collection_items` + `user_collection_photos` + `routes/collection.js` (`/api/collection`, public `/user/:username` and `/of/:userId`); `syncOwned()` rebuilds `user_owned_consoles` / `_variants` / `_models` / `users.owned_consoles` from the console rows; My Space toggles and the legacy `PUT /owned-consoles` go through it. Bundles: `attached_to`. Existing users migrated (13 console rows for 3 users, checked both ways).
