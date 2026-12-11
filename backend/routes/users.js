@@ -58,6 +58,22 @@ async function lastGameCover(platform, title) {
           WHERE gp.console_id = $1 AND g.title % $2
           ORDER BY s DESC, (gp.cover_key IS NULL) LIMIT 5`,
         [consoleId, clean]);
+    if (!rows.length || rows[0].s < 0.45) {
+        // The file name often carries a brand the catalogue leaves out ("Disney/Pixar Cars" vs
+        // "Cars", 2026-12-11): the catalogue title found whole, as words, inside ours. Longest first,
+        // so "Cars Race-O-Rama" would still beat "Cars"; re-releases ("Cars (Platinum)") count as
+        // the same title, after it, to lend a box when its own is broken. s passes the check below.
+        const r2 = await pool.query(
+            `SELECT g.id, g.title, gp.cover_key, 1 AS s
+               FROM games g JOIN game_platforms gp ON gp.game_id = g.id
+              WHERE gp.console_id = $1 AND length(g.title) >= 4
+                AND strict_word_similarity(regexp_replace(g.title, '\\s*\\(.*\\)$', ''), $2) >= 0.9
+              ORDER BY strict_word_similarity(regexp_replace(g.title, '\\s*\\(.*\\)$', ''), $2) DESC,
+                       length(regexp_replace(g.title, '\\s*\\(.*\\)$', '')) DESC,
+                       (g.title LIKE '%(%'), (gp.cover_key IS NULL) LIMIT 5`,
+            [consoleId, clean]);
+        if (r2.rows.length) rows.splice(0, rows.length, ...r2.rows);
+    }
     let hit = null;
     for (const r of rows) {
         if (r.s < 0.45) break;
