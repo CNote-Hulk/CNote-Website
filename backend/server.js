@@ -82,6 +82,7 @@ const profileBackgroundRoutes = require('./routes/profileBackground');
 const devicesRoutes = require('./routes/devices');
 const remoteRoutes = require('./routes/remote');
 const playRoutes = require('./routes/play');
+const watchRelayRoutes = require('./routes/watch-relay');
 
 /* ── Environment validation ── */
 
@@ -531,6 +532,7 @@ app.use('/api/devices/pair', devicePairLimiter);
 app.use('/api/devices', devicesRoutes);
 app.use('/api/remote', remoteRoutes);
 app.use('/api/play', playRoutes);
+app.use('/api/watch-relay', watchRelayRoutes);
 
 /* ── Static files & redirects ── */
 
