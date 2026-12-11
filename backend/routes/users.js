@@ -31,22 +31,41 @@ function cleanGameTitle(t) {
     return String(t || '').replace(/\[[^\]]*\]|\([^)]*\)/g, ' ').replace(/\s+-\s+/g, ': ')
         .replace(/\s+/g, ' ').trim();
 }
+// A catalogue key can point at a scan the upstream host no longer has (2026-12-11: Crash Bandicoot:
+// The Wrath of Cortex, libretro "(Europe) (...) (v1.03).png" -> 404, while its Greatest Hits and
+// Platinum rows load). Upstream keys are checked before use; ours (already mirrored) are trusted.
+async function coverLoads(key) {
+    const games = require('./games');
+    if (!games.isUpstream(key)) return true;
+    try {
+        const r = await fetch(games.upstreamUrlFor(key), { method: 'HEAD', signal: AbortSignal.timeout(5000) });
+        return r.ok;
+    } catch {
+        return false;
+    }
+}
 async function lastGameCover(platform, title) {
     const consoleId = LAST_GAME_CONSOLE[platform || 'ps2'];
     const clean = cleanGameTitle(title);
     if (!consoleId || clean.length < 2) return null;
     const key = consoleId + '|' + clean.toLowerCase();
     if (lastGameCoverCache.has(key)) return lastGameCoverCache.get(key);
+    // The best few, so a re-release ("(Greatest Hits)", "(Platinum)") can lend its box when the
+    // closest row's cover is broken. The title shown stays the closest row's.
     const { rows } = await pool.query(
         `SELECT g.id, g.title, gp.cover_key, similarity(g.title, $2) AS s
            FROM games g JOIN game_platforms gp ON gp.game_id = g.id
           WHERE gp.console_id = $1 AND g.title % $2
-          ORDER BY s DESC, (gp.cover_key IS NULL) LIMIT 1`,
+          ORDER BY s DESC, (gp.cover_key IS NULL) LIMIT 5`,
         [consoleId, clean]);
-    const r = rows[0];
-    const hit = r && r.s >= 0.45 && r.cover_key
-        ? { game_id: r.id, title: r.title, cover_url: require('./games').coverUrlFor(r.cover_key, r.id, consoleId) }
-        : null;
+    let hit = null;
+    for (const r of rows) {
+        if (r.s < 0.45) break;
+        if (!r.cover_key || !(await coverLoads(r.cover_key))) continue;
+        hit = { game_id: r.id, title: rows[0].title,
+                cover_url: require('./games').coverUrlFor(r.cover_key, r.id, consoleId) };
+        break;
+    }
     if (lastGameCoverCache.size > 500) lastGameCoverCache.clear();
     lastGameCoverCache.set(key, hit);
     return hit;
