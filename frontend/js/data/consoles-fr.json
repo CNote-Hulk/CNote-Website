@@ -430,7 +430,7 @@
         "output_video": {
             "hdr": "N/A",
             "upscaling": "N/A",
-            "resolution": "16×16 pixeli",
+            "resolution": "16×16 pixels",
             "refresh": "N/A"
         },
         "memory": {
@@ -762,7 +762,7 @@
         "name": "Sega SG-1000",
         "technologies": {
             "vrr": false,
-            "other": "Interrupteur RF, Sega My Card (cu Card Catcher), SN76489AN",
+            "other": "Commutateur RF, Sega My Card (avec Card Catcher), SN76489AN",
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
         },
@@ -838,7 +838,7 @@
         "cpu": {
             "frequency": "1.79 / 1.66 MHz",
             "proces_nm": "2.0 µm",
-            "architecture": "Ricoh 2A03 / 2A07 (bazat pe MOS 6502)",
+            "architecture": "Ricoh 2A03 / 2A07 (basé sur le MOS 6502)",
             "tdp": "~5W",
             "cores": "1C"
         },
@@ -871,7 +871,7 @@
         "name": "Sega Master System",
         "gpu": {
             "frequency": "10.74 MHz",
-            "architecture": "VDP (bazat pe TMS9918, Modul IV)",
+            "architecture": "VDP (basé sur le TMS9918, Mode 4)",
             "capabilities": "8 Ko de RAM + 16 Ko de VRAM",
             "units": "Custom",
             "tflops": "N/A"
@@ -919,7 +919,7 @@
         "cpu": {
             "cores": "1C",
             "tdp": "~5W",
-            "architecture": "Atari SALLY (6502 personalizat)",
+            "architecture": "Atari SALLY (6502 personnalisé)",
             "proces_nm": "N/A",
             "frequency": "1.79 MHz (1.19 MHz in 2600 mode)"
         },
@@ -1003,7 +1003,7 @@
         },
         "name": "PC Engine",
         "storage": {
-            "type": "HuCard + CD-ROM² (extensie)",
+            "type": "HuCard + CD-ROM² (extension)",
             "interface": "HuCard / CD-ROM",
             "speed": "N/A"
         },
@@ -1030,7 +1030,7 @@
         "cpu": {
             "cores": "1C",
             "tdp": "~5W",
-            "architecture": "HuC6280 (derivat MOS 6502/WDC 65C02)",
+            "architecture": "HuC6280 (dérivé du MOS 6502/WDC 65C02)",
             "proces_nm": "N/A",
             "frequency": "1.79 MHz / 7.16 MHz"
         },
@@ -1077,7 +1077,7 @@
         },
         "name": "Sega Genesis",
         "gpu": {
-            "architecture": "VDP (Yamaha), derivat din System 16",
+            "architecture": "VDP (Yamaha), dérivé du System 16",
             "frequency": "7.6 MHz",
             "tflops": "N/A",
             "units": "Custom",
@@ -1096,7 +1096,7 @@
             "type": "RAM",
             "bandwidth": "N/A",
             "bus": "16-bit",
-            "capacity": "64 KB RAM + 64 KB VRAM + 8 KB RAM audio"
+            "capacity": "64 KB de RAM + 64 KB de VRAM + 8 KB de RAM audio"
         },
         "disadvantages": [
             " Faibles performances commerciales sur le marché japonais. ",
@@ -1208,7 +1208,7 @@
         "cpu": {
             "tdp": "~2W",
             "cores": "1C",
-            "frequency": "4 MHz (medie 3,6 MHz)",
+            "frequency": "4 MHz (moyenne 3,6 MHz)",
             "architecture": "VL65NC02 (Mikey)",
             "proces_nm": "N/A"
         },
@@ -1353,14 +1353,14 @@
             "hdr": "N/A"
         },
         "storage": {
-            "interface": "ROM (max 330 Mb, ulterior peste 700 Mb)",
+            "interface": "ROM (max 330 Mb, plus tard plus de 700 Mb)",
             "type": "Cartridge",
             "speed": "N/A"
         },
         "name": "Neo Geo AES",
         "technologies": {
             "vrr": false,
-            "other": "Paritate MVS/AES, card de memorie JEIDA ver. 3, benzi de sprite-uri",
+            "other": "Parité MVS/AES, carte mémoire JEIDA ver. 3, bandes de sprites",
             "backwards_compatibility": "N/A",
             "ray_tracing": false
         },
@@ -1382,7 +1382,7 @@
         "image": "assets/images/consoles/neo-geo-aes.webp",
         "memory": {
             "capacity": "64 KB",
-            "bus": "24-bit (date grafice)",
+            "bus": "24 bits (données graphiques)",
             "type": "RAM",
             "bandwidth": "N/A"
         },
@@ -1454,14 +1454,14 @@
             "bus": "16-bit",
             "type": "WRAM + VRAM + RAM audio",
             "bandwidth": "N/A",
-            "capacity": "128 KB RAM, 64 KB VRAM, 64 KB RAM audio"
+            "capacity": "128 KB de RAM, 64 KB de VRAM, 64 KB de RAM audio"
         },
         "cpu": {
             "tdp": "~10W",
             "cores": "1C",
             "frequency": "1.79-3.58 MHz",
             "proces_nm": "1.0 µm",
-            "architecture": "Ricoh 5A22 (derivat WDC 65C816)"
+            "architecture": "Ricoh 5A22 (dérivé du WDC 65C816)"
         },
         "release": 1990,
         "id": "snes",
@@ -1526,7 +1526,7 @@
             " Le matériel semblait obsolète comparé aux nouvelles consoles et aux PC. "
         ],
         "memory": {
-            "capacity": "1 MB (extensibil; +1,5 MB cu DVC)",
+            "capacity": "1 MB (extensible ; +1,5 MB avec DVC)",
             "bus": "16-bit",
             "bandwidth": "N/A",
             "type": "RAM"
@@ -1579,7 +1579,7 @@
         "history": "<strong>Contexte Historique</strong><br><br>Au début des années 1990, les consoles 16 bits — SNES et Genesis — montraient les limites de leur génération, et l'industrie anticipait la transition vers le 32 bits. Trip Hawkins, fondateur d'Electronic Arts, conçut une vision ambitieuse : un standard universel pour le divertissement numérique, similaire au VHS — une spécification licenciée à plusieurs fabricants, plutôt qu'une plateforme contrôlée de manière centralisée. Dave Needle et RJ Mical, créateurs de l'Atari Lynx, conçurent l'architecture technique.<br><br><strong>Développement de la Console</strong><br><br>La 3DO Interactive Multiplayer utilisait un processeur RISC ARM60 32 bits à 12,5 MHz, combiné à deux co-processeurs vidéo capables de traiter 9 à 16 millions de pixels par seconde. La configuration comprenait 2 Mo de DRAM, 1 Mo de VRAM et 32 Ko de SRAM. Le lecteur CD-ROM double vitesse offrait 300 Ko/s. Le son DSP 16 bits prenait en charge Dolby Surround et stéréo à 44,1 kHz. 3DO ne produisait pas son propre matériel — elle octroyait des licences de ses spécifications à Panasonic, GoldStar, Sanyo et d'autres. Les faibles redevances des éditeurs (3 USD/jeu) attirèrent initialement de nombreux développeurs.<br><br><strong>Lancement</strong><br><br>La 3DO fut lancée en octobre 1993 à 699 USD via Panasonic — le prix le plus élevé de toute console à cette époque — limitant rapidement le marché aux premiers adoptants. Le lancement ne comportait qu'un seul jeu (Crash 'N Burn), et la bibliothèque s'étendit ensuite avec Gex, Samurai Shodown, Super Street Fighter II Turbo, Need for Speed et Myst. Le modèle de licence, sans contrôle centralisé du fabricant, empêcha les baisses de prix rapides.<br><br><strong>Impact sur le Marché</strong><br><br>La domination des jeux basés sur des séquences vidéo FMV de faible qualité affecta la perception de la plateforme. En 1994–1995, l'arrivée de PlayStation et Saturn avec du matériel supérieur et des prix plus accessibles neutralisa rapidement l'avantage de la 3DO. La 3DO vendit entre 1,38 et 2 millions d'unités avant son retrait en 1996.<br><br><strong>Héritage</strong><br><br>La 3DO reste une leçon sur les limites du modèle de plateforme ouverte sans contrôle centralisé : sans coordination unifiée du fabricant, les prix ne peuvent pas baisser rapidement et la bibliothèque ne peut pas être sélectionnée efficacement. Néanmoins, ses principes — standardisation matérielle, multimédia intégré et graphismes 3D natifs — influencèrent les générations suivantes. La société 3DO déposa le bilan en 2003 après avoir abandonné le matériel pour devenir un développeur de logiciels.",
         "gpu": {
             "tflops": "N/A",
-            "units": "9-16 milioane pixeli/sec",
+            "units": "9-16 millions de pixels/s",
             "capabilities": "640×480 interpolé, 320×240 natif, graphismes 3D texturés",
             "architecture": "Two video co-processors",
             "frequency": "N/A"
@@ -1708,7 +1708,7 @@
         "manufacturer": "Sony",
         "gpu": {
             "capabilities": "2 Mo de RAM, 1 Mo de VRAM",
-            "units": "360.000 poligoane/sec",
+            "units": "360 000 polygones/s",
             "tflops": "N/A",
             "architecture": "GPU custom",
             "frequency": "33.8 MHz"
@@ -1719,7 +1719,7 @@
             "type": "CD-ROM"
         },
         "technologies": {
-            "other": "Audio 16-bit 24 canale, DualShock (1997), simboluri geometrice pe butoane",
+            "other": "Audio 16 bits à 24 canaux, DualShock (1997), symboles géométriques sur les boutons",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -1797,14 +1797,14 @@
         },
         "storage": {
             "speed": "2x",
-            "interface": "CD-ROM (cu procesor Hitachi SH-1)",
+            "interface": "CD-ROM (avec processeur Hitachi SH-1)",
             "type": "CD-ROM"
         },
         "gpu": {
             "capabilities": "Quadrilatères comme primitives de base, logiciel VSD",
             "tflops": "N/A",
             "units": "Dual video processors",
-            "architecture": "VDP1 (sprite-uri/poligoane) + VDP2 (fundaluri)",
+            "architecture": "VDP1 (sprites/polygones) + VDP2 (arrière-plans)",
             "frequency": "28.6 MHz"
         },
         "generation": 5,
@@ -1849,7 +1849,7 @@
         "cpu": {
             "cores": "1C",
             "tdp": "~15W",
-            "architecture": "NEC VR4300 (bazat pe MIPS R4300i)",
+            "architecture": "NEC VR4300 (basé sur le MIPS R4300i)",
             "proces_nm": "350 nm",
             "frequency": "93.75 MHz"
         },
@@ -1874,7 +1874,7 @@
             "bus": "9-bit",
             "type": "RDRAM (Rambus)",
             "bandwidth": "562 MB/s",
-            "capacity": "4 MB (extensibil la 8 MB via Expansion Pak)"
+            "capacity": "4 MB (extensible à 8 MB via l'Expansion Pak)"
         },
         "dimensions": {
             "width_mm": 284,
@@ -2742,8 +2742,8 @@
         "name": "Nintendo Wii",
         "storage": {
             "speed": "N/A",
-            "type": "Flash intern 512 MB",
-            "interface": "NAND + card SD"
+            "type": "512 MB de flash interne",
+            "interface": "NAND + carte SD"
         },
         "output_video": {
             "resolution": "480p (NTSC) / 576i (PAL)",
@@ -2798,7 +2798,7 @@
         "technologies": {
             "vrr": false,
             "other": " Blu-ray ",
-            "backwards_compatibility": "PS1/PS2 (modele timpurii)",
+            "backwards_compatibility": "PS1/PS2 (premiers modèles)",
             "ray_tracing": false
         },
         "name": "PlayStation 3",
@@ -3285,7 +3285,7 @@
         },
         "storage": {
             "speed": "~100 MB/s",
-            "type": "Flash intern 32 GB / 64 GB (OLED)",
+            "type": "Flash interne de 32 GB / 64 GB (OLED)",
             "interface": "eMMC"
         },
         "technologies": {
@@ -3337,7 +3337,7 @@
         "output_video": {
             "refresh": "120 Hz",
             "resolution": "4K (targeting 60-120 FPS), 8K in select cases",
-            "upscaling": "PSSR (PS5 Pro), metode clasice pe PS5",
+            "upscaling": "PSSR (PS5 Pro), méthodes classiques sur PS5",
             "hdr": "HDR10"
         },
         "name": "PlayStation 5",
@@ -3350,7 +3350,7 @@
         "storage": {
             "type": "Custom NVMe SSD 825 GB/1 TB (PS5), 2 TB (PS5 Pro)",
             "interface": "PCIe 4.0",
-            "speed": "5.5 GB/s (raw), 8-9 GB/s efectiv (compresie)"
+            "speed": "5,5 GB/s (brut), 8-9 GB/s effectifs (compression)"
         },
         "history": "<strong>Contexte Historique</strong><br><br>À la fin des années 2010, la PlayStation 4 avait dominé la génération avec 117+ millions d'unités, mais était limitée par son HDD mécanique lent, une puissance graphique insuffisante pour la 4K native à 60 fps et l'absence de ray tracing matériel. La Xbox Series X avait annoncé 12 TFLOPS contre 1,84 TFLOPS de la PS4 Pro. Sony devait répondre avec une console qui éliminerait les temps de chargement — la principale frustration citée par les joueurs — et offrirait une qualité graphique 4K authentique.<br><br><strong>Développement de la Console</strong><br><br>La PS5 fut construite autour d'un SSD PCIe 4.0 personnalisé à 5,5 Go/s bruts (8–9 Go/s effectifs avec compression) — 100 fois plus rapide que le HDD de la PS4. Le CPU AMD Zen 2 à 8 cœurs à 3,5 GHz variable et le GPU RDNA 2 avec 36 CU à 2,23 GHz délivrant 10,28 TFLOPS, avec ray tracing matériel et Variable Rate Shading. 16 Go de GDDR6 à 448 Go/s complétaient une plateforme moderne. Tempest 3D Audio fournit un son spatial sans équipement spécial. La DualSense introduisit des gâchettes adaptatives (résistance variable) et un retour haptique granulaire — une réinvention complète du contrôleur par rapport à la DualShock 4.<br><br><strong>Lancement</strong><br><br>La PS5 fut lancée le 12 novembre 2020 en Amérique du Nord à 499 USD (avec lecteur) et 399 USD (Digital Edition). La demande dépassa massivement l'offre pendant les 18 premiers mois en raison de pénuries de semi-conducteurs. Spider-Man: Miles Morales et Demon's Souls Remake furent les titres de lancement emblématiques. PS5 Slim (2023) réduisit les dimensions, et PS5 Pro (2024) ajouta +45% de puissance GPU et un ray tracing 2 à 3 fois plus rapide.<br><br><strong>Impact sur le Marché</strong><br><br>La PS5 dépassa les 50 millions d'unités vendues en 2024. Les exclusivités Sony — Returnal, Ratchet & Clank: Rift Apart, Horizon Forbidden West, God of War: Ragnarok, Spider-Man 2 — exploitèrent le SSD et la DualSense pour des expériences auparavant impossibles. La compatibilité descendante avec plus de 99% de la bibliothèque PS4 assura une transition sans friction.<br><br><strong>Héritage</strong><br><br>La PS5 a démontré qu'un SSD rapide peut être tout aussi transformateur qu'un saut générationnel en puissance brute. La DualSense a redéfini le retour haptique des manettes et influencé la conception future des contrôleurs. Tempest 3D Audio et le ray tracing matériel ont établi de nouveaux standards d'immersion. La PlayStation 6 est anticipée pour 2027–2028, et la PS5 a un cycle d'utilisation et de support commercial solide en 2026.",
         "id": "playstation-5",

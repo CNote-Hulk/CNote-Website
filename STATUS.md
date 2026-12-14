@@ -7,6 +7,10 @@ own notes.
 
 ## Gata (Done)
 
+### Compare: Romanian/other-language console specs fixed (2026-12-14)
+- Live data comes from `consoles_translations` (not the JSON seeds). In the DB only `ro` was behind: ~160 English values, 5 `N/A` and 27 missing pros/cons were translated/added with compare-and-set `UPDATE`s (only rows still holding the old text). `en/de/es/fr/it` in the DB were already clean.
+- Seeds `frontend/js/data/consoles-{lang}.json` + `consoles-data.js` synced (the seeds still had Romanian text in en/de/es/fr/it). `i18n.js` ro: `spec_label_bandwidth`/`spec_label_refresh` translated; `i18n.js?v=` bumped to `20261214` on all 31 importers.
+
 ### Last game played: covers that 404 upstream are skipped (2026-12-11)
 - `lastGameCover` (`routes/users.js`) takes the 5 closest catalogue rows (similarity ≥ 0.45) and uses the first whose cover
   actually loads (`HEAD` on the libretro/IGDB/TGDB URL; mirrored R2 keys trusted). Title shown = closest row's. Cause: Crash

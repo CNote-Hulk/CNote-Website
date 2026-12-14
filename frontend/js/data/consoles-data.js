@@ -347,7 +347,7 @@ window.CONSOLES_DATA = [
                     "units":  "Custom",
                     "frequency":  "N/A",
                     "tflops":  "N/A",
-                    "capabilities":  "4 sprites 8x8, 16 culori, caractere bitmap"
+                    "capabilities":  "4 8x8 sprites, 16 colors, bitmap characters"
                 },
         "memory":  {
                        "type":  "RAM",
@@ -428,7 +428,7 @@ window.CONSOLES_DATA = [
                     "units":  "8 sprites hardware",
                     "frequency":  "N/A",
                     "tflops":  "N/A",
-                    "capabilities":  "Tile-based playfield, 16 culori"
+                    "capabilities":  "Tile-based playfield, 16 colors"
                 },
         "memory":  {
                        "type":  "RAM",
@@ -498,7 +498,7 @@ window.CONSOLES_DATA = [
                     "units":  "N/A",
                     "frequency":  "N/A",
                     "tflops":  "N/A",
-                    "capabilities":  "LCD 16×16 pixeli"
+                    "capabilities":  "16×16 pixel LCD"
                 },
         "memory":  {
                        "type":  "RAM",
@@ -512,7 +512,7 @@ window.CONSOLES_DATA = [
                         "speed":  "N/A"
                     },
         "output_video":  {
-                             "resolution":  "16×16 pixeli",
+                             "resolution":  "16×16 pixels",
                              "refresh":  "N/A",
                              "hdr":  "N/A",
                              "upscaling":  "N/A"
@@ -852,7 +852,7 @@ window.CONSOLES_DATA = [
                     "units":  "Custom",
                     "frequency":  "10.74 MHz",
                     "tflops":  "N/A",
-                    "capabilities":  "256×192, 16 culori, 32 sprite-uri"
+                    "capabilities":  "256×192, 16 colors, 32 sprites"
                 },
         "memory":  {
                        "type":  "RAM + VRAM",
@@ -875,7 +875,7 @@ window.CONSOLES_DATA = [
                              "ray_tracing":  false,
                              "vrr":  false,
                              "backwards_compatibility":  "N/A",
-                             "other":  "RF switch, Sega My Card (cu Card Catcher), SN76489AN"
+                             "other":  "RF switch, Sega My Card (with Card Catcher), SN76489AN"
                          },
         "advantages":  [
                            "Exceeded sales estimates in first year",
@@ -914,7 +914,7 @@ window.CONSOLES_DATA = [
                    ],
         "image":  "assets/images/consoles/nes.webp",
         "cpu":  {
-                    "architecture":  "Ricoh 2A03 / 2A07 (bazat pe MOS 6502)",
+                    "architecture":  "Ricoh 2A03 / 2A07 (based on MOS 6502)",
                     "proces_nm":  "2.0 µm",
                     "cores":  "1C",
                     "frequency":  "1.79 / 1.66 MHz",
@@ -925,7 +925,7 @@ window.CONSOLES_DATA = [
                     "units":  "Custom",
                     "frequency":  "5.37 MHz",
                     "tflops":  "N/A",
-                    "capabilities":  "256×240, 54 culori, max. 25 simultan"
+                    "capabilities":  "256×240, 54 colors, max. 25 simultaneous"
                 },
         "memory":  {
                        "type":  "RAM + VRAM + sprite RAM",
@@ -948,7 +948,7 @@ window.CONSOLES_DATA = [
                              "ray_tracing":  false,
                              "vrr":  false,
                              "backwards_compatibility":  "N/A",
-                             "other":  "D-pad, Zapper, R.O.B., 10NES, Sigiliul Oficial de Calitate"
+                             "other":  "D-pad, Zapper, R.O.B., 10NES, Official Seal of Quality"
                          },
         "advantages":  [
                            "Relaunched the North American market after the 1983 crash",
@@ -994,11 +994,11 @@ window.CONSOLES_DATA = [
                     "tdp":  "~5W"
                 },
         "gpu":  {
-                    "architecture":  "VDP (bazat pe TMS9918, Modul IV)",
+                    "architecture":  "VDP (based on TMS9918, Mode 4)",
                     "units":  "Custom",
                     "frequency":  "10.74 MHz",
                     "tflops":  "N/A",
-                    "capabilities":  "256×192, 32 culori simultan din 64, 64 sprite-uri"
+                    "capabilities":  "256×192, 32 simultaneous colors out of 64, 64 sprites"
                 },
         "memory":  {
                        "type":  "RAM + VRAM",
@@ -1056,7 +1056,7 @@ window.CONSOLES_DATA = [
                    ],
         "image":  "assets/images/consoles/atari-7800.webp",
         "cpu":  {
-                    "architecture":  "Atari SALLY (6502 personalizat)",
+                    "architecture":  "Atari SALLY (custom 6502)",
                     "proces_nm":  "N/A",
                     "cores":  "1C",
                     "frequency":  "1.79 MHz (1.19 MHz in 2600 mode)",
@@ -1067,7 +1067,7 @@ window.CONSOLES_DATA = [
                     "units":  "Custom",
                     "frequency":  "7.16 MHz",
                     "tflops":  "N/A",
-                    "capabilities":  "100 sprite-uri, 256 culori, 25 culori/linie"
+                    "capabilities":  "100 sprites, 256 colors, 25 colors per line"
                 },
         "memory":  {
                        "type":  "RAM",
@@ -1137,7 +1137,7 @@ window.CONSOLES_DATA = [
                    ],
         "image":  "assets/images/consoles/pc-engine.webp",
         "cpu":  {
-                    "architecture":  "HuC6280 (derivat MOS 6502/WDC 65C02)",
+                    "architecture":  "HuC6280 (derived from MOS 6502/WDC 65C02)",
                     "proces_nm":  "N/A",
                     "cores":  "1C",
                     "frequency":  "1.79 MHz / 7.16 MHz",
@@ -1148,7 +1148,7 @@ window.CONSOLES_DATA = [
                     "units":  "Dual 16-bit GPU",
                     "frequency":  "7.16 MHz",
                     "tflops":  "N/A",
-                    "capabilities":  "VRAM 64 KB, 64 sprite-uri (max. 16/linie), 512 culori (482 simultan)"
+                    "capabilities":  "64 KB VRAM, 64 sprites (max. 16 per line), 512 colors (482 simultaneous)"
                 },
         "memory":  {
                        "type":  "RAM + MMU",
@@ -1157,7 +1157,7 @@ window.CONSOLES_DATA = [
                        "bandwidth":  "N/A"
                    },
         "storage":  {
-                        "type":  "HuCard + CD-ROM² (extensie)",
+                        "type":  "HuCard + CD-ROM² (add-on)",
                         "interface":  "HuCard / CD-ROM",
                         "speed":  "N/A"
                     },
@@ -1232,7 +1232,7 @@ window.CONSOLES_DATA = [
                     "tdp":  "~10W"
                 },
         "gpu":  {
-                    "architecture":  "VDP (Yamaha), derivat din System 16",
+                    "architecture":  "VDP (Yamaha), derived from System 16",
                     "units":  "Custom",
                     "frequency":  "7.6 MHz",
                     "tflops":  "N/A",
@@ -1240,7 +1240,7 @@ window.CONSOLES_DATA = [
                 },
         "memory":  {
                        "type":  "RAM",
-                       "capacity":  "64 KB RAM + 64 KB VRAM + 8 KB RAM audio",
+                       "capacity":  "64 KB RAM + 64 KB VRAM + 8 KB audio RAM",
                        "bus":  "16-bit",
                        "bandwidth":  "N/A"
                    },
@@ -1388,7 +1388,7 @@ window.CONSOLES_DATA = [
                     "architecture":  "VL65NC02 (Mikey)",
                     "proces_nm":  "N/A",
                     "cores":  "1C",
-                    "frequency":  "4 MHz (medie 3,6 MHz)",
+                    "frequency":  "4 MHz (average 3.6 MHz)",
                     "tdp":  "~2W"
                 },
         "gpu":  {
@@ -1550,12 +1550,12 @@ window.CONSOLES_DATA = [
         "memory":  {
                        "type":  "RAM",
                        "capacity":  "64 KB",
-                       "bus":  "24-bit (date grafice)",
+                       "bus":  "24-bit (graphics data)",
                        "bandwidth":  "N/A"
                    },
         "storage":  {
                         "type":  "Cartridge",
-                        "interface":  "ROM (max 330 Mb, ulterior peste 700 Mb)",
+                        "interface":  "ROM (max 330 Mb, later over 700 Mb)",
                         "speed":  "N/A"
                     },
         "output_video":  {
@@ -1568,7 +1568,7 @@ window.CONSOLES_DATA = [
                              "ray_tracing":  false,
                              "vrr":  false,
                              "backwards_compatibility":  "N/A",
-                             "other":  "Paritate MVS/AES, card de memorie JEIDA ver. 3, benzi de sprite-uri"
+                             "other":  "MVS/AES parity, JEIDA ver. 3 memory card, sprite strips"
                          },
         "advantages":  [
                            "True parity between arcade and home experience.",
@@ -1611,7 +1611,7 @@ window.CONSOLES_DATA = [
                    ],
         "image":  "assets/images/consoles/snes.webp",
         "cpu":  {
-                    "architecture":  "Ricoh 5A22 (derivat WDC 65C816)",
+                    "architecture":  "Ricoh 5A22 (derived from WDC 65C816)",
                     "proces_nm":  "1.0 µm",
                     "cores":  "1C",
                     "frequency":  "1.79-3.58 MHz",
@@ -1622,11 +1622,11 @@ window.CONSOLES_DATA = [
                     "units":  "2 PPU chips",
                     "frequency":  "3.58 MHz",
                     "tflops":  "N/A",
-                    "capabilities":  "Mode 7, 32.768 culori (256 simultan), 128 sprite-uri"
+                    "capabilities":  "Mode 7, 32,768 colors (256 simultaneous), 128 sprites"
                 },
         "memory":  {
-                       "type":  "WRAM + VRAM + RAM audio",
-                       "capacity":  "128 KB RAM, 64 KB VRAM, 64 KB RAM audio",
+                       "type":  "WRAM + VRAM + audio RAM",
+                       "capacity":  "128 KB RAM, 64 KB VRAM, 64 KB audio RAM",
                        "bus":  "16-bit",
                        "bandwidth":  "N/A"
                    },
@@ -1645,7 +1645,7 @@ window.CONSOLES_DATA = [
                              "ray_tracing":  false,
                              "vrr":  false,
                              "backwards_compatibility":  "N/A",
-                             "other":  "Mode 7, Super FX/Super FX2, DSP, SA-1, subsistem audio Sony"
+                             "other":  "Mode 7, Super FX/Super FX2, DSP, SA-1, Sony audio subsystem"
                          },
         "advantages":  [
                            "Superior graphics and audio for its generation.",
@@ -1718,7 +1718,7 @@ window.CONSOLES_DATA = [
                 },
         "memory":  {
                        "type":  "RAM",
-                       "capacity":  "1 MB (extensibil; +1,5 MB cu DVC)",
+                       "capacity":  "1 MB (expandable; +1.5 MB with DVC)",
                        "bus":  "16-bit",
                        "bandwidth":  "N/A"
                    },
@@ -1792,7 +1792,7 @@ window.CONSOLES_DATA = [
                 },
         "gpu":  {
                     "architecture":  "Two video co-processors",
-                    "units":  "9-16 milioane pixeli/sec",
+                    "units":  "9-16 million pixels/sec",
                     "frequency":  "N/A",
                     "tflops":  "N/A",
                     "capabilities":  "640×480 interpolated, 320×240 native, textured 3D graphics"
@@ -1938,10 +1938,10 @@ window.CONSOLES_DATA = [
                 },
         "gpu":  {
                     "architecture":  "GPU custom",
-                    "units":  "360.000 poligoane/sec",
+                    "units":  "360,000 polygons/sec",
                     "frequency":  "33.8 MHz",
                     "tflops":  "N/A",
-                    "capabilities":  "16,7 milioane culori (True Color), texture mapping"
+                    "capabilities":  "16.7 million colors (True Color), texture mapping"
                 },
         "memory":  {
                        "type":  "RAM + VRAM",
@@ -1964,7 +1964,7 @@ window.CONSOLES_DATA = [
                              "ray_tracing":  false,
                              "vrr":  false,
                              "backwards_compatibility":  "N/A",
-                             "other":  "Audio 16-bit 24 canale, DualShock (1997), simboluri geometrice pe butoane"
+                             "other":  "16-bit audio with 24 channels, DualShock (1997), geometric symbols on the buttons"
                          },
         "advantages":  [
                            "First platform to exceed 100 million units sold.",
@@ -2021,7 +2021,7 @@ window.CONSOLES_DATA = [
                     "tdp":  "~25W"
                 },
         "gpu":  {
-                    "architecture":  "VDP1 (sprite-uri/poligoane) + VDP2 (fundaluri)",
+                    "architecture":  "VDP1 (sprites/polygons) + VDP2 (backgrounds)",
                     "units":  "Dual video processors",
                     "frequency":  "28.6 MHz",
                     "tflops":  "N/A",
@@ -2035,7 +2035,7 @@ window.CONSOLES_DATA = [
                    },
         "storage":  {
                         "type":  "CD-ROM",
-                        "interface":  "CD-ROM (cu procesor Hitachi SH-1)",
+                        "interface":  "CD-ROM (with Hitachi SH-1 processor)",
                         "speed":  "2x"
                     },
         "output_video":  {
@@ -2087,7 +2087,7 @@ window.CONSOLES_DATA = [
                    ],
         "image":  "assets/images/consoles/nintendo-64.webp",
         "cpu":  {
-                    "architecture":  "NEC VR4300 (bazat pe MIPS R4300i)",
+                    "architecture":  "NEC VR4300 (based on MIPS R4300i)",
                     "proces_nm":  "350 nm",
                     "cores":  "1C",
                     "frequency":  "93.75 MHz",
@@ -2102,7 +2102,7 @@ window.CONSOLES_DATA = [
                 },
         "memory":  {
                        "type":  "RDRAM (Rambus)",
-                       "capacity":  "4 MB (extensibil la 8 MB via Expansion Pak)",
+                       "capacity":  "4 MB (expandable to 8 MB via Expansion Pak)",
                        "bus":  "9-bit",
                        "bandwidth":  "562 MB/s"
                    },
@@ -2325,7 +2325,7 @@ window.CONSOLES_DATA = [
                              "ray_tracing":  false,
                              "vrr":  false,
                              "backwards_compatibility":  "N/A",
-                             "other":  "Modem integrat (33.6k/56k), VMU, Windows CE, NAOMI arcade hardware"
+                             "other":  "Built-in modem (33.6k/56k), VMU, Windows CE, NAOMI arcade hardware"
                          },
         "advantages":  [
                            "First console with integrated modem and online gaming",
@@ -3102,8 +3102,8 @@ window.CONSOLES_DATA = [
                        "bandwidth":  "3.9 GB/s"
                    },
         "storage":  {
-                        "type":  "Flash intern 512 MB",
-                        "interface":  "NAND + card SD",
+                        "type":  "512 MB internal flash",
+                        "interface":  "NAND + SD card",
                         "speed":  "N/A"
                     },
         "output_video":  {
@@ -3192,7 +3192,7 @@ window.CONSOLES_DATA = [
         "technologies":  {
                              "ray_tracing":  false,
                              "vrr":  false,
-                             "backwards_compatibility":  "PS1/PS2 (modele timpurii)",
+                             "backwards_compatibility":  "PS1/PS2 (early models)",
                              "other":  "Blu-ray"
                          },
         "advantages":  [
@@ -3384,7 +3384,7 @@ window.CONSOLES_DATA = [
                              "ray_tracing":  false,
                              "vrr":  false,
                              "backwards_compatibility":  "PSP (digital), PS1",
-                             "other":  "Ecran tactil frontal + touchpad spate, Sixaxis, Remote Play PS4/PS3"
+                             "other":  "Front touchscreen + rear touchpad, Sixaxis, PS4/PS3 Remote Play"
                          },
         "advantages":  [
                            "5-inch OLED screen with vibrant colors (original model)",
@@ -3723,7 +3723,7 @@ window.CONSOLES_DATA = [
                        "bandwidth":  "25.6 GB/s"
                    },
         "storage":  {
-                        "type":  "Flash intern 32 GB / 64 GB (OLED)",
+                        "type":  "32 GB / 64 GB (OLED) internal flash",
                         "interface":  "eMMC",
                         "speed":  "~100 MB/s"
                     },
@@ -3812,7 +3812,7 @@ window.CONSOLES_DATA = [
                     "units":  "36 CUs (PS5), +45% performance on PS5 Pro",
                     "frequency":  "2.23 GHz",
                     "tflops":  "10.28 TFLOPS (PS5)",
-                    "capabilities":  "Ray tracing avansat (2-3x mai rapid pe Pro), PSSR"
+                    "capabilities":  "Advanced ray tracing (2-3x faster on Pro), PSSR"
                 },
         "memory":  {
                        "type":  "GDDR6",
@@ -3823,13 +3823,13 @@ window.CONSOLES_DATA = [
         "storage":  {
                         "type":  "Custom NVMe SSD 825 GB/1 TB (PS5), 2 TB (PS5 Pro)",
                         "interface":  "PCIe 4.0",
-                        "speed":  "5.5 GB/s (raw), 8-9 GB/s efectiv (compresie)"
+                        "speed":  "5.5 GB/s (raw), 8-9 GB/s effective (compression)"
                     },
         "output_video":  {
                              "resolution":  "4K (targeting 60-120 FPS), 8K in select cases",
                              "refresh":  "120 Hz",
                              "hdr":  "HDR10",
-                             "upscaling":  "PSSR (PS5 Pro), metode clasice pe PS5"
+                             "upscaling":  "PSSR (PS5 Pro), classic methods on PS5"
                          },
         "technologies":  {
                              "ray_tracing":  true,

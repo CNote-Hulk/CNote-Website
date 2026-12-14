@@ -2,7 +2,7 @@
     {
         "cpu": {
             "frequency": "N/A",
-            "architecture": "Diode-transistor logic",
+            "architecture": "Logică diodă-tranzistor",
             "proces_nm": "N/A",
             "tdp": "~5W",
             "cores": "N/A"
@@ -27,15 +27,15 @@
             "Necesită suprapuneri pentru grafică"
         ],
         "output_video": {
-            "resolution": "RF output",
+            "resolution": "Ieșire RF",
             "refresh": "60 Hz",
             "upscaling": "N/A",
             "hdr": "N/A"
         },
         "storage": {
             "speed": "N/A",
-            "interface": "Jumper",
-            "type": "Game cards (circuit boards with jumpers)"
+            "interface": "Jumperi",
+            "type": "Plăci de joc (circuite imprimate cu jumperi)"
         },
         "name": "Magnavox Odyssey",
         "technologies": {
@@ -48,7 +48,7 @@
             "units": "N/A",
             "tflops": "N/A",
             "capabilities": "3 puncte + 1 linie verticală",
-            "architecture": "Analog",
+            "architecture": "Analogic",
             "frequency": "N/A"
         },
         "manufacturer": "Magnavox",
@@ -65,7 +65,7 @@
         "generation": 1,
         "manufacturer": "Atari",
         "gpu": {
-            "architecture": "Analog",
+            "architecture": "Analogic",
             "frequency": "N/A",
             "tflops": "N/A",
             "units": "N/A",
@@ -84,7 +84,7 @@
             "interface": "N/A"
         },
         "output_video": {
-            "resolution": "RF output",
+            "resolution": "Ieșire RF",
             "refresh": "60 Hz",
             "hdr": "N/A",
             "upscaling": "N/A"
@@ -94,7 +94,7 @@
         "release": 1975,
         "cpu": {
             "frequency": "N/A",
-            "architecture": "LSI integrated circuits",
+            "architecture": "Circuite integrate LSI",
             "proces_nm": "N/A",
             "tdp": "~5W",
             "cores": "N/A"
@@ -130,7 +130,7 @@
         "release": 1976,
         "cpu": {
             "tdp": "~5W",
-            "cores": "Single integrated chip",
+            "cores": "Un singur cip integrat",
             "frequency": "N/A",
             "architecture": "GI AY-3-8500 (Telstar), AY-3-8700 (Combat), MOS Technology MPS-7600 (Arcade)",
             "proces_nm": "N/A"
@@ -167,21 +167,21 @@
             "vrr": false
         },
         "storage": {
-            "interface": "Proprietary (Arcade)",
-            "type": "Cartridges (Arcade model only)",
+            "interface": "Proprietar (Arcade)",
+            "type": "Cartușe (doar modelul Arcade)",
             "speed": "N/A"
         },
         "output_video": {
             "hdr": "N/A",
             "upscaling": "N/A",
-            "resolution": "RF output",
+            "resolution": "Ieșire RF",
             "refresh": "60 Hz"
         },
         "generation": 1,
         "manufacturer": "Coleco",
         "gpu": {
             "frequency": "N/A",
-            "architecture": "Integrated graphics",
+            "architecture": "Grafică integrată",
             "tflops": "N/A",
             "units": "N/A",
             "capabilities": "Jocuri cu mingea și paleta, variante de culoare (Colortron), pe cartușe (Arcade)"
@@ -205,7 +205,7 @@
             "cores": "1C"
         },
         "memory": {
-            "capacity": "128 bytes",
+            "capacity": "128 de octeți",
             "bus": "8-bit",
             "type": "RAM",
             "bandwidth": "N/A"
@@ -233,20 +233,20 @@
         "gpu": {
             "capabilities": "Sprite/câmp de joc",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizat",
             "frequency": "1.19 MHz",
             "architecture": "TIA"
         },
         "storage": {
             "interface": "ROM",
-            "type": "Cartridge",
+            "type": "Cartuș",
             "speed": "N/A"
         },
         "name": "Atari 2600",
         "technologies": {
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
-            "other": "Cartridge pioneer",
+            "other": "Pionier al cartușelor",
             "vrr": false
         },
         "output_video": {
@@ -287,7 +287,7 @@
             "Joystick-uri în formă de stea care limitează mișcarea fluidelor"
         ],
         "memory": {
-            "capacity": "128 bytes",
+            "capacity": "128 de octeți",
             "bus": "8-bit",
             "bandwidth": "N/A",
             "type": "RAM"
@@ -303,7 +303,7 @@
         ],
         "gpu": {
             "capabilities": "128 octeți",
-            "units": "Custom",
+            "units": "Personalizat",
             "tflops": "N/A",
             "frequency": "N/A",
             "architecture": "Intel 8244/8245"
@@ -325,8 +325,8 @@
         "name": "Magnavox Odyssey 2",
         "storage": {
             "speed": "N/A",
-            "interface": "Cartridge",
-            "type": "Cartridge ROM"
+            "interface": "Cartuș",
+            "type": "Cartuș ROM"
         },
         "history": "<strong>Context Istoric</strong><br><br>La sfârșitul anilor 1970, Atari 2600 domina piața consolelor de acasă datorită sistemului de cartușe interschimbabile și bibliotecii în continuă creștere. Magnavox, pionierul absolut al consolelor de acasă cu Odyssey original din 1972, pierduse teren semnificativ în fața Atari. Compania mamă Philips căuta o modalitate de a reintra pe piață cu un produs diferențiat care să ofere mai mult decât Atari — o fuziune între o consolă de jocuri și un calculator personal.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Odyssey 2 a fost proiectat în jurul a două idei distinctive: o tastatură cu membrană QWERTY alfanumerică integrată direct în consolă și un set extins de periferice. Procesorul Intel 8048 la 5,37 MHz și cipul video Intel 8244 ofereau 160×200 pixeli, 16 culori și 4 sprite-uri monocrome. Tastatura permitea introducerea numelor pentru scoruri și programare simplă prin cartușul Computer Intro!. Modulul de sinteză vocală Voice adăuga vorbire și muzică jocurilor compatibile, fără a fi obligatoriu. În Europa, modulul de șah C7010 conținea propriul procesor secundar NSC800 — o abordare inovatoare, dar costisitoare.<br><br><strong>Lansare</strong><br><br>Odyssey 2 a fost lansat în septembrie 1978 în America de Nord la prețul de 179 USD. În Europa, consola a apărut în decembrie 1978 sub numele Philips Videopac G7000. Japonia a primit consola în septembrie 1982 la prețul ridicat de 49.800 de yeni, făcând-o o raritate pentru colecționari. Brazilia și Peru au primit versiuni localizate în portugheză. Magnavox era renumit pentru adăugarea unui semn de exclamare la sfârșitul titlurilor — K.C. Munchkin!, Killer Bees!, Pick-axe Pete! — o strategie de marketing devenită iconică.<br><br><strong>Impact pe Piață</strong><br><br>Cu aproximativ 2 milioane de unități vândute, Odyssey 2 s-a clasat pe locul trei în vânzările de dinainte de 1983, după Atari 2600 și Intellivision. Aproximativ 50 de jocuri au fost lansate în America de Nord, iar Ed Averett a programat singur 24 dintre ele. K.C. Munchkin! — echivalentul Pac-Man pentru Odyssey 2 — a fost retras de pe piață în urma unui proces câștigat de Atari în apel. Succesul consolei a variat dramatic în funcție de regiune: în Brazilia și Europa, unde a primit un suport mai consistent, a performat semnificativ mai bine decât în America de Nord. Producția a încetat oficial pe 20 martie 1984.<br><br><strong>Moștenire</strong><br><br>Magnavox Odyssey 2 rămâne o consolă vizionară care a anticipat convergența dintre consolă și calculator cu cel puțin un deceniu. Tastatura integrată, sinteza vocală și jocurile hibride Master Strategy — care combinau tabla fizică cu experiența digitală — erau idei înaintea timpului lor. Biblioteca sa emană o identitate vizuală distinctivă și inconfundabilă. Limitările grafice, bazate pe caractere predefinite în BIOS, au împiedicat-o să concureze vizual cu Atari, dar inovațiile în sinteza vocală rămân puncte de referință în evoluția hardware-ului video.",
         "dimensions": {
@@ -347,8 +347,8 @@
         },
         "storage": {
             "speed": "N/A",
-            "interface": "Cartridge",
-            "type": "Cartridge ROM"
+            "interface": "Cartuș",
+            "type": "Cartuș ROM"
         },
         "output_video": {
             "hdr": "N/A",
@@ -363,7 +363,7 @@
             "frequency": "N/A",
             "capabilities": "Câmp de joc pe bază de plăci, 16 culori",
             "tflops": "N/A",
-            "units": "8 sprites hardware"
+            "units": "8 sprite-uri hardware"
         },
         "image": "assets/images/consoles/intellivision.webp",
         "advantages": [
@@ -383,7 +383,7 @@
             "Acordurile de licențiere au forțat oprirea producției în 1990"
         ],
         "memory": {
-            "capacity": "1456 bytes",
+            "capacity": "1456 de octeți",
             "bus": "16-bit",
             "bandwidth": "N/A",
             "type": "RAM"
@@ -423,7 +423,7 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "ROM Cartridge"
+            "type": "Cartuș ROM"
         },
         "technologies": {
             "ray_tracing": false,
@@ -443,7 +443,7 @@
         },
         "release": 1979,
         "memory": {
-            "capacity": "64 bytes",
+            "capacity": "64 de octeți",
             "type": "RAM",
             "bandwidth": "N/A",
             "bus": "8-bit"
@@ -476,7 +476,7 @@
             "frequency": "1.79 MHz",
             "architecture": "ANTIC/GTIA",
             "capabilities": "Jucător/rachetă",
-            "units": "Custom",
+            "units": "Personalizat",
             "tflops": "N/A"
         },
         "name": "Atari 5200",
@@ -484,12 +484,12 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Analog controller"
+            "other": "Controler analogic"
         },
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Cartuș"
         },
         "output_video": {
             "resolution": "320×192",
@@ -536,7 +536,7 @@
             "architecture": "TMS9918A",
             "frequency": "10.74 MHz",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizat",
             "capabilities": "32 sprite-uri"
         },
         "manufacturer": "Coleco",
@@ -548,7 +548,7 @@
             "upscaling": "N/A"
         },
         "technologies": {
-            "backwards_compatibility": "Atari 2600 (adapter)",
+            "backwards_compatibility": "Atari 2600 (adaptor)",
             "ray_tracing": false,
             "other": "Porturi arcade",
             "vrr": false
@@ -556,7 +556,7 @@
         "name": "ColecoVision",
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge",
+            "type": "Cartuș",
             "interface": "ROM"
         },
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 1980, piața consolelor era dominată de Atari 2600, dar consumatorii cereau din ce în ce mai mult conversii arcade mai fidele. Jocurile de arcade evoluaseră dramatic față de 1977, când fusese lansat Atari 2600, iar hardware-ul consolei nu mai putea reda corect titluri precum Donkey Kong sau Zaxxon. ColecoVision a apărut ca răspuns direct la această cerere, cu scopul explicit de a aduce arcade-ul acasă.<br><br><strong>Dezvoltarea Consolei</strong><br><br>ColecoVision a fost construit cu componente de înaltă performanță: procesorul Zilog Z80 la 3,58 MHz și chipset-ul grafic TI TMS9918A — același folosit în calculatoarele MSX — care permitea 32 de sprite-uri și o rezoluție de 256×192. Parteneriatul strategic cu Nintendo a permis includerea Donkey Kong ca titlu în pachet, un acord care a transformat consola într-un simbol al fidelității arcade în casă. Arhitectura bazată pe componente standard a facilitat portări arcade rapide și compatibilitatea cu jocurile MSX.<br><br><strong>Lansare</strong><br><br>ColecoVision a fost lansat în august 1982 la prețul de 175 USD — mai scump decât Atari 2600, dar justificat de calitatea grafică superioară. Donkey Kong ca titlu în pachet a servit drept argument de vânzare decisiv. Titluri precum Zaxxon, Smurf: Rescue in Gargamel's Castle, Lady Bug, Venture și Mousetrap au demonstrat puterea sistemului. Modulul de expansiune #1 permitea rularea întregii biblioteci Atari 2600 — o funcție rară de compatibilitate inversă.<br><br><strong>Impact pe Piață</strong><br><br>ColecoVision a vândut aproximativ 6 milioane de unități înainte de criza nord-americană a jocurilor video din 1983, câștigând o cotă semnificativă față de Atari 2600. Consola a demonstrat că publicul era dispus să plătească mai mult pentru calitate arcade autentică. Eșecul calculatorului Adam — care suferea de defecte tehnice grave, inclusiv ștergerea datelor de pe bandă la pornire — a consumat resursele companiei și a deteriorat grav reputația Coleco. Criza nord-americană a jocurilor video din 1983 a lovit toate consolele în egală măsură, iar Coleco nu a putut supraviețui.<br><br><strong>Moștenire</strong><br><br>Inginerii Nintendo au citat ColecoVision ca punct de referință pentru arhitectura Famicom, în special pentru eliminarea flickering-ului grafic. Consola a demonstrat că biblioteca de jocuri și calitatea portărilor arcade sunt mai importante decât prețul de lansare. Astăzi, ColecoVision rămâne apreciat de colecționari și comunitatea homebrew care continuă să producă jocuri noi pe o platformă dovedită din punct de vedere tehnic remarcabil.",
@@ -584,7 +584,8 @@
         "advantages": [
             "Conversii arcade fidele",
             "Donkey Kong ca titlu inclus",
-            "Componente hardware de înaltă performanță"
+            "Componente hardware de înaltă performanță",
+            "Componente hardware performante"
         ],
         "dimensions": {
             "width_mm": 349,
@@ -596,7 +597,7 @@
     {
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 1980, toate consolele de acasă foloseau afișaje raster — imagini construite din pixeli pe ecranul televizorului. Jocurile arcade vectoriale — Asteroids, Battlezone, Tempest — produceau grafică fluidă și clară, imposibil de reprodus fidel pe televizoarele raster ale epocii. Smith Engineering a identificat oportunitatea de a aduce exact această tehnologie vectorială acasă, cu o consolă care includea propriul monitor.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Vectrex a fost dezvoltat de Smith Engineering, o firmă din Santa Monica care prioritiza creativitatea și inovația. Procesorul Motorola 68A09 la 1,5 MHz, 1 KB RAM și 8 KB ROM alimentau un monitor CRT vectorial de 9 inci integrat direct în consolă — eliminând dependența de un televizor. Grafica vectorială producea imagini extraordinar de clare și fără pixelizare. Pentru a compensa lipsa culorii native, fiecare joc includea o suprapunere din plastic colorat aplicată pe ecran — o soluție ingenioasă care oferea iluzia culorii fără a consuma resurse de procesor. Consola a fost comercializată inițial de General Consumer Electronics, iar ulterior de Milton Bradley.<br><br><strong>Lansare</strong><br><br>Vectrex a fost lansat în octombrie 1982 la prețul de 199 USD. Jocul Mine Storm era inclus în ROM-ul consolei — un clone Asteroids. Biblioteca oficială a ajuns la aproximativ 28 de titluri, inclusiv portări fidele de la Cinematronics și Konami. Un accesoriu notabil era 3-D Imager — primul periferic 3D pentru orice consolă, funcționând printr-un disc rotativ cu filtre care sincronizau imaginile pentru fiecare ochi. Light Pen permitea desenul direct pe ecran.<br><br><strong>Impact pe Piață</strong><br><br>Vectrex a ajuns pe piață simultan cu criza nord-americană a jocurilor video din 1983. Presa criticase aspru lipsa culorii native, iar prețurile calculatoarelor precum Commodore 64 scăzuseră dramatic, oferind mult mai multă funcționalitate la prețuri similare. Mine Storm a devenit celebru pentru un bug la nivelul 13 care bloca sistemul — utilizatorii care raportau problema primeau versiunea corectată, Mine Storm II, gratuit, astăzi o piesă extrem de rară. În februarie 1984, Milton Bradley a întrerupt consola, generând pierderi de 31,6 milioane USD.<br><br><strong>Moștenire</strong><br><br>Vectrex rămâne singura consolă de gaming de acasă care a folosit vreodată tehnologia de afișare vectorială — o distincție unică în istoria industriei. Comunitatea homebrew pasionată continuă să creeze jocuri noi pentru platformă. Proiectul Vectrex Mini pe Kickstarter a strâns peste 1,3 milioane USD pentru o versiune miniaturală cu ecran AMOLED, dovedind că inovația vectorială rămâne relevantă și astăzi.",
         "technologies": {
-            "other": "Built-in monitor",
+            "other": "Monitor integrat",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -604,22 +605,22 @@
         "name": "Vectrex",
         "storage": {
             "interface": "ROM",
-            "type": "Cartridge",
+            "type": "Cartuș",
             "speed": "N/A"
         },
         "output_video": {
             "upscaling": "N/A",
             "hdr": "N/A",
-            "resolution": "Vector (no pixels)",
-            "refresh": "Analog"
+            "resolution": "Vectorial (fără pixeli)",
+            "refresh": "Analogic"
         },
         "generation": 2,
         "manufacturer": "GCE",
         "gpu": {
             "capabilities": "Grafică vectorială",
-            "units": "CRT vector",
+            "units": "CRT vectorial",
             "tflops": "N/A",
-            "architecture": "Vector display",
+            "architecture": "Afișaj vectorial",
             "frequency": "N/A"
         },
         "image": "assets/images/consoles/vectrex.webp",
@@ -663,7 +664,7 @@
             "frequency": "5.37 MHz",
             "architecture": "PPU",
             "capabilities": "64 sprite-uri",
-            "units": "Custom",
+            "units": "Personalizat",
             "tflops": "N/A"
         },
         "generation": 3,
@@ -677,14 +678,14 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Cartuș"
         },
         "name": "Nintendo Famicom",
         "technologies": {
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "Famicom Disk System, D-pad, Strict library quality control"
+            "other": "Famicom Disk System, D-pad, control strict al calității bibliotecii de jocuri"
         },
         "memory": {
             "bandwidth": "N/A",
@@ -727,13 +728,13 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge + Sega My Card"
+            "type": "Cartuș + Sega My Card"
         },
         "name": "Sega SG-1000",
         "technologies": {
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
-            "other": "RF switch, Sega My Card (cu Card Catcher), SN76489AN",
+            "other": "Comutator RF, Sega My Card (cu Card Catcher), SN76489AN",
             "vrr": false
         },
         "output_video": {
@@ -748,7 +749,7 @@
             "architecture": "Texas Instruments TMS9918A",
             "frequency": "10.74 MHz",
             "capabilities": "1 KB RAM + 16 KB VRAM",
-            "units": "Custom",
+            "units": "Personalizat",
             "tflops": "N/A"
         },
         "advantages": [
@@ -791,14 +792,14 @@
         "generation": 3,
         "gpu": {
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizat",
             "capabilities": "2 KB RAM + 2 KB VRAM + 256 octeți RAM sprite",
             "architecture": "Ricoh 2C02",
             "frequency": "5.37 MHz"
         },
         "storage": {
-            "type": "Cartridge + Famicom Disk System",
-            "interface": "ROM + proprietary 3-inch floppy disk",
+            "type": "Cartuș + Famicom Disk System",
+            "interface": "ROM + dischetă proprietară de 3 inci",
             "speed": "N/A"
         },
         "technologies": {
@@ -825,9 +826,9 @@
             "tdp": "~5W"
         },
         "memory": {
-            "capacity": "2 KB RAM + 2 KB VRAM + 256 bytes sprite RAM",
+            "capacity": "2 KB RAM + 2 KB VRAM + 256 de octeți RAM pentru sprite-uri",
             "bus": "8-bit",
-            "type": "RAM + VRAM + sprite RAM",
+            "type": "RAM + VRAM + RAM pentru sprite-uri",
             "bandwidth": "N/A"
         },
         "disadvantages": [
@@ -882,7 +883,7 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM + card",
-            "type": "Cartridge + Sega Card"
+            "type": "Cartuș + Sega Card"
         },
         "name": "Sega Master System",
         "technologies": {
@@ -902,7 +903,7 @@
         "gpu": {
             "capabilities": "8 KB RAM + 16 KB VRAM",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizat",
             "architecture": "VDP (bazat pe TMS9918, Modul IV)",
             "frequency": "10.74 MHz"
         },
@@ -917,7 +918,9 @@
     {
         "advantages": [
             "Conversii arcade solide pentru epoca sa",
-            "A fost profitabil datorită costurilor reduse"
+            "A fost profitabil datorită costurilor reduse",
+            "Conversii arcade solide pentru epoca lor",
+            "A fost profitabilă datorită costurilor reduse"
         ],
         "image": "assets/images/consoles/atari-7800.webp",
         "memory": {
@@ -933,7 +936,7 @@
             "Marketingul redus a limitat vânzările"
         ],
         "cpu": {
-            "frequency": "1.79 MHz (1.19 MHz in 2600 mode)",
+            "frequency": "1,79 MHz (1,19 MHz în modul 2600)",
             "architecture": "Atari SALLY (6502 personalizat)",
             "proces_nm": "N/A",
             "tdp": "~5W",
@@ -949,20 +952,20 @@
             "resolution": "160×240 / 320×240"
         },
         "storage": {
-            "type": "Cartridge",
-            "interface": "ROM (with Atari digital signature for 7800 mode)",
+            "type": "Cartuș",
+            "interface": "ROM (cu semnătură digitală Atari pentru modul 7800)",
             "speed": "N/A"
         },
         "name": "Atari 7800",
         "technologies": {
             "vrr": false,
-            "other": "MARIA chip, cartridge digital signature, optional POKEY in cartridge",
+            "other": "Cip MARIA, semnătură digitală a cartușului, POKEY opțional în cartuș",
             "backwards_compatibility": "Atari 2600",
             "ray_tracing": false
         },
         "gpu": {
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizat",
             "capabilities": "4 KB",
             "architecture": "MARIA",
             "frequency": "7.16 MHz"
@@ -982,7 +985,7 @@
             "architecture": "HuC6270 (VDC) + HuC6260 (VCE)",
             "frequency": "7.16 MHz",
             "capabilities": "8 KB RAM; până la 2 MB adresabil",
-            "units": "Dual 16-bit GPU",
+            "units": "GPU dublu pe 16 biți",
             "tflops": "N/A"
         },
         "generation": 4,
@@ -1006,7 +1009,7 @@
             "backwards_compatibility": "N/A"
         },
         "memory": {
-            "capacity": "8 KB RAM; up to 2 MB addressable",
+            "capacity": "8 KB RAM; până la 2 MB adresabili",
             "bus": "8-bit",
             "type": "RAM + MMU",
             "bandwidth": "N/A"
@@ -1036,13 +1039,13 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "PC Engine (Japan, HE-SYSTEM)",
+                    "label": "PC Engine (Japonia, HE-SYSTEM)",
                     "width_mm": 135,
                     "height_mm": 36,
                     "depth_mm": 135
                 },
                 {
-                    "label": "TurboGrafx-16 (North America)",
+                    "label": "TurboGrafx-16 (America de Nord)",
                     "width_mm": 140,
                     "height_mm": 36,
                     "depth_mm": 230
@@ -1058,7 +1061,7 @@
         "gpu": {
             "architecture": "VDP (Yamaha), derivat din System 16",
             "frequency": "7.6 MHz",
-            "units": "Custom",
+            "units": "Personalizat",
             "tflops": "N/A",
             "capabilities": "paletă de 512 culori; 61 de culori simultane"
         },
@@ -1072,7 +1075,7 @@
         },
         "storage": {
             "interface": "ROM / CD-ROM",
-            "type": "Cartridge + Sega CD (add-on)",
+            "type": "Cartuș + Sega CD (accesoriu)",
             "speed": "N/A"
         },
         "name": "Sega Genesis",
@@ -1163,7 +1166,7 @@
         "release": 1989,
         "history": "<strong>Context Istoric</strong><br><br>La sfârșitul anilor 1980, piața dispozitivelor portabile de gaming era dominată de dispozitive cu un singur joc. Atari Lynx (1989) și Sega Game Gear (1990) urmau să ofere ecrane color cu iluminare din spate — dar cu costuri energetice ridicate. Nintendo observase că publicul portabil nu cerea neapărat putere grafică maximă, ci durată de viață a bateriei, durabilitate și jocuri accesibile. Gunpei Yokoi și echipa R&D1 au pornit de la premisa că un dispozitiv mai simplu, mai ieftin și mai durabil putea câștiga piața împotriva alternativelor tehnic superioare.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Game Boy a fost proiectat în jurul filozofiei „putere deliberat redusă”: procesorul Sharp LR35902 la 4,19 MHz, 8 KB RAM și 8 KB VRAM, cu un ecran LCD de 160×144 pixeli care afișa doar tonuri verde-gri. Această alegere reducea consumul de energie, permițând o durată de viață a bateriei de 15–30 de ore cu patru baterii AA. Carcasa robustă din plastic rezista la căderi și șocuri. Link Cable permitea conexiuni multiplayer între două console. Bundle-ul cu Tetris în majoritatea regiunilor a fost alegerea strategică decisivă: un joc simplu, dar hipnotic, accesibil oricui.<br><br><strong>Lansare</strong><br><br>Game Boy a fost lansat în aprilie 1989 în Japonia și în iulie 1989 în America de Nord, la prețul de 89,99 USD incluzând Tetris. Față de Atari Lynx (179,99 USD cu 4–5 ore de autonomie) și viitorul Sega Game Gear (150 USD cu 3–5 ore de autonomie), propunerea Nintendo era clar mai accesibilă și mai practică. Tetris a vândut 30–35 de milioane de exemplare pe Game Boy — prima dată când un joc portabil a depășit barierele demografice ale gaming-ului tradițional, atrăgând părinți, bunici și profesioniști.<br><br><strong>Impact pe Piață</strong><br><br>Game Boy a vândut peste 118 milioane de unități cumulate împreună cu Game Boy Color — cel mai bine vândut dispozitiv portabil al epocii. Biblioteca de peste 1.000 de jocuri includea titluri definitorii: The Legend of Zelda: Link's Awakening, Pokémon Roșu/Albastru, Super Mario Land, Tetris. Game Boy Pocket (1996) a adus un ecran cu contrast îmbunătățit, iar Game Boy Color (1998) a introdus culoarea cu compatibilitate inversă completă — o decizie rară în industrie.<br><br><strong>Moștenire</strong><br><br>Game Boy a demonstrat că în designul portabil, durata de viață a bateriei și durabilitatea sunt mai valoroase decât performanța grafică. Această lecție a influențat toate dispozitivele portabile ulterioare. Game Boy Advance (2001) a continuat linia cu un salt la 32 de biți menținând compatibilitatea inversă. Nintendo DS (2004) a moștenit filozofia accesibilității. Conceptul de „putere deliberat redusă pentru funcționalitate maximă” rămâne relevant în designul modern al dispozitivelor portabile.",
         "gpu": {
-            "architecture": "Custom LCD",
+            "architecture": "LCD personalizat",
             "frequency": "N/A",
             "units": "N/A",
             "tflops": "N/A",
@@ -1180,13 +1183,13 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Cartuș"
         },
         "technologies": {
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Link Cable"
+            "other": "Cablu de legătură"
         },
         "name": "Game Boy",
         "dimensions": {
@@ -1233,7 +1236,7 @@
         ],
         "gpu": {
             "frequency": "16 MHz",
-            "architecture": "Custom Suzy (16-bit CMOS)",
+            "architecture": "Suzy personalizat (CMOS pe 16 biți)",
             "capabilities": "Scalare, rotație și distorsiune sprite",
             "tflops": "N/A",
             "units": "N/A"
@@ -1244,7 +1247,7 @@
             "hdr": "N/A",
             "upscaling": "N/A",
             "refresh": "60 Hz",
-            "resolution": "160×102 color LCD (3.5\")"
+            "resolution": "LCD color 160×102 (3,5\")"
         },
         "name": "Atari Lynx",
         "technologies": {
@@ -1256,7 +1259,7 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Cartuș"
         },
         "history": "<strong>Context Istoric</strong><br><br>La sfârșitul anilor 1980, piața dispozitivelor portabile era dominată de Game Boy — accesibil, dar monocrom. Nu existau handheld-uri cu ecran color cu iluminare din spate. Epyx, o companie de jocuri cu experiență în titluri arcade, a identificat oportunitatea de a crea primul dispozitiv portabil cu ecran LCD color și capacități grafice avansate, anticipând că publicul va prefera calitatea vizuală față de autonomia extinsă a bateriei.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Lynx a început ca proiectul „Handy”, creat de echipa Epyx formată din Dave Morse, RJ Mical și Dave Needle. Hardware-ul combina un CPU VL65NC02 (Mikey) la 4 MHz cu un chip grafic Suzy pe 16 biți la 16 MHz. Sistemul integra 64 KB RAM, un ecran LCD color de 3,5 inci la 160×102 pixeli cu o paletă de 4.096 de culori și 16 culori pe scanline. Consola se remarca prin scalarea hardware, rotația și distorsiunea sprite-urilor — capacități grafice fără precedent pentru un dispozitiv portabil. Designul era ambidextru, cu posibilitatea de a roti imaginea 180° prin software. După dificultățile financiare ale Epyx, Atari a preluat producția și lansarea comercială.<br><br><strong>Lansare</strong><br><br>Atari Lynx a fost lansat în septembrie 1989 la prețul de 179,99 USD — exact dublul prețului Game Boy. Lynx I era voluminos și necesita șase baterii AA pentru o autonomie de aproximativ 4–5 ore. Lynx II (1991) a redus dimensiunile, a adăugat sunet stereo pentru căști și un mod Power Save, ridicând autonomia la 5–6 ore. Platforma a primit 73 de jocuri oficiale, inclusiv California Games, Blue Lightning, Stunrunner și Batman Returns. Comlynx permitea multiplayer prin cablu cu suport teoretic pentru până la 17–18 jucători.<br><br><strong>Impact pe Piață</strong><br><br>Avantajele tehnice nu au compensat prețul ridicat, consumul mare de energie și dimensiunile voluminoase. Game Boy oferea 15–30 de ore de autonomie față de 4–5 ore ale Lynx — un dezavantaj decisiv pentru publicul portabil. Sega Game Gear a adăugat presiune suplimentară pe segmentul color. Atari și-a mutat treptat atenția spre Jaguar, iar Lynx a rămas fără suport consistent.<br><br><strong>Moștenire</strong><br><br>Atari Lynx rămâne recunoscut ca primul handheld din lume cu ecran LCD color cu iluminare din spate — o distincție istorică clară. Capacitățile de scalare hardware și rotație ale cipului Suzy au anticipat funcții care aveau să devină standard abia în generațiile ulterioare. Astăzi, consola își menține relevanța prin scena homebrew, modding cu ecrane moderne și recunoașterea istorică ca pionier al handheld-urilor color.",
         "dimensions": {
@@ -1310,12 +1313,12 @@
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 1990, Game Boy de la Nintendo domina piața portabilă cu o cotă covârșitoare, în ciuda ecranului monocrom. Sega, puternic prezentă pe piața consolelor de acasă cu Genesis, nu avusese niciun dispozitiv portabil. Atari Lynx lansase primul handheld color în 1989, dar nu reușise să amenințe Game Boy. Sega a decis să intre pe piața portabilă cu o consolă care ar oferi experiența Master System într-un format portabil cu ecran color — un argument puternic pe hârtie.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Game Gear a fost proiectat ca o versiune portabilă a Master System: procesorul Zilog Z80 la 3,579 MHz, 8 KB RAM și VDP-ul inspirat din SMS produceau 160×144 pixeli color cu 4.096 de culori disponibile. Ecranul LCD de 3,5 inci era iluminat din spate — un avantaj vizibil față de ecranul nelit al Game Boy. Un adaptor opțional permitea rularea cartușelor originale Master System, extinzând imediat biblioteca disponibilă cu sute de titluri existente.<br><br><strong>Lansare</strong><br><br>Game Gear a fost lansat în octombrie 1990 în Japonia și în 1991 în America de Nord și Europa la un preț de aproximativ 150 USD — mai accesibil decât Lynx, dar mai scump decât Game Boy. Titluri exclusive precum Sonic Triple Trouble, Columns și Gunstar Heroes au demonstrat calitatea platformei. Adaptorul TV permitea conectarea Game Gear la un televizor, transformând-o temporar într-o consolă de acasă.<br><br><strong>Impact pe Piață</strong><br><br>Game Gear a vândut peste 11 milioane de unități — o performanță respectabilă, dar incomparabilă cu cele 118+ milioane ale Game Boy. Problema fundamentală era consumul de energie: șase baterii AA ofereau doar 3–5 ore de joc față de 15–30 ore ale Game Boy. Dimensiunile mari și greutatea semnificativă împiedicau portabilitatea. Sega domina segmentul consolelor de acasă cu Genesis, dar nu a reușit să repete succesul pe segmentul portabil.<br><br><strong>Moștenire</strong><br><br>Game Gear rămâne un studiu de caz clasic în designul industrial: hardware-ul superior nu compensează autonomia deficitară a bateriei. Lecția este clară — în dispozitivele portabile, eficiența energetică și comoditatea contează mai mult decât performanța brută. Adaptorul pentru cartușe Master System a demonstrat, de asemenea, valoarea compatibilității inverse ca argument de vânzare.",
         "storage": {
             "interface": "ROM",
-            "type": "Cartridge",
+            "type": "Cartuș",
             "speed": "N/A"
         },
         "name": "Sega Game Gear",
         "technologies": {
-            "other": "Backlit color",
+            "other": "Color, cu iluminare din spate",
             "vrr": false,
             "backwards_compatibility": "SMS (adapter)",
             "ray_tracing": false
@@ -1331,7 +1334,7 @@
         "gpu": {
             "capabilities": "64 sprite-uri",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizat",
             "frequency": "10.74 MHz",
             "architecture": "VDP (SMS)"
         },
@@ -1350,7 +1353,7 @@
             "units": "N/A",
             "tflops": "N/A",
             "frequency": "12 MHz",
-            "architecture": "SNK Custom"
+            "architecture": "SNK personalizat"
         },
         "technologies": {
             "backwards_compatibility": "N/A",
@@ -1361,7 +1364,7 @@
         "name": "Neo Geo AES",
         "storage": {
             "interface": "ROM (max 330 Mb, ulterior peste 700 Mb)",
-            "type": "Cartridge",
+            "type": "Cartuș",
             "speed": "N/A"
         },
         "output_video": {
@@ -1417,7 +1420,7 @@
         },
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge",
+            "type": "Cartuș",
             "interface": "ROM"
         },
         "output_video": {
@@ -1517,10 +1520,10 @@
             "tflops": "N/A",
             "units": "N/A",
             "frequency": "N/A",
-            "architecture": "Custom"
+            "architecture": "Personalizat"
         },
         "storage": {
-            "interface": "CD-ROM Single Speed",
+            "interface": "CD-ROM cu viteză simplă",
             "type": "CD-ROM",
             "speed": "1x"
         },
@@ -1551,7 +1554,7 @@
         "manufacturer": "Panasonic",
         "gpu": {
             "frequency": "N/A",
-            "architecture": "Two video co-processors",
+            "architecture": "Două coprocesoare video",
             "units": "9-16 milioane pixeli/sec",
             "tflops": "N/A",
             "capabilities": "grafică 3D texturată, interpolată 640×480, nativă 320×240"
@@ -1565,7 +1568,7 @@
         },
         "storage": {
             "type": "CD-ROM",
-            "interface": "CD-ROM double-speed",
+            "interface": "CD-ROM cu viteză dublă",
             "speed": "2x (300 KB/s)"
         },
         "output_video": {
@@ -1614,8 +1617,8 @@
         "release": 1993,
         "cpu": {
             "tdp": "~15W",
-            "cores": "1C + 2 RISC",
-            "frequency": "13.295 MHz (68000); 26.591 MHz (Tom/Jerry)",
+            "cores": "1 nucleu + 2 RISC",
+            "frequency": "13,295 MHz (68000); 26,591 MHz (Tom/Jerry)",
             "proces_nm": "N/A",
             "architecture": "Motorola 68000 (16-bit) + Tom (32-bit GPU) + Jerry (32-bit DSP)"
         },
@@ -1642,21 +1645,21 @@
         "generation": 5,
         "gpu": {
             "capabilities": "magistrală de date pe 64 de biți către memorie externă",
-            "units": "32-bit RISC GPU, 64-bit Object Processor, 64-bit Blitter",
+            "units": "GPU RISC pe 32 de biți, procesor de obiecte pe 64 de biți, Blitter pe 64 de biți",
             "tflops": "N/A",
-            "architecture": "Tom (GPU + Object Processor + Blitter)",
+            "architecture": "Tom (GPU + procesor de obiecte + Blitter)",
             "frequency": "26.591 MHz"
         },
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge + Jaguar CD (add-on)",
+            "type": "Cartuș + Jaguar CD (accesoriu)",
             "interface": "ROM / CD-ROM"
         },
         "name": "Atari Jaguar",
         "technologies": {
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
-            "other": "Jaglink (LAN), 16-bit stereo CD sound, open platform since 1999",
+            "other": "Jaglink (LAN), sunet stereo CD pe 16 biți, platformă deschisă din 1999",
             "vrr": false
         },
         "output_video": {
@@ -1696,7 +1699,7 @@
         "id": "playstation-1",
         "release": 1994,
         "cpu": {
-            "architecture": "R3000A 32-bit RISC",
+            "architecture": "R3000A RISC pe 32 de biți",
             "proces_nm": "0.8 µm",
             "frequency": "33.86 MHz",
             "cores": "1C",
@@ -1709,7 +1712,7 @@
             "capabilities": "2 MB RAM, 1 MB VRAM",
             "units": "360.000 poligoane/sec",
             "tflops": "N/A",
-            "architecture": "GPU custom",
+            "architecture": "GPU personalizat",
             "frequency": "33.8 MHz"
         },
         "technologies": {
@@ -1733,13 +1736,13 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Original (SCPH-100x, Japan 1994 / SCPH-1001 NA 1995)",
+                    "label": "Original (SCPH-100x, Japonia 1994 / SCPH-1001 America de Nord 1995)",
                     "width_mm": 301,
                     "height_mm": 45,
                     "depth_mm": 189
                 },
                 {
-                    "label": "PSone (SCPH-101, slim 2000)",
+                    "label": "PSone (SCPH-101, variantă slim, 2000)",
                     "width_mm": 193,
                     "height_mm": 40,
                     "depth_mm": 144
@@ -1760,9 +1763,9 @@
         ],
         "memory": {
             "bus": "32-bit",
-            "type": "Work RAM + VRAM + Sound RAM",
+            "type": "RAM de lucru + VRAM + RAM audio",
             "bandwidth": "N/A",
-            "capacity": "2 MB WRAM, 1.5 MB VRAM, 512 KB Sound RAM"
+            "capacity": "2 MB WRAM, 1,5 MB VRAM, 512 KB RAM audio"
         },
         "image": "assets/images/consoles/sega-saturn.webp",
         "advantages": [
@@ -1774,7 +1777,7 @@
         "id": "sega-saturn",
         "cpu": {
             "frequency": "28.6 MHz × 2",
-            "architecture": "2 × Hitachi SH-2 RISC (32-bit)",
+            "architecture": "2 × Hitachi SH-2 RISC (32 de biți)",
             "proces_nm": "350 nm",
             "tdp": "~25W",
             "cores": "2C"
@@ -1784,7 +1787,7 @@
         "gpu": {
             "frequency": "28.6 MHz",
             "architecture": "VDP1 (sprite-uri/poligoane) + VDP2 (fundaluri)",
-            "units": "Dual video processors",
+            "units": "Procesoare video duale",
             "tflops": "N/A",
             "capabilities": "Cvadrilaterale ca primitive de bază, software VSD"
         },
@@ -1798,7 +1801,7 @@
         },
         "name": "Sega Saturn",
         "technologies": {
-            "other": "Motorola 68EC000 audio @ 11.3 MHz, Yamaha YMF292 SCSP (32 channels), 4MB RAM cartridge",
+            "other": "Motorola 68EC000 audio la 11,3 MHz, Yamaha YMF292 SCSP (32 de canale), cartuș RAM de 4 MB",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -1826,11 +1829,11 @@
             "proces_nm": "350 nm"
         },
         "disadvantages": [
-            "Limited capacity: 64 MB cartridge vs 650 MB CD.",
-            "High production costs raised game prices.",
-            "Alienation of third-party developers (Square, Enix migrate to Sony).",
-            "Small library: only 388 official titles.",
-            "Aggressive compression for textures and sound, no FMV."
+            "Capacitate limitată: cartuș de 64 MB față de CD de 650 MB.",
+            "Costurile mari de producție au scumpit jocurile.",
+            "Dezvoltatorii terți s-au îndepărtat (Square și Enix au trecut la Sony).",
+            "Bibliotecă mică: doar 388 de titluri oficiale.",
+            "Compresie agresivă pentru texturi și sunet, fără FMV."
         ],
         "memory": {
             "capacity": "4 MB (extensibil la 8 MB via Expansion Pak)",
@@ -1840,18 +1843,18 @@
         },
         "image": "assets/images/consoles/nintendo-64.webp",
         "advantages": [
-            "First with analog stick as standard feature.",
-            "Four player ports integrated natively.",
-            "Nearly nonexistent loading times thanks to cartridges.",
-            "Trilinear filtering for smooth textures and anti-aliasing.",
-            "Library with high-quality games and major innovations."
+            "Prima consolă cu stick analogic ca dotare standard.",
+            "Patru porturi pentru controllere integrate nativ.",
+            "Timpi de încărcare aproape inexistenți datorită cartușelor.",
+            "Filtrare trilineară pentru texturi fine și anti-aliasing.",
+            "Bibliotecă de jocuri de înaltă calitate și inovații majore."
         ],
         "generation": 5,
         "manufacturer": "Nintendo",
         "gpu": {
             "units": "Reality Immersion Technology",
             "tflops": "N/A",
-            "capabilities": "Z-buffer, AA, trilinear filtering, unified memory",
+            "capabilities": "Z-buffer, anti-aliasing, filtrare trilineară, memorie unificată",
             "architecture": "Reality Coprocessor (RCP)",
             "frequency": "62.5 MHz"
         },
@@ -1859,13 +1862,13 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Standard analog stick, 4 player ports, 16-bit 44.1 kHz audio, Dolby Pro Logic, 16:9 format"
+            "other": "Stick analogic standard, 4 porturi pentru controllere, audio pe 16 biți la 44,1 kHz, Dolby Pro Logic, format 16:9"
         },
         "name": "Nintendo 64",
         "storage": {
             "speed": "~5 MB/s",
             "interface": "ROM (up to 64 MB)",
-            "type": "Cartridge (Game Paks)"
+            "type": "Cartuș (Game Pak)"
         },
         "output_video": {
             "hdr": "N/A",
@@ -1915,7 +1918,7 @@
         "history": "<strong>Context Istoric</strong><br><br>La sfârșitul anilor 1990, Game Boy domina piața portabilă cu o cotă covârșitoare, dar concurența din partea Game Gear și Lynx arătase că publicul dorea culoare. Succesul Pokémon Roșu și Albastru (1996) crease o bază masivă de utilizatori Game Boy care cereau mai mult. Nintendo trebuia să răspundă cu culoare fără a abandona baza de utilizatori existentă — o provocare delicată de compatibilitate.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Game Boy Color a fost proiectat ca o evoluție atentă a Game Boy, nu o platformă nouă. Procesorul Sharp LR35902 a fost dublat la 8,39 MHz față de 4,19 MHz al originalului. RAM-ul a crescut la 32 KB, iar o paletă de 56 de culori (32 simultane) a înlocuit tonurile verde-gri. Dimensiunea ecranului a rămas identică la 160×144 pixeli. Decizia crucială a fost compatibilitatea inversă completă: toate jocurile originale Game Boy rulau pe GBC, multe primind îmbunătățiri de culoare automate sau specifice.<br><br><strong>Lansare</strong><br><br>Game Boy Color a fost lansat în octombrie 1998 în Japonia și noiembrie 1998 în America de Nord la prețul de 79,99 USD. Pokémon Auriu și Argintiu au fost lansate simultan ca exclusive GBC — o mișcare strategică care a asigurat adoptarea imediată. Portul infraroșu permitea schimbul de date între console fără cablu.<br><br><strong>Impact pe Piață</strong><br><br>Game Boy Color a vândut peste 32 de milioane de unități proprii, aducând totalul liniei Game Boy la peste 118 milioane combinate. Pokémon Auriu/Argintiu a vândut peste 23 de milioane de exemplare. Compatibilitatea inversă le-a permis utilizatorilor Game Boy să adopte GBC fără a-și abandona jocurile existente — o decizie rară în industrie care a recompensat loialitatea bazei de utilizatori.<br><br><strong>Moștenire</strong><br><br>Game Boy Color a demonstrat că o evoluție graduală cu compatibilitate inversă este mai eficientă comercial decât o ruptură radicală. Lecția a fost aplicată din nou cu Game Boy Advance (2001), care a menținut compatibilitatea cu GBC și Game Boy. Pokémon Auriu/Argintiu ca killer app exclusiv a arătat că un singur titlu major poate valida o platformă nouă aproape instantaneu.",
         "storage": {
             "interface": "ROM",
-            "type": "Cartridge",
+            "type": "Cartuș",
             "speed": "N/A"
         },
         "name": "Game Boy Color",
@@ -1935,7 +1938,7 @@
         "manufacturer": "Nintendo",
         "gpu": {
             "frequency": "N/A",
-            "architecture": "Custom LCD",
+            "architecture": "LCD personalizat",
             "capabilities": "Z-buffer, AA, filtrare triliniară, memorie unificată",
             "units": "N/A",
             "tflops": "N/A"
@@ -1978,7 +1981,7 @@
         "history": "<strong>Context Istoric</strong><br><br>La sfârșitul anilor 1990, piața portabilă era dominată covârșitor de Game Boy Color. Nicio altă companie nu reușise să penetreze semnificativ această piață. SNK, recunoscută pentru calitatea arcade și Neo Geo AES, dorea să aducă calitatea jocurilor de luptă în segmentul portabil — o nișă neacoperită de Game Boy, care nu excelase niciodată în jocurile de luptă.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Neo Geo Pocket a fost proiectat în jurul unui joystick cu microîntrerupător cu o senzație tactilă distinctă — o alegere deliberată față de D-pad-ul standard al Game Boy. Procesorul Toshiba TLCS-900H la 6,144 MHz, 12 KB RAM și un GPU personalizat produceau 160×152 pixeli monocromi. Autonomia de peste 30 de ore cu două baterii AA reprezenta un avantaj clar față de Game Gear.<br><br><strong>Lansare</strong><br><br>Neo Geo Pocket a fost lansat în martie 1998 în Japonia la prețul de 7.800 de yeni. Titluri exclusive precum King of Fighters R-1, Fatal Fury: First Contact și Samurai Shodown! constituiau atracția principală. Consola era monocromă — o limitare față de Game Boy Color, care apăruse deja pe piață cu ecran color.<br><br><strong>Impact pe Piață</strong><br><br>Neo Geo Pocket a vândut aproximativ 1,2 milioane de unități — o cifră modestă față de cele 118+ milioane ale liniei Game Boy. Ecranul monocrom a plasat consola într-un dezavantaj imediat față de Game Boy Color, lansat câteva luni mai târziu. Publicul nu a fost convins să abandoneze ecosistemul Nintendo pentru o alternativă cu o bibliotecă limitată.<br><br><strong>Moștenire</strong><br><br>Neo Geo Pocket a rămas în istoria industriei ca un produs cu design excelent — joystick-ul cu microîntrerupător este lăudat de colecționari și astăzi — dar cu un timing slab și o piață greșită. SNK a urmat rapid cu Neo Geo Pocket Color (1999), dar nu a putut schimba fundamental echilibrul. Joystick-ul mecanic al NGP a influențat indirect designul unor controllere ulterioare și rămâne o preferință a entuziaștilor jocurilor de luptă.",
         "output_video": {
             "refresh": "60 Hz",
-            "resolution": "160×152 mono",
+            "resolution": "160×152 monocrom",
             "hdr": "N/A",
             "upscaling": "N/A"
         },
@@ -1986,20 +1989,20 @@
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "Clicky joystick"
+            "other": "Joystick cu clic mecanic"
         },
         "name": "Neo Geo Pocket",
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Cartuș"
         },
         "gpu": {
             "capabilities": "40 de sprite-uri",
             "tflops": "N/A",
             "units": "N/A",
             "frequency": "N/A",
-            "architecture": "Custom"
+            "architecture": "Personalizat"
         },
         "generation": 5,
         "manufacturer": "SNK",
@@ -2033,7 +2036,7 @@
         "gpu": {
             "frequency": "100 MHz",
             "architecture": "NEC PowerVR2 CLX2",
-            "units": "3-7M poly/s",
+            "units": "3–7 mil. poligoane/s",
             "tflops": "N/A",
             "capabilities": "64 sprite-uri"
         },
@@ -2042,7 +2045,9 @@
         "advantages": [
             "Joystick excelent cu clic",
             "Durata lungă de viață a bateriei",
-            "Jocuri SNK"
+            "Jocuri SNK",
+            "Bibliotecă creativă și experimentală (peste 600 de jocuri)",
+            "Jocuri emblematice: Sonic Adventure, Shenmue, PSO, Soulcalibur"
         ],
         "image": "assets/images/consoles/sega-dreamcast.webp",
         "memory": {
@@ -2054,7 +2059,9 @@
         "disadvantages": [
             "Numai monocrom",
             "Durata de viață scurtă",
-            "Bibliotecă mică"
+            "Bibliotecă mică",
+            "Fără protecție DRM: piraterie ușoară și exploit MIL-CD",
+            "Pierderile financiare au forțat retragerea în 15 luni"
         ],
         "cpu": {
             "frequency": "200 MHz",
@@ -2075,7 +2082,7 @@
     {
         "storage": {
             "interface": "ROM",
-            "type": "Cartridge",
+            "type": "Cartuș",
             "speed": "N/A"
         },
         "name": "Neo Geo Pocket Color",
@@ -2095,7 +2102,7 @@
         "generation": 5,
         "gpu": {
             "frequency": "N/A",
-            "architecture": "Custom",
+            "architecture": "Personalizat",
             "capabilities": "T&L, randare amânată",
             "units": "N/A",
             "tflops": "N/A"
@@ -2169,20 +2176,20 @@
         "generation": 5,
         "gpu": {
             "frequency": "N/A",
-            "architecture": "Custom",
+            "architecture": "Personalizat",
             "capabilities": "64 sprite-uri",
             "tflops": "N/A",
             "units": "N/A"
         },
         "storage": {
-            "type": "Cartridge",
+            "type": "Cartuș",
             "interface": "ROM",
             "speed": "N/A"
         },
         "technologies": {
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
-            "other": "Vertical/Horizontal play",
+            "other": "Joc vertical/orizontal",
             "vrr": false
         },
         "name": "WonderSwan",
@@ -2215,12 +2222,14 @@
         "advantages": [
             "Design ultra-subțire",
             "O baterie AA (30h+)",
-            "Orientare rotativă"
+            "Orientare rotativă",
+            "Bibliotecă uriașă, peste 3.800 de titluri",
+            "Durată de viață excepțională, de 13 ani"
         ],
         "image": "assets/images/consoles/ps2.webp",
         "id": "playstation-2",
         "cpu": {
-            "cores": "8 units",
+            "cores": "8 unități",
             "tdp": "~50W",
             "architecture": "Emotion Engine",
             "proces_nm": "180 nm",
@@ -2250,7 +2259,7 @@
         },
         "technologies": {
             "vrr": false,
-            "other": "DVD playback, Network Adaptor, EyeToy",
+            "other": "Redare DVD, Network Adaptor, EyeToy",
             "ray_tracing": false,
             "backwards_compatibility": "PS1"
         },
@@ -2294,7 +2303,8 @@
         },
         "disadvantages": [
             "Arhitectura Emotion Engine a fost dificilă pentru echipele mici",
-            "Online-ul a apărut mai târziu decât rivalii"
+            "Online-ul a apărut mai târziu decât rivalii",
+            "Baterii AA"
         ],
         "advantages": [
             "Consola cea mai bine vândută, peste 160 de milioane de unități",
@@ -2306,16 +2316,16 @@
         "manufacturer": "Nintendo",
         "generation": 6,
         "gpu": {
-            "architecture": "Custom 2D",
+            "architecture": "2D personalizat",
             "frequency": "N/A",
-            "capabilities": "N/A",
+            "capabilities": "128 de sprite-uri, rotație",
             "tflops": "N/A",
             "units": "N/A"
         },
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Cartuș"
         },
         "technologies": {
             "ray_tracing": false,
@@ -2345,7 +2355,7 @@
     {
         "gpu": {
             "capabilities": "128 sprite-uri, rotație",
-            "units": "6-12M poly/s",
+            "units": "6–12 mil. poligoane/s",
             "tflops": "N/A",
             "frequency": "162 MHz",
             "architecture": "ATI Flipper"
@@ -2359,8 +2369,8 @@
             "hdr": "N/A"
         },
         "storage": {
-            "interface": "Proprietary",
-            "type": "GameCube Game Disc (8 cm, 1.5 GB)",
+            "interface": "Proprietar",
+            "type": "Disc de joc GameCube (8 cm, 1,5 GB)",
             "speed": "N/A"
         },
         "name": "Nintendo GameCube",
@@ -2384,18 +2394,21 @@
             "bandwidth": "2.6 GB/s",
             "type": "MoSys 1T-SRAM",
             "bus": "64-bit",
-            "capacity": "24 MB (Main) + 3 MB (Video) + 16 MB (A/D Buffer)"
+            "capacity": "24 MB (principală) + 3 MB (video) + 16 MB (buffer A/D)"
         },
         "disadvantages": [
             "Fără iluminare din spate (original)",
             "Ecran mic",
-            "Baterii AA"
+            "Baterii AA",
+            "Avantajul de lansare al PS2 și compatibilitatea cu PS1",
+            "Atenție împărțită între GameCube și Game Boy Advance"
         ],
         "advantages": [
             "Grafică aproape SNES",
             "Compatibilitate retroactivă GB/GBC",
             "Bibliotecă excelentă",
-            "Factor de formă ergonomic"
+            "Factor de formă ergonomic",
+            "Conectivitate GBA și Game Boy Player pentru biblioteca portabilă"
         ],
         "image": "assets/images/consoles/nintendo-gamecube.webp",
         "dimensions": {
@@ -2440,7 +2453,7 @@
         "manufacturer": "Microsoft",
         "generation": 6,
         "gpu": {
-            "units": "4 pipelines",
+            "units": "4 pipeline-uri",
             "tflops": "~0.02 TFLOPS",
             "capabilities": "T\\u0026L",
             "architecture": "NVIDIA NV2A",
@@ -2448,7 +2461,7 @@
         },
         "technologies": {
             "vrr": false,
-            "other": "Xbox Live pioneer",
+            "other": "Pionier Xbox Live",
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
         },
@@ -2475,11 +2488,11 @@
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 2000, Game Boy Advance domina piața portabilă, dar era tehnic limitat. Sony pregătea PSP — o consolă portabilă cu hardware apropiat de PlayStation 2 — amenințând direct dominanța Nintendo pe segmentul portabil. Nintendo, sub conducerea lui Satoru Iwata, a ales să nu concureze pe specificații, ci să inoveze conceptul de interacțiune cu jocul, adresând noi audiențe care nu mai jucaseră niciodată.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Nintendo DS a fost proiectat ca o reinventare radicală a conceptului de consolă portabilă: ecran dublu cu touchscreen rezistiv în partea de jos, un digitizer care permitea input cu stiloul. Configurația includea două procesoare — ARM9 la 67 MHz și ARM7 la 33 MHz — 4 MB RAM, Wi-Fi integrat și microfon. Ecranul superior (256×192) și touchscreen-ul inferior (256×192) permiteau afișarea simultană a conținutului diferit. Compatibilitatea cu cartușele GBA era completă printr-un slot dedicat.<br><br><strong>Lansare</strong><br><br>Nintendo DS a fost lansat în America de Nord în noiembrie 2004 și în Japonia în decembrie 2004 la prețul de 149,99 USD. Nintendo a poziționat intenționat DS-ul ca un „al treilea pilon” alături de Game Boy Advance și GameCube — nu ca un succesor direct. Brain Age (Dr. Kawashima's Brain Training) a transformat DS-ul într-un fenomen cultural, vânzând peste 35 de milioane de exemplare și atrăgând o audiență adultă care nu mai jucase niciodată jocuri video.<br><br><strong>Impact pe Piață</strong><br><br>Nintendo DS a vândut 154,88 milioane de unități cumulate (DS, DS Lite, DSi, DSi XL) — a doua cea mai bine vândută consolă Nintendo după Wii. DS Lite (2006) cu luminozitate îmbunătățită și DSi (2008) cu camere digitale integrate au menținut platforma relevantă. Pokémon Diamond/Pearl, Mario Kart DS și New Super Mario Bros. erau titluri cu vânzări depășind 10 milioane fiecare. Wi-Fi Connection a introdus multiplayer online accesibil pe o consolă portabilă.<br><br><strong>Moștenire</strong><br><br>Nintendo DS a demonstrat că inovarea interacțiunii poate depăși avantajele tehnice ale concurenților. PSP, cu hardware superior, nu a reușit să egaleze DS-ul pe piața portabilă globală. Conceptul de ecran dublu și touchscreen-ul au influențat direct designul Nintendo 3DS și au anticipat interfețele tactile care aveau să devină standard pe smartphone-uri și tablete.",
         "storage": {
             "interface": "ROM",
-            "type": "Cartridge",
+            "type": "Cartuș",
             "speed": "N/A"
         },
         "technologies": {
-            "other": "Touch screen, Wi-Fi",
+            "other": "Ecran tactil, Wi-Fi",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "GBA"
@@ -2495,7 +2508,7 @@
         "manufacturer": "Nintendo",
         "gpu": {
             "frequency": "67 MHz",
-            "architecture": "Custom 3D",
+            "architecture": "3D personalizat",
             "units": "N/A",
             "tflops": "N/A",
             "capabilities": "T\\u0026L, PS"
@@ -2556,7 +2569,8 @@
             "Ecran dublu cu atingere",
             "Compatibilitate retroactivă GBA",
             "Wi-Fi integrat",
-            "Microfon"
+            "Microfon",
+            "Remote Play pentru conectarea la PlayStation 3"
         ],
         "image": "assets/images/consoles/psp.webp",
         "memory": {
@@ -2568,11 +2582,12 @@
         "disadvantages": [
             "Grafică 3D limitată",
             "Rezoluție scăzută",
-            "Construcție din plastic"
+            "Construcție din plastic",
+            "Apariția smartphone-urilor (iPhone) a eliminat nevoia unui dispozitiv dedicat"
         ],
         "storage": {
             "type": "UMD (1.8 GB)",
-            "interface": "Optical + Memory Stick PRO Duo",
+            "interface": "Optic + Memory Stick PRO Duo",
             "speed": "~2 MB/s"
         },
         "name": "PlayStation Portable",
@@ -2617,11 +2632,11 @@
             "frequency": "500 MHz",
             "architecture": "ATI Xenos",
             "capabilities": "32 MB (64 MB PSP-2000+)",
-            "units": "240 shaders",
+            "units": "240 de shadere",
             "tflops": "0.24 TFLOPS"
         },
         "storage": {
-            "type": "2.5\" HDD",
+            "type": "HDD de 2,5\"",
             "interface": "SATA",
             "speed": "~100 MB/s"
         },
@@ -2630,7 +2645,7 @@
             "vrr": false,
             "other": "Wi-Fi, Redare la distanță, Interfață XMB, Browser web",
             "ray_tracing": false,
-            "backwards_compatibility": "Xbox (select)"
+            "backwards_compatibility": "Xbox (selectate)"
         },
         "output_video": {
             "upscaling": "N/A",
@@ -2658,7 +2673,8 @@
             "Concurență pierdută în fața Nintendo DS (peste 150 de milioane de unități)",
             "Probleme masive de piraterie prin intermediul firmware-ului personalizat",
             "Format UMD lent abandonat pentru video",
-            "Ascensiunea smartphone-urilor (iPhone) a eliminat nevoia de dispozitive dedicate"
+            "Ascensiunea smartphone-urilor (iPhone) a eliminat nevoia de dispozitive dedicate",
+            "Modelul original era zgomotos și se supraîncălzea"
         ],
         "advantages": [
             "Peste 80 de milioane de unități vândute",
@@ -2763,7 +2779,7 @@
         "gpu": {
             "frequency": "500 MHz",
             "architecture": "RSX Reality Synthesizer",
-            "capabilities": "N/A",
+            "capabilities": "256 MB GDDR3 VRAM",
             "units": "24 ROPs",
             "tflops": "0.23 TFLOPS"
         },
@@ -2775,7 +2791,7 @@
         },
         "name": "PlayStation 3",
         "storage": {
-            "type": "2.5\" HDD",
+            "type": "HDD de 2,5\"",
             "interface": "SATA",
             "speed": "~100 MB/s"
         },
@@ -2789,7 +2805,8 @@
             "Fără ieșire HD nativă",
             "Serviciile online oficiale sunt închise",
             "Unele revizii au eliminat suportul pentru GameCube",
-            "Mișcările repetitive pot cauza disconfort"
+            "Mișcările repetitive pot cauza disconfort",
+            "Vândută inițial în pierdere"
         ],
         "memory": {
             "capacity": "256 + 256 MB",
@@ -2802,7 +2819,8 @@
             "Controlul mișcării este intuitiv pentru publicul larg",
             "Bibliotecă vastă cu titluri first-party foarte puternice",
             "Modelul RVL-001 rulează nativ jocuri GameCube",
-            "Cost redus și opțiuni de modificare solide"
+            "Cost redus și opțiuni de modificare solide",
+            "87 de milioane de unități vândute"
         ],
         "id": "playstation-3",
         "release": 2006,
@@ -2876,13 +2894,13 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge + SD"
+            "type": "Cartuș + SD"
         },
         "name": "Nintendo 3DS",
         "technologies": {
             "backwards_compatibility": "DS",
             "ray_tracing": false,
-            "other": "Glasses-free 3D",
+            "other": "3D fără ochelari",
             "vrr": false
         },
         "output_video": {
@@ -2931,12 +2949,12 @@
             "frequency": "200 MHz",
             "capabilities": "3D autostereoscopic",
             "tflops": "N/A",
-            "units": "128 cores"
+            "units": "128 de nuclee"
         },
         "storage": {
             "speed": "N/A",
-            "type": "Game Card + Memory Card",
-            "interface": "Proprietary (up to 32GB)"
+            "type": "Card de joc + card de memorie",
+            "interface": "Proprietar (până la 32 GB)"
         },
         "name": "PlayStation Vita",
         "technologies": {
@@ -2960,13 +2978,15 @@
         "disadvantages": [
             "3D obositor pentru ochi",
             "Hardware modest",
-            "Baterie slabă"
+            "Baterie slabă",
+            "A pierdut competiția cu smartphone-urile și cu Nintendo 3DS"
         ],
         "advantages": [
             "3D fără ochelari",
             "Compatibilitate retroactivă DS",
             "StreetPass",
-            "Bibliotecă vastă"
+            "Bibliotecă vastă",
+            "Comunitate activă de modding și homebrew în 2025–2026"
         ],
         "image": "assets/images/consoles/ps-vita.webp",
         "id": "ps-vita",
@@ -2981,7 +3001,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "PCH-1000 (original OLED, 2011 Japan / 2012 NA)",
+                    "label": "PCH-1000 (original OLED, 2011 Japonia / 2012 America de Nord)",
                     "width_mm": 183.6,
                     "height_mm": 85.1,
                     "depth_mm": 18.6
@@ -3008,7 +3028,7 @@
             "architecture": "AMD GX2",
             "capabilities": "512 MB",
             "tflops": "0.35 TFLOPS",
-            "units": "320 shaders"
+            "units": "320 de shadere"
         },
         "technologies": {
             "backwards_compatibility": "Wii",
@@ -3031,7 +3051,8 @@
         "disadvantages": [
             "Eșec comercial cu doar 15-16 milioane de unități vândute",
             "Carduri de memorie proprietare extrem de scumpe (32 GB = 120 USD)",
-            "Am pierdut concurența în fața smartphone-urilor și a Nintendo 3DS"
+            "Am pierdut concurența în fața smartphone-urilor și a Nintendo 3DS",
+            "Autonomia bateriei GamePad-ului este modestă"
         ],
         "memory": {
             "type": "DDR3",
@@ -3064,7 +3085,7 @@
                     "depth_mm": 233
                 },
                 {
-                    "label": "GamePad controller",
+                    "label": "Controller GamePad",
                     "width_mm": 259.8,
                     "height_mm": 109,
                     "depth_mm": 51.5
@@ -3077,7 +3098,7 @@
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 2010, PlayStation 3 termina generația cu performanțe solide, dar cu o reputație complicată — prețul inițial ridicat, arhitectura dificilă Cell și avansul de un an al Xbox 360 costaseră Sony cotă importantă de piață. Microsoft anunțase Xbox One cu controverse legate de DRM și conexiunea obligatorie la internet. Sony a identificat oportunitatea de a reveni în fruntea industriei cu un mesaj simplu: pentru gameri, fără restricții.<br><br><strong>Dezvoltarea Consolei</strong><br><br>PS4 a fost proiectat cu un APU AMD Jaguar semi-custom cu 8 nuclee la 1,6 GHz și GPU AMD Radeon la 1,84 TFLOPS — o arhitectură x86-64 complet nouă față de Cell, mult mai ușor de programat. 8 GB GDDR5 la 176 GB/s oferea lățime de bandă excepțională. Un HDD de 500 GB sau 1 TB la 5.400 RPM, unitate Blu-ray și port USB 3.0 completau configurația. DualShock 4 a adăugat un touchpad, bară LED și butonul Share pentru capturi de ecran și streaming. Camera PlayStation opțională activa PlayStation VR.<br><br><strong>Lansare</strong><br><br>PS4 a fost anunțat în februarie 2013 și lansat în America de Nord pe 15 noiembrie 2013, la prețul de 399 USD — cu 100 USD mai puțin decât Xbox One. Mesajul de la E3 2013 — un video demonstrând pur și simplu partajarea fizică a jocurilor — a devenit viral imediat, câștigând o bătălie de percepție împotriva Microsoft. Killzone: Shadow Fall și Resogun au fost titlurile de lansare.<br><br><strong>Impact pe Piață</strong><br><br>PS4 a vândut peste 117 milioane de unități — a doua cea mai bine vândută consolă de acasă din istoria Sony, după PS2. Exclusive definitorii — The Last of Us Part II, God of War (2018), Horizon Zero Dawn, Spider-Man, Ghost of Tsushima și Death Stranding — au stabilit standardele pentru jocurile cinematice single-player. PS4 Pro (2016) a adus redare 4K checkerboard și HDR. PlayStation VR (2016) a fost prima inițiativă VR accesibilă pe o consolă mainstream.<br><br><strong>Moștenire</strong><br><br>PS4 a repoziționat Sony ca lider incontestabil al generației, revenind pe primul loc după o generație dificilă cu PS3. A demonstrat că un mesaj de marketing clar — „pentru gameri” — poate fi la fel de important ca specificațiile hardware. Biblioteca PS4 rămâne accesibilă prin compatibilitate inversă pe PS5, iar în 2026 consola continuă să ofere acces la titluri cross-gen la prețuri reduse.",
         "output_video": {
             "upscaling": "Checkerboard (Pro)",
-            "hdr": "PS4 Pro only",
+            "hdr": "Doar PS4 Pro",
             "resolution": "1080p",
             "refresh": "60 Hz"
         },
@@ -3094,18 +3115,20 @@
             "speed": "5.400 RPM"
         },
         "gpu": {
-            "architecture": "Semi-custom AMD Radeon",
+            "architecture": "AMD Radeon semi-personalizat",
             "frequency": "800 MHz",
             "units": "18 CUs",
             "tflops": "1.84 TFLOPS",
-            "capabilities": "N/A"
+            "capabilities": "Compute"
         },
         "generation": 8,
         "manufacturer": "Sony",
         "image": "assets/images/consoles/ps4.webp",
         "advantages": [
             "Permite redarea în afara televizorului direct pe GamePad",
-            "Bibliotecă proprie valoroasă pentru ecosistemul Nintendo"
+            "Bibliotecă proprie valoroasă pentru ecosistemul Nintendo",
+            "Exclusivități Sony puternice și variate",
+            "Punct de intrare accesibil în PlayStation VR"
         ],
         "disadvantages": [
             "Marketingul confuz a limitat adoptarea",
@@ -3121,7 +3144,7 @@
         },
         "cpu": {
             "frequency": "1.6 GHz",
-            "architecture": "Semi-custom AMD Jaguar (APU)",
+            "architecture": "AMD Jaguar semi-personalizat (APU)",
             "proces_nm": "28 nm",
             "tdp": "~150W",
             "cores": "8C/8T"
@@ -3159,7 +3182,7 @@
     {
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 2010, Xbox 360 terminase generația pe locul doi după PS3 în volume globale, dar dominase America de Nord. Microsoft dorea să transforme Xbox One nu doar într-o consolă, ci în hub-ul multimedia central al living room-ului — un singur dispozitiv pentru jocuri, televiziune, filme și muzică. Kinect 2.0 îmbunătățit era conceput ca elementul central al experienței, nu ca accesoriu opțional.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Xbox One folosea un CPU AMD Jaguar cu 8 nuclee la 1,75 GHz și GPU GCN 1.1 la 1,3 TFLOPS — inferior față de PS4 (1,84 TFLOPS). 8 GB DDR3 și HDMI-In pentru integrarea TV completau un dispozitiv proiectat ca centru multimedia. Kinect 2.0 era obligatoriu la lansare, crescând prețul. Familia a evoluat semnificativ: Xbox One S (2016) a adăugat suport HDR10 și redare 4K UHD Blu-ray; Xbox One X (2017) a atins 6 TFLOPS pentru performanță 4K nativă; Xbox One S All-Digital a eliminat unitatea optică.<br><br><strong>Lansare</strong><br><br>Xbox One a fost lansat pe 22 noiembrie 2013, la prețul de 499 USD — cu 100 USD mai mult decât PS4 — incluzând Kinect 2.0. Controversele pre-lansare privind DRM și conexiunea obligatorie la internet au generat reacții negative puternice, forțând Microsoft să anuleze acele politici. Titanfall (2014) a fost primul titlu exclusiv major, dar a apărut simultan pe Xbox 360.<br><br><strong>Impact pe Piață</strong><br><br>Xbox One a vândut aproximativ 50 de milioane de unități — mai puțin decât PS4 (117 milioane). Cu toate acestea, Xbox Game Pass — introdus în 2017 — a schimbat modelul de afaceri al platformei, oferind acces la o bibliotecă vastă printr-un abonament lunar. Compatibilitatea inversă cu Xbox 360 și Xbox original era un diferențiator unic față de PS4, care nu oferea compatibilitate inversă.<br><br><strong>Moștenire</strong><br><br>Xbox One a pierdut bătălia vânzărilor împotriva PS4, dar a câștigat bătălia viitorului prin Game Pass. Serviciul de abonament a redefinit modelul de distribuție a jocurilor și a influențat direct Xbox Series X/S. Compatibilitatea inversă extinsă pe trei generații Xbox rămâne un avantaj distinct al ecosistemului Microsoft față de concurență.",
         "storage": {
-            "type": "2.5\" HDD",
+            "type": "HDD de 2,5\"",
             "interface": "SATA II",
             "speed": "~100 MB/s"
         },
@@ -3167,7 +3190,7 @@
             "vrr": false,
             "other": "Orbis OS, Share Play, PS VR",
             "ray_tracing": false,
-            "backwards_compatibility": "Original Xbox + Xbox 360 (select)"
+            "backwards_compatibility": "Xbox original + Xbox 360 (selectate)"
         },
         "name": "Xbox One",
         "output_video": {
@@ -3216,7 +3239,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Xbox One (Day One / launch, 2013)",
+                    "label": "Xbox One (Day One / lansare, 2013)",
                     "width_mm": 333,
                     "height_mm": 79,
                     "depth_mm": 274
@@ -3245,7 +3268,7 @@
         "technologies": {
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
-            "other": "Joy-Con with HD Rumble, IR camera, Nintendo Switch Online",
+            "other": "Joy-Con cu HD Rumble, cameră IR, Nintendo Switch Online",
             "vrr": false
         },
         "name": "Nintendo Switch",
@@ -3256,7 +3279,7 @@
         },
         "output_video": {
             "refresh": "60 Hz",
-            "resolution": "1080p via HDMI",
+            "resolution": "1080p prin HDMI",
             "upscaling": "N/A",
             "hdr": "N/A"
         },
@@ -3267,7 +3290,7 @@
             "tflops": "0.4 TFLOPS",
             "capabilities": "N/A",
             "architecture": "NVIDIA Maxwell",
-            "frequency": "768 MHz (docked)"
+            "frequency": "768 MHz (în dock)"
         },
         "history": "<strong>Context Istoric</strong><br><br>La mijlocul anilor 2010, Nintendo se afla într-o poziție dificilă: Wii U eșuase comercial cu 13,56 milioane de unități, iar 3DS era în declin. Piața consolelor portabile era amenințată de smartphone-uri, iar piața consolelor de acasă era dominată de PS4 și Xbox One. Nintendo trebuia să reinventeze complet formula hardware și să găsească un concept care să funcționeze simultan în ambele segmente.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Nintendo Switch a fost proiectat ca o consolă hibridă: un dispozitiv portabil care se conecta la televizor prin intermediul unui dock. Procesorul NVIDIA Tegra X1 la 1,02 GHz (portabil) și 1,02 GHz (conectat) și GPU-ul NVIDIA Maxwell cu 256 nuclee CUDA la 768 MHz ofereau o platformă eficientă energetic. Joy-Con detașabil cu HD Rumble (feedback haptic granular), cameră IR și senzori de mișcare completau inovația de interacțiune. Nintendo Switch Online oferea acces la jocuri clasice NES, SNES și ulterior N64 și Game Boy. Problema Joy-Con drift — uzura axei stick-ului analogic — a devenit un punct sensibil persistent al platformei.<br><br><strong>Lansare</strong><br><br>Nintendo Switch a fost lansat la nivel global pe 3 martie 2017, la prețul de 299,99 USD. The Legend of Zelda: Breath of the Wild ca titlu de lansare a primit recenzii universale de 10/10 și a demonstrat imediat că Nintendo nu renunțase la ambițiile creative. Super Mario Odyssey (octombrie 2017), Mario Kart 8 Deluxe și Splatoon 2 au consolidat lansarea. Switch OLED (2021) a adus un ecran mai mare de 7 inci, iar Switch Lite (2019) o variantă portabilă exclusiv mai accesibilă.<br><br><strong>Impact pe Piață</strong><br><br>Nintendo Switch a vândut 155,37 milioane de unități până la sfârșitul anului 2025 — depășind Nintendo DS și devenind cea mai bine vândută consolă Nintendo din istorie. Animal Crossing: New Horizons (2020) a vândut 43+ milioane de exemplare, devenind un fenomen cultural global amplificat de pandemia COVID-19. Mario Kart 8 Deluxe a vândut 67+ milioane de exemplare — cel mai bine vândut joc din istoria Nintendo.<br><br><strong>Moștenire</strong><br><br>Nintendo Switch a validat definitiv conceptul de consolă hibridă ca direcție majoră a industriei. A demonstrat că experiența utilizatorului și accesibilitatea pot depăși avantajele tehnice ale concurenților. Nintendo Switch 2, lansat în iunie 2025, continuă această filozofie cu un salt tehnologic semnificativ, confirmând că hibriditatea a devenit identitatea centrală a brandului Nintendo.",
         "release": 2017,
@@ -3301,7 +3324,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "HAC-001 (original, handheld mode, 2017)",
+                    "label": "HAC-001 (original, mod portabil, 2017)",
                     "width_mm": 239,
                     "height_mm": 102,
                     "depth_mm": 13.9
@@ -3345,7 +3368,7 @@
             "tdp": "~200W",
             "proces_nm": "7 nm",
             "architecture": "AMD Zen 2",
-            "frequency": "up to 3.5 GHz (variable)"
+            "frequency": "până la 3,5 GHz (variabil)"
         },
         "release": 2020,
         "id": "playstation-5",
@@ -3354,23 +3377,23 @@
             "hdr": "HDR10",
             "upscaling": "PSSR (PS5 Pro), metode clasice pe PS5",
             "refresh": "120 Hz",
-            "resolution": "4K (targeting 60-120 FPS), 8K in select cases"
+            "resolution": "4K (țintă 60–120 FPS), 8K în cazuri selecte"
         },
         "storage": {
-            "type": "Custom NVMe SSD 825 GB/1 TB (PS5), 2 TB (PS5 Pro)",
+            "type": "SSD NVMe personalizat de 825 GB/1 TB (PS5), 2 TB (PS5 Pro)",
             "interface": "PCIe 4.0",
             "speed": "5.5 GB/s (raw), 8-9 GB/s efectiv (compresie)"
         },
         "name": "PlayStation 5",
         "technologies": {
-            "other": "Tempest 3D AudioTech, DualSense haptic/adaptive triggers, Wi-Fi 6/7",
+            "other": "Tempest 3D AudioTech, DualSense cu feedback haptic și trigger-e adaptive, Wi-Fi 6/7",
             "vrr": true,
-            "backwards_compatibility": "PS4 (over 99% of library)",
+            "backwards_compatibility": "PS4 (peste 99% din bibliotecă)",
             "ray_tracing": true
         },
         "gpu": {
-            "capabilities": "N/A",
-            "units": "36 CUs (PS5), +45% performance on PS5 Pro",
+            "capabilities": "Ray tracing avansat (de 2-3 ori mai rapid pe Pro), PSSR",
+            "units": "36 CU (PS5), cu +45% performanță pe PS5 Pro",
             "tflops": "10.28 TFLOPS (PS5)",
             "frequency": "2.23 GHz",
             "architecture": "RDNA 2"
@@ -3380,7 +3403,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Original disc edition (CFI-1000, vertical orientation, 2020)",
+                    "label": "Ediția originală cu disc (CFI-1000, orientare verticală, 2020)",
                     "width_mm": 104,
                     "height_mm": 390,
                     "depth_mm": 260
@@ -3531,7 +3554,7 @@
         "id": "nintendo-switch-2",
         "release": 2025,
         "cpu": {
-            "cores": "8C (Cortex-A78C)",
+            "cores": "8 nuclee (Cortex-A78C)",
             "tdp": "~50W",
             "proces_nm": "8 nm",
             "architecture": "NVIDIA Tegra T239 (Ampere)",
@@ -3540,12 +3563,14 @@
         "disadvantages": [
             "Doar 4 TFLOPS",
             "Fără disc optic",
-            "Spațiu de stocare limitat de 512 GB"
+            "Spațiu de stocare limitat de 512 GB",
+            "Risc persistent de stick drift la Joy-Con",
+            "Prețul ecranului ridică așteptările de calitate"
         ],
         "memory": {
             "capacity": "12 GB",
             "bus": "N/A",
-            "bandwidth": "102 GB/s (docked), 68 GB/s (mobile)",
+            "bandwidth": "102 GB/s (în dock), 68 GB/s (portabil)",
             "type": "LPDDR5X"
         },
         "image": "assets/images/consoles/nintendo-switch-2.webp",
@@ -3553,12 +3578,14 @@
             "Preț accesibil",
             "Compact și silențios",
             "Game Pass inclus",
-            "Generație următoare cu buget redus"
+            "Generație următoare cu buget redus",
+            "Compatibilitate extinsă cu biblioteca Switch 1",
+            "Suport rabatabil robust"
         ],
         "generation": 9,
         "manufacturer": "Nintendo",
         "gpu": {
-            "units": "1.536 CUDA cores",
+            "units": "1.536 de nuclee CUDA",
             "tflops": "N/A",
             "capabilities": "RT, VRS",
             "architecture": "NVIDIA Ampere",
@@ -3566,9 +3593,9 @@
         },
         "technologies": {
             "ray_tracing": true,
-            "backwards_compatibility": "Nintendo Switch Gen 1",
+            "backwards_compatibility": "Nintendo Switch (prima generație)",
             "vrr": true,
-            "other": "Magnetic Joy-Con, GameChat (voice/video/screen share), File Decompression Engine, Wi-Fi 6, Bluetooth 5.2"
+            "other": "Joy-Con magnetice, GameChat (voce/video/partajare ecran), motor de decompresie a fișierelor, Wi-Fi 6, Bluetooth 5.2"
         },
         "name": "Nintendo Switch 2",
         "storage": {
@@ -3578,7 +3605,7 @@
             "interface": "microSD Express"
         },
         "output_video": {
-            "resolution": "4K @ 60 fps (Docked via DLSS) / 1080p (Handheld)",
+            "resolution": "4K la 60 fps (în dock, prin DLSS) / 1080p (portabil)",
             "refresh": "120 Hz",
             "hdr": "HDR10",
             "upscaling": "DLSS"

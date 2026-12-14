@@ -7,7 +7,7 @@
    catalogue's match for its title. null (nothing played, or stats hidden) hides the card.
    Everything goes in with textContent / properties: the title comes from a file name.
    ───────────────────────────────────────── */
-import { I18nModule } from './i18n.js?v=20261210c';
+import { I18nModule } from './i18n.js?v=20261214';
 
 const t = (key) => I18nModule.t(key);
 

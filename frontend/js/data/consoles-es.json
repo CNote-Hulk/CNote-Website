@@ -288,7 +288,7 @@
             "units": "Custom",
             "tflops": "N/A",
             "architecture": "Intel 8244/8245",
-            "capabilities": "4 sprites 8x8, 16 culori, caractere bitmap"
+            "capabilities": "4 sprites de 8x8, 16 colores, caracteres bitmap"
         },
         "generation": 2,
         "memory": {
@@ -426,7 +426,7 @@
         "image": "assets/images/consoles/microvision.webp",
         "output_video": {
             "upscaling": "N/A",
-            "resolution": "16×16 pixeli",
+            "resolution": "16×16 píxeles",
             "refresh": "N/A",
             "hdr": "N/A"
         },
@@ -441,7 +441,7 @@
             "units": "N/A",
             "tflops": "N/A",
             "architecture": "LCD direct",
-            "capabilities": "LCD 16×16 pixeli"
+            "capabilities": "LCD de 16×16 píxeles"
         },
         "manufacturer": "Milton Bradley",
         "advantages": [
@@ -732,7 +732,7 @@
             "tflops": "N/A",
             "units": "Custom",
             "frequency": "10.74 MHz",
-            "capabilities": "256×192, 16 culori, 32 sprite-uri",
+            "capabilities": "256×192, 16 colores, 32 sprites",
             "architecture": "Texas Instruments TMS9918A"
         },
         "image": "assets/images/consoles/sega-sg-1000.webp",
@@ -794,7 +794,7 @@
         "name": "Nintendo NES",
         "gpu": {
             "architecture": "Ricoh 2C02",
-            "capabilities": "256×240, 54 culori, max. 25 simultan",
+            "capabilities": "256×240, 54 colores, máx. 25 simultáneos",
             "frequency": "5.37 MHz",
             "units": "Custom",
             "tflops": "N/A"
@@ -815,7 +815,7 @@
         "technologies": {
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "D-pad, Zapper, R.O.B., 10NES, Sigiliul Oficial de Calitate",
+            "other": "Cruceta, Zapper, R.O.B., 10NES, Sello Oficial de Calidad",
             "ray_tracing": false
         },
         "output_video": {
@@ -835,7 +835,7 @@
         "cpu": {
             "frequency": "1.79 / 1.66 MHz",
             "tdp": "~5W",
-            "architecture": "Ricoh 2A03 / 2A07 (bazat pe MOS 6502)",
+            "architecture": "Ricoh 2A03 / 2A07 (basado en MOS 6502)",
             "proces_nm": "2.0 µm",
             "cores": "1C"
         },
@@ -862,8 +862,8 @@
             "type": "Cartridge + Sega Card"
         },
         "gpu": {
-            "architecture": "VDP (bazat pe TMS9918, Modul IV)",
-            "capabilities": "256×192, 32 culori simultan din 64, 64 sprite-uri",
+            "architecture": "VDP (basado en TMS9918, Modo 4)",
+            "capabilities": "256×192, 32 colores simultáneos de 64, 64 sprites",
             "frequency": "10.74 MHz",
             "units": "Custom",
             "tflops": "N/A"
@@ -938,7 +938,7 @@
             "tflops": "N/A",
             "units": "Custom",
             "architecture": "MARIA",
-            "capabilities": "100 sprite-uri, 256 culori, 25 culori/linie"
+            "capabilities": "100 sprites, 256 colores, 25 colores por línea"
         },
         "image": "assets/images/consoles/atari-7800.webp",
         "output_video": {
@@ -958,7 +958,7 @@
             "proces_nm": "N/A",
             "cores": "1C",
             "tdp": "~5W",
-            "architecture": "Atari SALLY (6502 personalizat)"
+            "architecture": "Atari SALLY (6502 personalizado)"
         },
         "disadvantages": [
             "El lanzamiento se retrasó casi dos años",
@@ -976,7 +976,7 @@
         "history": "<strong>Contexto Histórico</strong><br><br>A mediados de los años 80, el mercado de consolas estaba dividido entre la NES en Japón y América del Norte y la Master System en Europa. Ambas eran arquitecturas de 8 bits, y los juegos de arcade de la época superaban cada vez más sus capacidades gráficas. Hudson Soft, un desarrollador de software experimentado en ports de arcade, y NEC, un gigante de la industria electrónica, vieron la oportunidad de lanzar una consola compacta pero técnicamente capaz, que pudiera rivalizar con los sistemas comercializados como “16 bits”.<br><br><strong>Desarrollo de la Consola</strong><br><br>El PC Engine utiliza el procesador HuC6280, derivado de la familia 6502/65C02, con dos modos de frecuencia: 1,79 MHz y 7,16 MHz. Aunque la CPU era de 8 bits, el subsistema gráfico compuesto por el HuC6270 (VDC) y el HuC6260 (VCE) configuraba una solución híbrida con capacidades de nivel de 16 bits: 64 KB de VRAM, resoluciones entre 256×224 y 512×240, 512 colores con 482 visualizables simultáneamente y 64 sprites. El PSG de 6 canales con paneo estéreo y reproducción PCM completaba un perfil de audio flexible. El HuC6280 también integraba una MMU que extendía el direccionamiento a 21 bits, permitiendo el acceso a hasta 2 MB de memoria física.<br><br><strong>Lanzamiento</strong><br><br>El PC Engine fue lanzado en Japón en octubre de 1987, convirtiéndose rápidamente en un serio competidor del Famicom. Las dimensiones de la carcasa — notablemente compactas para la época — eran un diferenciador visible. La consola introdujo el CD-ROM como soporte de almacenamiento opcional a través de la expansión CD-ROM², abriendo posibilidades para juegos más elaborados. En América del Norte, el relanzamiento bajo el nombre TurboGrafx-16 llegó más tarde y con un marketing menos efectivo, reduciendo su impacto.<br><br><strong>Impacto en el Mercado</strong><br><br>En Japón, el PC Engine logró superar al Famicom durante un período y construyó una biblioteca importante, especialmente en el género de shooters. El ecosistema de hardware creció rápidamente: los modelos CoreGrafx, SuperGrafx, TurboExpress y Duo ofrecían flexibilidad pero también introducían una fragmentación que confundía a los consumidores. El bloqueo regional de las HuCards limitaba el acceso a las importaciones. En Occidente, la entrada tardía al mercado y los mensajes de marketing poco claros socavaron las posibilidades de la consola.<br><br><strong>Legado</strong><br><br>El PC Engine fue pionero en la introducción del CD-ROM como soporte de almacenamiento para consolas — una innovación que definiría la próxima generación de hardware. La consola demuestra que la arquitectura híbrida puede trascender los límites de las clasificaciones estándar de “8 bits” o “16 bits”. Su valor sigue siendo relevante para los coleccionistas, respaldado por soluciones de acceso modernas a través de emulación, replicación FPGA y flash carts en hardware original.",
         "gpu": {
             "architecture": "HuC6270 (VDC) + HuC6260 (VCE)",
-            "capabilities": "VRAM 64 KB, 64 sprite-uri (max. 16/linie), 512 culori (482 simultan)",
+            "capabilities": "64 KB de VRAM, 64 sprites (máx. 16 por línea), 512 colores (482 simultáneos)",
             "frequency": "7.16 MHz",
             "tflops": "N/A",
             "units": "Dual 16-bit GPU"
@@ -984,7 +984,7 @@
         "storage": {
             "interface": "HuCard / CD-ROM",
             "speed": "N/A",
-            "type": "HuCard + CD-ROM² (extensie)"
+            "type": "HuCard + CD-ROM² (complemento)"
         },
         "manufacturer": "NEC/Hudson",
         "advantages": [
@@ -1004,7 +1004,7 @@
         "release": 1987,
         "cpu": {
             "frequency": "1.79 MHz / 7.16 MHz",
-            "architecture": "HuC6280 (derivat MOS 6502/WDC 65C02)",
+            "architecture": "HuC6280 (derivado de MOS 6502/WDC 65C02)",
             "tdp": "~5W",
             "proces_nm": "N/A",
             "cores": "1C"
@@ -1056,7 +1056,7 @@
             "bandwidth": "N/A",
             "bus": "16-bit",
             "type": "RAM",
-            "capacity": "64 KB RAM + 64 KB VRAM + 8 KB RAM audio"
+            "capacity": "64 KB de RAM + 64 KB de VRAM + 8 KB de RAM de audio"
         },
         "name": "Sega Genesis",
         "history": "<strong>Contexto Histórico</strong><br><br>A finales de los años 80, Nintendo dominaba el mercado global de consolas a través de la NES y prácticamente negaba a los competidores el acceso a los desarrolladores externos mediante políticas contractuales restrictivas. Sega, presente con la Master System pero sin éxito significativo en América del Norte, buscaba una manera de romper esta dominancia. El mercado de los arcades evolucionaba rápidamente hacia títulos con gráficos 3D primitivos y acción rápida — experiencias que la NES no podía reproducir fielmente.<br><br><strong>Desarrollo de la Consola</strong><br><br>El Mega Drive fue diseñado por Hideki Sato y Masami Ishikawa como respuesta directa a la dominancia de Nintendo. La arquitectura utilizaba un procesador Motorola 68000 a 7,6 MHz, asistido por un Zilog Z80 a 3,58 MHz para el sonido y la compatibilidad con la Master System. La configuración incluía 64 KB de RAM principal, 64 KB de VRAM y 8 KB de RAM de audio, con una paleta de 512 colores de los cuales 61 se mostraban simultáneamente en pantalla. El diseño industrial se inspiró en los equipos hi-fi y la estética automovilística, para un perfil más maduro en comparación con la NES. El concepto “Blast Processing” se utilizó como mensaje de marketing para destacar la velocidad percibida del sistema.<br><br><strong>Lanzamiento</strong><br><br>El Mega Drive debutó en Japón el 29 de octubre de 1988, pero quedó por detrás de la Famicom en el mercado local. El lanzamiento de 1989 en América del Norte bajo el nombre Genesis fue respaldado por una estrategia comercial agresiva y asociaciones con grandes nombres del deporte y el entretenimiento. Sonic the Hedgehog (1991) se convirtió en la mascota no oficial y el principal impulsor de ventas, dándole a Sega la identidad que necesitaba. El Power Base Converter permitía ejecutar juegos de Master System.<br><br><strong>Impacto en el Mercado</strong><br><br>La Genesis rompió la dominancia de Nintendo en los mercados occidentales, alcanzando una cuota de mercado del 55% en América del Norte en 1992. Sega Channel (1994) anticipó la distribución digital moderna, permitiendo descargar juegos a través de la televisión por cable. Las controversias sobre la violencia en títulos como Mortal Kombat llevaron a la creación del Videogame Rating Council (GA, MA-13, MA-17) en Estados Unidos — un precursor directo de los sistemas de clasificación modernos en todo el mundo. Los complementos Sega CD y 32X intentaron extender el ciclo de vida de la consola, pero fragmentaron al público y la oferta de software.<br><br><strong>Legado</strong><br><br>La Sega Genesis demostró que la dominancia de Nintendo podía ser desafiada con productos bien definidos y un marketing agresivo. Contribuyó a la regulación de la industria mediante la creación del primer sistema de clasificación de videojuegos en EE. UU., un precursor directo del ESRB. Aunque la producción oficial terminó en 1997, el legado de la consola sigue activo a través de relanzamientos de hardware, nuevos juegos en cartucho y una presencia constante en plataformas digitales.",
@@ -1067,7 +1067,7 @@
         },
         "gpu": {
             "capabilities": "Paleta de 512 colores; 61 colores simultáneos",
-            "architecture": "VDP (Yamaha), derivat din System 16",
+            "architecture": "VDP (Yamaha), derivado de System 16",
             "tflops": "N/A",
             "units": "Custom",
             "frequency": "7.6 MHz"
@@ -1218,7 +1218,7 @@
             "cores": "1C",
             "architecture": "VL65NC02 (Mikey)",
             "tdp": "~2W",
-            "frequency": "4 MHz (medie 3,6 MHz)"
+            "frequency": "4 MHz (media 3,6 MHz)"
         },
         "disadvantages": [
             "El precio de lanzamiento fue muy alto",
@@ -1347,7 +1347,7 @@
         "image": "assets/images/consoles/neo-geo-aes.webp",
         "technologies": {
             "backwards_compatibility": "N/A",
-            "other": "Paritate MVS/AES, card de memorie JEIDA ver. 3, benzi de sprite-uri",
+            "other": "Paridad MVS/AES, tarjeta de memoria JEIDA ver. 3, tiras de sprites",
             "vrr": false,
             "ray_tracing": false
         },
@@ -1368,7 +1368,7 @@
         "memory": {
             "capacity": "64 KB",
             "bandwidth": "N/A",
-            "bus": "24-bit (date grafice)",
+            "bus": "24 bits (datos gráficos)",
             "type": "RAM"
         },
         "generation": 4,
@@ -1390,7 +1390,7 @@
         "manufacturer": "SNK",
         "storage": {
             "speed": "N/A",
-            "interface": "ROM (max 330 Mb, ulterior peste 700 Mb)",
+            "interface": "ROM (máx. 330 Mb, más tarde más de 700 Mb)",
             "type": "Cartridge"
         },
         "history": "<strong>Contexto Histórico</strong><br><br>A principios de los años 90, las consolas domésticas — incluidas Super Nintendo y Sega Genesis — ofrecían experiencias de juego significativamente inferiores a los mejores títulos de arcade de la época. Los ports de arcade implicaban inevitables compromisos gráficos y de jugabilidad. SNK, un fabricante de arcade con títulos de éxito como Fatal Fury y Art of Fighting, decidió eliminar esta brecha creando un sistema único: hardware idéntico tanto en el gabinete de arcade (MVS) como en la consola doméstica (AES).<br><br><strong>Desarrollo de la Consola</strong><br><br>Neo Geo fue diseñado en dos formatos complementarios: MVS para operadores comerciales y AES para usuarios domésticos, ambos utilizando exactamente el mismo hardware. La configuración técnica combinaba un Motorola 68000 a 12 MHz con un Zilog Z80 a 4 MHz para el sonido. El sistema operaba a 320×224 con una paleta de 65.536 colores, mostrando hasta 3.840 simultáneamente, más hasta 380 sprites y escalado en tiempo real. Los cartuchos alcanzaban inicialmente 330 Mb y posteriormente más de 700 Mb — tamaños inimaginables para otras consolas de la época. Neo Geo se comercializó como ‘24 bits’, reflejando el bus de datos gráficos.<br><br><strong>Lanzamiento</strong><br><br>Neo Geo AES fue lanzado en Japón en 1990, concebido inicialmente para alquiler debido a los altos costes de producción. La demanda del mercado lo transformó rápidamente en una consola premium. El lanzamiento en EE. UU. a $649,99 USD, junto con juegos a $200–300 USD, definió claramente el posicionamiento de lujo de la plataforma. El éxito del MVS en los salones recreativos sostuvo el ecosistema a largo plazo y justificó las continuas inversiones en desarrollo.<br><br><strong>Impacto en el Mercado</strong><br><br>Neo Geo ofrecía lo que ninguna otra consola doméstica podía: auténtica paridad arcade-hogar. Las series King of Fighters, Samurai Shodown, Fatal Fury y Metal Slug definieron el género de lucha y la acción 2D de alta calidad durante una década. El MVS recibió soporte oficial hasta 2004. Neo Geo CD intentó reducir los costes del software a través del CD-ROM, pero la unidad de velocidad única producía tiempos de carga excesivos. Hyper Neo Geo 64 no logró realizar la transición planificada al 3D.<br><br><strong>Legado</strong><br><br>Neo Geo AES sigue siendo el símbolo de la consola premium sin compromisos. Demostró que un público especializado pagará significativamente más por la autenticidad arcade. El mercado de coleccionistas de Neo Geo ha crecido de forma constante, con cartuchos raros alcanzando sumas considerables. La marca continuó con Neo Geo Mini y Arcade Stick Pro, y las series de SNK — Metal Slug, King of Fighters — siguen lanzándose en plataformas modernas.",
@@ -1404,7 +1404,7 @@
     {
         "gpu": {
             "architecture": "PPU (dual)",
-            "capabilities": "Mode 7, 32.768 culori (256 simultan), 128 sprite-uri",
+            "capabilities": "Mode 7, 32.768 colores (256 simultáneos), 128 sprites",
             "frequency": "3.58 MHz",
             "tflops": "N/A",
             "units": "2 PPU chips"
@@ -1412,15 +1412,15 @@
         "generation": 4,
         "memory": {
             "bus": "16-bit",
-            "type": "WRAM + VRAM + RAM audio",
+            "type": "WRAM + VRAM + RAM de audio",
             "bandwidth": "N/A",
-            "capacity": "128 KB RAM, 64 KB VRAM, 64 KB RAM audio"
+            "capacity": "128 KB de RAM, 64 KB de VRAM, 64 KB de RAM de audio"
         },
         "name": "Super Nintendo",
         "cpu": {
             "cores": "1C",
             "proces_nm": "1.0 µm",
-            "architecture": "Ricoh 5A22 (derivat WDC 65C816)",
+            "architecture": "Ricoh 5A22 (derivado de WDC 65C816)",
             "tdp": "~10W",
             "frequency": "1.79-3.58 MHz"
         },
@@ -1496,7 +1496,7 @@
             "bus": "16-bit",
             "type": "RAM",
             "bandwidth": "N/A",
-            "capacity": "1 MB (extensibil; +1,5 MB cu DVC)"
+            "capacity": "1 MB (ampliable; +1,5 MB con DVC)"
         },
         "generation": 4,
         "name": "Philips CD-i",
@@ -1560,7 +1560,7 @@
             "capabilities": "Gráficos 3D texturizados de 640×480 interpolados, 320×240 nativos",
             "architecture": "Two video co-processors",
             "tflops": "N/A",
-            "units": "9-16 milioane pixeli/sec",
+            "units": "9-16 millones de píxeles/s",
             "frequency": "N/A"
         },
         "generation": 5,
@@ -1671,7 +1671,7 @@
     {
         "technologies": {
             "vrr": false,
-            "other": "Audio 16-bit 24 canale, DualShock (1997), simboluri geometrice pe butoane",
+            "other": "Audio de 16 bits con 24 canales, DualShock (1997), símbolos geométricos en los botones",
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
         },
@@ -1705,10 +1705,10 @@
         "name": "PlayStation 1",
         "gpu": {
             "architecture": "GPU custom",
-            "capabilities": "16,7 milioane culori (True Color), texture mapping",
+            "capabilities": "16,7 millones de colores (True Color), mapeado de texturas",
             "frequency": "33.8 MHz",
             "tflops": "N/A",
-            "units": "360.000 poligoane/sec"
+            "units": "360.000 polígonos/s"
         },
         "release": 1994,
         "id": "playstation-1",
@@ -1748,7 +1748,7 @@
     },
     {
         "gpu": {
-            "architecture": "VDP1 (sprite-uri/poligoane) + VDP2 (fundaluri)",
+            "architecture": "VDP1 (sprites/polígonos) + VDP2 (fondos)",
             "capabilities": "Cuadriláteros como primitivas básicas, software VSD",
             "frequency": "28.6 MHz",
             "units": "Dual video processors",
@@ -1798,7 +1798,7 @@
         "history": "<strong>Contexto Histórico</strong><br><br>A principios de los años 90, Sega dominaba el mercado de consolas de 16 bits con Genesis, pero estaba bajo presión inmediata por la transición a una nueva generación. Sony preparaba PlayStation, y la industria arcade evolucionaba rápidamente hacia los gráficos 3D — Virtua Fighter (1993) había demostrado que el público exigía experiencias tridimensionales auténticas. Sega necesitaba responder con una consola capaz de reproducir en casa los títulos de arcade 3D de su propia línea.<br><br><strong>Desarrollo de la Consola</strong><br><br>Saturn comenzó su desarrollo en 1992 bajo la coordinación de Hideki Sato. El proyecto se centró inicialmente en un procesador Hitachi SH-1, pero la arquitectura se amplió añadiendo un segundo VDP para mejorar el rendimiento 2D. La decisión de utilizar dos procesadores RISC Hitachi SH-2 de 32 bits a 28,6 MHz añadió una complejidad significativa. La configuración final incluía ocho procesadores distribuidos en cuatro subsistemas: CPU, Vídeo, Audio y CD-ROM — una arquitectura difícil de programar pero potente para 2D. El uso de cuadriláteros en lugar de triángulos como primitivas gráficas básicas creó dificultades para los ports de otras plataformas.<br><br><strong>Lanzamiento</strong><br><br>Sega of America organizó un lanzamiento sorpresa en el E3 de 1995, anunciando disponibilidad inmediata a $399 USD — cuatro meses antes del calendario previsto. Sony respondió de inmediato: $299 USD por PlayStation. La decisión de Sega alienó a los minoristas no incluidos en el lanzamiento limitado y dejó a los desarrolladores externos sin juegos preparados. La biblioteca de lanzamiento estaba limitada a seis títulos de Sega.<br><br><strong>Impacto en el Mercado</strong><br><br>Saturn vendió 9,26 millones de unidades a nivel global — significativamente menos que PlayStation. Sin embargo, la consola dominó en Japón, donde la cultura arcade era fuerte, y ofrecía ports de arcade casi perfectos de Capcom y SNK, respaldados por el cartucho de expansión de RAM de 4 MB. Títulos como NiGHTS into Dreams, Panzer Dragoon y Virtua Fighter 2 demostraron capacidades únicas. La ausencia de un juego Sonic 3D (Sonic X-treme fue cancelado en 1997) fue ampliamente considerada un error estratégico crítico.<br><br><strong>Legado</strong><br><br>Saturn mantiene un estatus de culto gracias a su notable biblioteca de juegos 2D y experimentales. El mando Model 2 es considerado por muchos uno de los mejores mandos de consola jamás fabricados. La introducción del stick analógico a través del 3D Pad anticipó el estándar que se volvería universal. La comunidad dedicada continúa celebrando la plataforma por su originalidad y su biblioteca de juegos de lucha.",
         "storage": {
             "speed": "2x",
-            "interface": "CD-ROM (cu procesor Hitachi SH-1)",
+            "interface": "CD-ROM (con procesador Hitachi SH-1)",
             "type": "CD-ROM"
         },
         "id": "sega-saturn",
@@ -1829,7 +1829,7 @@
         "release": 1996,
         "name": "Nintendo 64",
         "memory": {
-            "capacity": "4 MB (extensibil la 8 MB via Expansion Pak)",
+            "capacity": "4 MB (ampliable a 8 MB mediante Expansion Pak)",
             "type": "RDRAM (Rambus)",
             "bus": "9-bit",
             "bandwidth": "562 MB/s"
@@ -1864,7 +1864,7 @@
         ],
         "cpu": {
             "tdp": "~15W",
-            "architecture": "NEC VR4300 (bazat pe MIPS R4300i)",
+            "architecture": "NEC VR4300 (basado en MIPS R4300i)",
             "cores": "1C",
             "proces_nm": "350 nm",
             "frequency": "93.75 MHz"
@@ -2690,8 +2690,8 @@
         "history": "<strong>Contexto Histórico</strong><br><br>A mediados de los años 2000, el mercado de consolas estaba dominado por Xbox 360 y PlayStation 3 — ambas persiguiendo la máxima potencia hardware, pantallas HD y servicios online. Nintendo había terminado la generación GameCube en tercer lugar y buscaba una dirección radicalmente diferente. Satoru Iwata promovía la filosofía del ‘Océano Azul’ — en lugar de competir con Sony y Microsoft en el mismo terreno, Nintendo quería crear un nuevo mercado, atrayendo públicos que nunca habían jugado a videojuegos.<br><br><strong>Desarrollo de la Consola</strong><br><br>Wii fue diseñada en torno al control por movimiento como elemento central: Wii Remote basado en acelerómetro y sensor infrarrojo, con MotionPlus añadiendo precisión giroscópica. La CPU IBM Broadway a 729 MHz y la GPU ATI Hollywood a 243 MHz ofrecían un rendimiento equivalente al GameCube — deliberadamente inferior a Xbox 360 y PS3 para reducir costes. La consola estaba limitada a 480p (NTSC) — sin salida HD nativa. El modelo RVL-001 mantenía compatibilidad completa con los juegos de GameCube. El almacenamiento interno de 512 MB flash era ampliable con tarjeta SD.<br><br><strong>Lanzamiento</strong><br><br>Wii fue lanzada en América del Norte el 19 de noviembre de 2006, a $249,99 USD, junto a Wii Sports — un pack de cinco juegos de demostración para el control por movimiento. Wii Sports se convirtió en el símbolo de la plataforma, vendiendo 82,9 millones de copias — el juego más vendido en una sola plataforma de la historia. Las escaseces de stock persistieron durante meses tras el lanzamiento.<br><br><strong>Impacto en el Mercado</strong><br><br>Wii vendió 101,63 millones de unidades — la segunda más vendida de la generación tras Nintendo DS. Superó tanto a Xbox 360 como a PlayStation 3 en volumen global. Balance Board, utilizado para fitness y rehabilitación médica, extendió Wii más allá del gaming. Juegos como Super Mario Galaxy, The Legend of Zelda: Twilight Princess y Metroid Prime 3 demostraron que la innovación del gameplay puede coexistir con la calidad de los juegos propios.<br><br><strong>Legado</strong><br><br>Wii demostró que una consola puede ganar el mercado global sin ser la más potente de su generación. Amplió la audiencia de los videojuegos a nuevos públicos — familias, personas mayores, personas con discapacidad — validando la filosofía del ‘Océano Azul’. Las lecciones de Wii influyeron directamente en Nintendo Switch (2017) y en el enfoque de toda la industria hacia la accesibilidad. Hoy en día, el modelo RVL-001 sigue siendo valioso para los coleccionistas gracias a la compatibilidad nativa con GameCube.",
         "storage": {
             "speed": "N/A",
-            "interface": "NAND + card SD",
-            "type": "Flash intern 512 MB"
+            "interface": "NAND + tarjeta SD",
+            "type": "512 MB de flash interno"
         },
         "manufacturer": "Nintendo",
         "advantages": [
@@ -2759,7 +2759,7 @@
             "vrr": false,
             "other": "Blu-ray",
             "ray_tracing": false,
-            "backwards_compatibility": "PS1/PS2 (modele timpurii)"
+            "backwards_compatibility": "PS1/PS2 (modelos tempranos)"
         },
         "cpu": {
             "frequency": "3.2 GHz",
@@ -3280,7 +3280,7 @@
         ],
         "manufacturer": "Nintendo",
         "storage": {
-            "type": "Flash intern 32 GB / 64 GB (OLED)",
+            "type": "Flash interno de 32 GB / 64 GB (OLED)",
             "interface": "eMMC",
             "speed": "~100 MB/s"
         },
@@ -3319,7 +3319,7 @@
         "image": "assets/images/consoles/ps5.webp",
         "output_video": {
             "hdr": "HDR10",
-            "upscaling": "PSSR (PS5 Pro), metode clasice pe PS5",
+            "upscaling": "PSSR (PS5 Pro), métodos clásicos en PS5",
             "refresh": "120 Hz",
             "resolution": "4K (targeting 60-120 FPS), 8K in select cases"
         },
@@ -3348,13 +3348,13 @@
             "tflops": "10.28 TFLOPS (PS5)",
             "units": "36 CUs (PS5), +45% performance on PS5 Pro",
             "architecture": "RDNA 2",
-            "capabilities": "Ray tracing avansat (2-3x mai rapid pe Pro), PSSR"
+            "capabilities": "Ray tracing avanzado (2-3x más rápido en la Pro), PSSR"
         },
         "release": 2020,
         "id": "playstation-5",
         "history": "<strong>Contexto Histórico</strong><br><br>A finales de los años 2010, PlayStation 4 había dominado la generación con más de 117 millones de unidades, pero estaba limitada por su lento HDD mecánico, potencia gráfica insuficiente para 4K nativo a 60 fps y falta de ray tracing por hardware. Xbox Series X había anunciado 12 TFLOPS frente a los 1,84 TFLOPS de PS4 Pro. Sony necesitaba responder con una consola que eliminara los tiempos de carga — la principal frustración citada por los jugadores — y ofreciera auténtica calidad gráfica 4K.<br><br><strong>Desarrollo de la Consola</strong><br><br>La PS5 fue construida en torno a un SSD PCIe 4.0 personalizado a 5,5 GB/s brutos (8–9 GB/s efectivos con compresión) — 100 veces más rápido que el HDD de PS4. CPU AMD Zen 2 con 8 núcleos a 3,5 GHz variable y GPU RDNA 2 con 36 CU a 2,23 GHz que entrega 10,28 TFLOPS, con ray tracing por hardware y Variable Rate Shading. 16 GB GDDR6 a 448 GB/s completaban una plataforma moderna. Tempest 3D Audio proporciona sonido espacial sin equipos especiales. DualSense introdujo gatillos adaptativos (resistencia variable) y retroalimentación háptica granular — una reinvención completa del mando en comparación con DualShock 4.<br><br><strong>Lanzamiento</strong><br><br>La PS5 fue lanzada el 12 de noviembre de 2020 en América del Norte a $499 USD (con disco) y $399 USD (Digital Edition). La demanda superó masivamente la oferta durante los primeros 18 meses debido a la escasez de semiconductores. Spider-Man: Miles Morales y Demon's Souls Remake fueron los títulos de lanzamiento definitivos. PS5 Slim (2023) redujo las dimensiones y PS5 Pro (2024) añadió +45% de potencia GPU y ray tracing 2–3 veces más rápido.<br><br><strong>Impacto en el Mercado</strong><br><br>La PS5 superó los 50 millones de unidades vendidas en 2024. Los exclusivos de Sony — Returnal, Ratchet & Clank: Rift Apart, Horizon Forbidden West, God of War: Ragnarok, Spider-Man 2 — aprovecharon el SSD y DualSense para experiencias anteriormente imposibles. La compatibilidad retroactiva con más del 99% de la biblioteca de PS4 aseguró una transición sin fricciones.<br><br><strong>Legado</strong><br><br>La PS5 demostró que un SSD rápido puede ser tan transformador como un salto generacional en potencia bruta. DualSense redefinió la retroalimentación del mando e influyó en el diseño futuro de los controladores. Tempest 3D Audio y el ray tracing por hardware establecieron nuevos estándares de inmersión. PlayStation 6 está prevista para 2027–2028, y PS5 tiene un sólido ciclo de uso y soporte comercial en 2026.",
         "storage": {
-            "speed": "5.5 GB/s (raw), 8-9 GB/s efectiv (compresie)",
+            "speed": "5,5 GB/s (bruto), 8-9 GB/s efectivos (compresión)",
             "interface": "PCIe 4.0",
             "type": "Custom NVMe SSD 825 GB/1 TB (PS5), 2 TB (PS5 Pro)"
         },
