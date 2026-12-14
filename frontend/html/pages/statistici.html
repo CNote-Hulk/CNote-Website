@@ -28,6 +28,7 @@
     <link rel="stylesheet" href="../../css/main.css?v=20261126j">
     <link rel="stylesheet" href="../../css/components/levels.css">
     <link rel="stylesheet" href="../../css/components/cert-cards.css?v=20261029">
+    <link rel="stylesheet" href="../../css/pages/stats-v2.css?v=20261214">
 </head>
 <body class="has-mbn stats-bg">
 
@@ -52,11 +53,32 @@
                 </div>
             </header>
 
-            <!-- ═══ STATS GRID ═══ -->
-            <div class="statsd-grid">
+            <!-- ═══ 1 · LEVEL ═══ -->
+            <section class="sd-sec">
+                <h2 class="sd-sec__title"><span>Nº 1 — <span data-sd-sec="level">Overall level</span></span></h2>
+<article class="statsd-card statsd-card--level statsd-card--wide" id="level-card">
+                    <div class="statsd-level">
+                        <div class="statsd-level__body">
+                            <span class="statsd-card__label" data-i18n="stats_level">Overall Level</span>
+                            <div class="statsd-card__num statsd-card__num--level" id="stat-level">Novice</div>
+                            <div class="statsd-card__sub" id="stat-level-sub" data-i18n="stats_level_sub">Keep going for higher rank</div>
+                            <div class="statsd-level__bar-wrap" id="stat-level-bar-wrap" style="display:none">
+                                <div class="statsd-level__bar">
+                                    <div class="statsd-level__bar-fill" id="stat-level-bar-fill" style="width:0%"></div>
+                                </div>
+                                <span class="statsd-level__bar-label" id="stat-level-bar-label"></span>
+                            </div>
+                            <button class="statsd-level__share-btn" id="share-level-btn" type="button" data-i18n="share_level_btn">🔗 Share</button>
+                        </div>
+                        <span class="statsd-level__emoji" id="stats-level-emoji" aria-hidden="true">🌱</span>
+                    </div>
+                </article>
+            </section>
 
-                <!-- 1 — Lessons progress (wide, with ring) -->
-                <article class="statsd-card statsd-card--ring statsd-card--wide">
+            <!-- ═══ 2 · LESSONS ═══ -->
+            <section class="sd-sec sd-sec--learn">
+                <h2 class="sd-sec__title"><span>Nº 2 — <span data-sd-sec="lessons">Lessons completed</span></span></h2>
+<article class="statsd-card statsd-card--ring statsd-card--wide">
                     <span class="statsd-card__label" data-i18n="stats_lessons_completed">Lessons Completed</span>
                     <div class="statsd-ring-layout">
                         <div class="statsd-ring">
@@ -77,112 +99,84 @@
                         </div>
                     </div>
                 </article>
-
-                <!-- 2 — Quizzes -->
-                <article class="statsd-card">
+                <div class="sd-mini">
+<article class="statsd-card">
                     <span class="statsd-card__icon" aria-hidden="true">📝</span>
                     <span class="statsd-card__label" id="stat-quiz-label">Avg Quiz Score</span>
                     <div class="statsd-card__num" id="stat-quiz-attempts">—</div>
                     <div class="statsd-card__sub" id="stat-quiz-sub">across all quizzes</div>
                 </article>
-
-                <!-- 3 — Achievements (accent card) -->
-                <article class="statsd-card statsd-card--accent">
-                    <span class="statsd-card__icon" aria-hidden="true">🏆</span>
-                    <span class="statsd-card__label" data-i18n="stats_achievements_unlocked">Achievements</span>
-                    <div class="statsd-card__num" id="stat-achievements-earned">0</div>
-                    <div class="statsd-card__sub" id="stat-achievements-sub">of 0 badges</div>
-                </article>
-
-                <!-- 4 — Courses in progress -->
-                <article class="statsd-card">
-                    <span class="statsd-card__icon" aria-hidden="true">📚</span>
-                    <span class="statsd-card__label" id="stat-courses-label">Courses In Progress</span>
-                    <div class="statsd-card__num" id="stat-courses-completed">—</div>
-                    <div class="statsd-card__sub" id="stat-courses-sub">active courses</div>
-                </article>
-
-                <!-- 5 — This week -->
-                <article class="statsd-card">
+<article class="statsd-card">
                     <span class="statsd-card__icon" aria-hidden="true">⭐</span>
                     <span class="statsd-card__label" id="stat-week-label">This Week</span>
                     <div class="statsd-card__num" id="stat-perfect-lessons">—</div>
                     <div class="statsd-card__sub" id="stat-week-sub">lessons completed</div>
                 </article>
-
-                <!-- 6 — Courses completed -->
-                <article class="statsd-card">
+<article class="statsd-card">
+                    <span class="statsd-card__icon" aria-hidden="true">📚</span>
+                    <span class="statsd-card__label" id="stat-courses-label">Courses In Progress</span>
+                    <div class="statsd-card__num" id="stat-courses-completed">—</div>
+                    <div class="statsd-card__sub" id="stat-courses-sub">active courses</div>
+                </article>
+<article class="statsd-card">
                     <span class="statsd-card__icon" aria-hidden="true">🎓</span>
                     <span class="statsd-card__label" data-i18n="stats_courses_completed">Courses Completed</span>
                     <div class="statsd-card__num" id="stat-lessons-visited">—</div>
                     <div class="statsd-card__sub" id="stat-lessons-visited-sub">finished courses</div>
                 </article>
+                </div>
+            </section>
 
-                <!-- 7 — Consoles visited -->
-                <article class="statsd-card">
+            <!-- ═══ 3 · IN NUMBERS ═══ -->
+            <section class="sd-sec">
+                <h2 class="sd-sec__title"><span>Nº 3 — <span data-sd-sec="numbers">In numbers</span></span></h2>
+                <div class="sd-numbers">
+<article class="statsd-card statsd-card--accent">
+                    <span class="statsd-card__icon" aria-hidden="true">🏆</span>
+                    <span class="statsd-card__label" data-i18n="stats_achievements_unlocked">Achievements</span>
+                    <div class="statsd-card__num" id="stat-achievements-earned">0</div>
+                    <div class="statsd-card__sub" id="stat-achievements-sub">of 0 badges</div>
+                </article>
+<article class="statsd-card">
                     <span class="statsd-card__icon" aria-hidden="true">🕹️</span>
                     <span class="statsd-card__label" data-i18n="stats_consoles_visited">Consoles Visited</span>
                     <div class="statsd-card__num" id="stat-consoles-visited">—</div>
                     <div class="statsd-card__sub" data-i18n="stats_consoles_sub">unique pages explored</div>
                 </article>
-
-                <!-- 8 — Friends -->
-                <article class="statsd-card">
+<article class="statsd-card">
                     <span class="statsd-card__icon" aria-hidden="true">👥</span>
                     <span class="statsd-card__label" data-i18n="stats_friends">Friends</span>
                     <div class="statsd-card__num" id="stat-friends">—</div>
                     <div class="statsd-card__sub" data-i18n="stats_friends_sub">on the platform</div>
                 </article>
-
-                <!-- 9 — Favorite consoles -->
-                <article class="statsd-card">
+<article class="statsd-card">
                     <span class="statsd-card__icon" aria-hidden="true">❤️</span>
                     <span class="statsd-card__label" data-i18n="stats_favorites">Favorite Consoles</span>
                     <div class="statsd-card__num" id="stat-favorites">—</div>
                     <div class="statsd-card__sub" data-i18n="stats_favorites_sub">consoles you love</div>
                 </article>
-
-                <!-- 10 — Owned consoles -->
-                <article class="statsd-card">
+<article class="statsd-card">
                     <span class="statsd-card__icon" aria-hidden="true">🎮</span>
                     <span class="statsd-card__label" data-i18n="stats_owned">Owned Consoles</span>
                     <div class="statsd-card__num" id="stat-owned">—</div>
                     <div class="statsd-card__sub" data-i18n="stats_owned_sub">in your collection</div>
                 </article>
-
-                <!-- 11 — Days on platform -->
-                <article class="statsd-card">
+<article class="statsd-card">
                     <span class="statsd-card__icon" aria-hidden="true">📅</span>
                     <span class="statsd-card__label" data-i18n="stats_days">Days on Platform</span>
                     <div class="statsd-card__num" id="stat-days-member">0</div>
                     <div class="statsd-card__sub" data-i18n="stats_days_sub">since account creation</div>
                 </article>
-            </div>
+                </div>
+            </section>
 
-            <!-- ═══ LEVEL + GOALS ROW ═══ -->
-            <div class="statsd-row-level-goals">
-                <section class="statsd-goals">
-                    <h2 class="statsd-goals__title" data-i18n="stats_next_goals">Next Goals</h2>
+            <!-- ═══ 4 · NEXT GOALS ═══ -->
+            <section class="sd-sec sd-sec--goals">
+                <h2 class="sd-sec__title"><span>Nº 4 — <span data-sd-sec="goals">Next goals</span></span></h2>
+<section class="statsd-goals">
                     <div id="next-goals" class="next-goals"></div>
                 </section>
-                <article class="statsd-card statsd-card--level statsd-card--wide" id="level-card">
-                    <div class="statsd-level">
-                        <div class="statsd-level__body">
-                            <span class="statsd-card__label" data-i18n="stats_level">Overall Level</span>
-                            <div class="statsd-card__num statsd-card__num--level" id="stat-level">Novice</div>
-                            <div class="statsd-card__sub" id="stat-level-sub" data-i18n="stats_level_sub">Keep going for higher rank</div>
-                            <div class="statsd-level__bar-wrap" id="stat-level-bar-wrap" style="display:none">
-                                <div class="statsd-level__bar">
-                                    <div class="statsd-level__bar-fill" id="stat-level-bar-fill" style="width:0%"></div>
-                                </div>
-                                <span class="statsd-level__bar-label" id="stat-level-bar-label"></span>
-                            </div>
-                            <button class="statsd-level__share-btn" id="share-level-btn" type="button" data-i18n="share_level_btn">🔗 Share</button>
-                        </div>
-                        <span class="statsd-level__emoji" id="stats-level-emoji" aria-hidden="true">🌱</span>
-                    </div>
-                </article>
-            </div>
+            </section>
 
         </div>
 
@@ -196,7 +190,7 @@
     <script src="../../js/data/consoles-data.js"></script>
     <script src="../../js/modules/gamification-data.js"></script>
     <script type="module" src="../../js/main.js?v=20261127u"></script>
-    <script type="module" src="../../js/pages/statistici.js?v=20261127u"></script>
+    <script type="module" src="../../js/pages/statistici.js?v=20261214"></script>
     <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
     <script src="../../js/fallback/search-profile.js"></script>
 

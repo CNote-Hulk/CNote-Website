@@ -7,6 +7,9 @@ own notes.
 
 ## Gata (Done)
 
+### Statistics page redesigned (2026-12-14, night)
+- Andrei: the cards looked "thrown in". `statistici.html` now has four numbered sections (level hero, lessons, in numbers, next goals as a swipeable row); same ids, so `statistici.js` is untouched apart from the section titles. New `css/pages/stats-v2.css`; titles in `cert-i18n.js`. The app's Progress page got the same structure (and also holds everything this page has). **Not looked at in a browser yet** — check light/dark theme and 390 px.
+
 ### Console Engineering: The Basics finished + Engineering next to the Starter Guide (2026-12-14)
 - **The Basics is complete: 51 of 51 lessons are live in all six languages.** Lesson 70 (M6 L5 "Protection and Typical Faults", Rule 49), lesson 71 (M6 L6 capstone "A PS2 (GH-023) Power Supply, Rail by Rail", Rule 50) and lesson 72 (M7 L1 "Final Exam: The Basics"). Each: md5 6/6 against the files, public API identical in 6/6, quiz aligned (correct answer matches the right text in every language), render checked at 390 px in a real Chromium (no horizontal overflow, SVG labels inside their boxes). L70 and L71 have 5 quiz questions each; the exam has **30 questions** (5 per module, explanations end with "Re-read: Module X, Lesson Y"), pass mark 80% stated in the lesson but **not enforced** (open decision: server-side grading / code lock is still "first the lessons, exam after").
 - The capstone uses only facts from the GH-023 service manual (power block code 1-468-758-21, regulators IC207/IC807/IC413/IC407/IC209, the eight fuses, the rail names) and says plainly what the manual pages we have do NOT give (exact power-block outputs, which rail each regulator feeds, what each fuse protects, IC209's role); it ends with a rail table (expected / test point / measured) to fill in on a working console.

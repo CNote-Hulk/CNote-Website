@@ -8,7 +8,7 @@ import { AuthModule } from '../modules/auth.js?v=20261005';
 import { AchievementsModule } from '../modules/achievements.js';
 import { I18nModule } from '../modules/i18n.js?v=20261214';
 import { shareOrCopy } from '../utils/share.js';
-import { certT, certName } from '../modules/cert-i18n.js?v=20261214';
+import { certT, certName } from '../modules/cert-i18n.js?v=20261214b';
 
 
 // Texts of the learning cards. Their labels used translation keys that mean something else ("Quizzes Completed" for an
@@ -120,6 +120,7 @@ function applyCardTexts() {
     const lang = localStorage.getItem('cnote_lang') || 'en';
     const T = CARD_TEXT[lang] || CARD_TEXT.en;
     const set = (id, text) => { const el = document.getElementById(id); if (el) el.textContent = text; };
+    document.querySelectorAll('[data-sd-sec]').forEach((el) => { el.textContent = certT('sec_' + el.dataset.sdSec, lang); });
     set('stat-quiz-label', T.quiz);
     set('stat-quiz-sub', T.quizSub);
     set('stat-courses-label', T.inProgress);

@@ -1,0 +1,75 @@
+/* ══════════════════════════════════════════════════════
+   STATISTICS PAGE — v2 layout (2026-12-14)
+   Four numbered sections instead of one wall of identical cards:
+   Nº 1 level (hero) · Nº 2 lessons · Nº 3 in numbers · Nº 4 next goals.
+   Loaded after main.css on purpose (see statistici.html): it only re-arranges and re-sizes what
+   stats.css already styles, so no main.css bump is needed.
+   ══════════════════════════════════════════════════════ */
+
+.statsd { gap: 30px; }
+
+/* ── Section title: "Nº 2 — LESSONS COMPLETED - - - - -" ── */
+.sd-sec { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.sd-sec__title {
+    display: flex; align-items: center; gap: 12px; margin: 0;
+    font-size: 0.68rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase;
+    color: var(--accent-color);
+}
+.sd-sec__title::after { content: ''; flex: 1; border-top: 1px dashed rgba(var(--accent-rgb), 0.35); }
+
+/* Cards inside sections lie flat — the hover lift was for a grid of equals */
+.sd-sec .statsd-card { grid-column: auto; margin: 0; }
+.sd-sec .statsd-card:hover { transform: none; }
+
+/* ── Nº 1 · Level hero ── */
+.sd-sec .statsd-card--level { padding: 28px 32px; }
+.sd-sec .statsd-card__num--level {
+    font-family: 'Playfair Display', serif; font-style: italic; font-weight: 700;
+    font-size: 2.6rem; letter-spacing: -0.01em;
+}
+.sd-sec .statsd-level__emoji { font-size: 4.5rem; opacity: 0.95; }
+
+/* ── Nº 2 · Lessons: big ring card, then four small ones ── */
+.sd-sec--learn { gap: 12px; }
+.sd-mini { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.sd-mini .statsd-card { padding: 16px 18px; gap: 2px; }
+.sd-mini .statsd-card__icon { font-size: 1.15rem; margin-bottom: 2px; }
+.sd-mini .statsd-card__num { font-family: 'Playfair Display', serif; font-size: 2rem; margin: 2px 0 0; }
+.sd-mini .statsd-card__sub { display: none; } /* it only repeats the label */
+
+/* ── Nº 3 · In numbers: six equal cards, icon in a tile, serif number ── */
+.sd-numbers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.sd-numbers .statsd-card { padding: 18px 20px; gap: 3px; }
+.sd-numbers .statsd-card__icon {
+    width: 40px; height: 40px; display: grid; place-items: center; margin-bottom: 8px;
+    border-radius: 12px; font-size: 1.2rem; background: rgba(var(--accent-rgb), 0.14);
+}
+.sd-numbers .statsd-card__num { font-family: 'Playfair Display', serif; font-size: 2.3rem; margin: 4px 0 0; }
+
+/* ── Nº 4 · Next goals: a row you swipe sideways ── */
+.sd-sec--goals .statsd-goals { background: none; border: 0; box-shadow: none; padding: 0; }
+.sd-sec--goals .next-goals {
+    display: flex; gap: 12px; overflow-x: auto; padding: 2px 2px 10px;
+    scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+}
+.sd-sec--goals .next-goal-item {
+    flex: 0 0 230px; flex-direction: column; align-items: flex-start; gap: 10px;
+    min-height: 150px; padding: 16px; scroll-snap-align: start;
+}
+.sd-sec--goals .next-goal-item__lock { position: absolute; top: 14px; right: 14px; }
+.sd-sec--goals .next-goal-all-done { flex: 1 0 100%; }
+
+@media (max-width: 900px) {
+    .sd-mini { grid-template-columns: repeat(2, 1fr); }
+    .sd-numbers { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+    .statsd { gap: 24px; }
+    .sd-sec .statsd-card--level { padding: 20px; }
+    .sd-sec .statsd-card__num--level { font-size: 2rem; }
+    .sd-sec .statsd-level__emoji { font-size: 3.2rem; }
+    .sd-mini .statsd-card__num { font-size: 1.7rem; }
+    .sd-numbers .statsd-card__num { font-size: 1.9rem; }
+    .sd-sec--goals .next-goal-item { flex-basis: 200px; }
+    .sd-sec--goals .next-goal-item__lock { display: block; }
+}

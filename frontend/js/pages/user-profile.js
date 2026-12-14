@@ -10,7 +10,7 @@ import { I18nModule } from '/js/modules/i18n.js?v=20261214';
 import { renderLastGame } from '/js/modules/last-game.js?v=20261210d';
 import { tintCover } from '/js/modules/cover-tint.js?v=20261210f';
 import { shareOrCopy } from '/js/utils/share.js';
-import { certT, certName, certDate } from '/js/modules/cert-i18n.js?v=20261214';
+import { certT, certName, certDate } from '/js/modules/cert-i18n.js?v=20261214b';
 import { confirmModal, promptModal } from '/js/utils/confirm-modal.js';
 import { NO_IMAGE_PLACEHOLDER } from '/js/utils/no-image-placeholder.js';
 

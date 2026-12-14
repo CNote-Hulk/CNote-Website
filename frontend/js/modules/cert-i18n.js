@@ -12,6 +12,7 @@ const MESSAGES = {
         cert_rank_label: 'Earned Rank', cert_date: 'Date', cert_completed_label: 'Completed', cert_lessons_count: '{n} lessons', cert_close: 'Close',
         part_basics: 'The Basics', part_deep_dive: 'Deep Dive',
         cert_profile_title: 'Certificates', cert_earned_on: 'Earned {date}', cert_stat_sub: '{earned} of {total} certificates earned', cert_goal_desc: '{done} of {total} lessons',
+        sec_level: 'Overall level', sec_lessons: 'Lessons completed', sec_numbers: 'In numbers', sec_goals: 'Next goals',
     },
     ro: {
         cert_btn_view: 'Vezi certificatul', cert_btn_list: 'Certificate', cert_menu_title: 'Certificatele tale', cert_menu_view: 'Vezi',
@@ -23,6 +24,7 @@ const MESSAGES = {
         cert_rank_label: 'Rang obținut', cert_date: 'Data', cert_completed_label: 'Finalizat', cert_lessons_count: '{n} lecții', cert_close: 'Închide',
         part_basics: 'Bazele', part_deep_dive: 'Aprofundare',
         cert_profile_title: 'Certificate', cert_earned_on: 'Obținut pe {date}', cert_stat_sub: '{earned} din {total} certificate obținute', cert_goal_desc: '{done} din {total} lecții',
+        sec_level: 'Nivel general', sec_lessons: 'Lecții terminate', sec_numbers: 'În cifre', sec_goals: 'Următoarele obiective',
     },
     de: {
         cert_btn_view: 'Zertifikat ansehen', cert_btn_list: 'Zertifikate', cert_menu_title: 'Deine Zertifikate', cert_menu_view: 'Ansehen',
@@ -34,6 +36,7 @@ const MESSAGES = {
         cert_rank_label: 'Erreichter Rang', cert_date: 'Datum', cert_completed_label: 'Abgeschlossen', cert_lessons_count: '{n} Lektionen', cert_close: 'Schließen',
         part_basics: 'Grundlagen', part_deep_dive: 'Vertiefung',
         cert_profile_title: 'Zertifikate', cert_earned_on: 'Erhalten am {date}', cert_stat_sub: '{earned} von {total} Zertifikaten erhalten', cert_goal_desc: '{done} von {total} Lektionen',
+        sec_level: 'Gesamtlevel', sec_lessons: 'Abgeschlossene Lektionen', sec_numbers: 'In Zahlen', sec_goals: 'Nächste Ziele',
     },
     es: {
         cert_btn_view: 'Ver certificado', cert_btn_list: 'Certificados', cert_menu_title: 'Tus certificados', cert_menu_view: 'Ver',
@@ -45,6 +48,7 @@ const MESSAGES = {
         cert_rank_label: 'Rango obtenido', cert_date: 'Fecha', cert_completed_label: 'Completado', cert_lessons_count: '{n} lecciones', cert_close: 'Cerrar',
         part_basics: 'Fundamentos', part_deep_dive: 'En profundidad',
         cert_profile_title: 'Certificados', cert_earned_on: 'Obtenido el {date}', cert_stat_sub: '{earned} de {total} certificados obtenidos', cert_goal_desc: '{done} de {total} lecciones',
+        sec_level: 'Nivel general', sec_lessons: 'Lecciones completadas', sec_numbers: 'En cifras', sec_goals: 'Próximos objetivos',
     },
     fr: {
         cert_btn_view: 'Voir le certificat', cert_btn_list: 'Certificats', cert_menu_title: 'Tes certificats', cert_menu_view: 'Voir',
@@ -56,6 +60,7 @@ const MESSAGES = {
         cert_rank_label: 'Rang obtenu', cert_date: 'Date', cert_completed_label: 'Terminé', cert_lessons_count: '{n} leçons', cert_close: 'Fermer',
         part_basics: 'Les bases', part_deep_dive: 'Approfondissement',
         cert_profile_title: 'Certificats', cert_earned_on: 'Obtenu le {date}', cert_stat_sub: 'Certificats obtenus : {earned} sur {total}', cert_goal_desc: '{done} leçons sur {total}',
+        sec_level: 'Niveau général', sec_lessons: 'Leçons terminées', sec_numbers: 'En chiffres', sec_goals: 'Prochains objectifs',
     },
     it: {
         cert_btn_view: 'Vedi il certificato', cert_btn_list: 'Certificati', cert_menu_title: 'I tuoi certificati', cert_menu_view: 'Vedi',
@@ -67,6 +72,7 @@ const MESSAGES = {
         cert_rank_label: 'Grado ottenuto', cert_date: 'Data', cert_completed_label: 'Completato', cert_lessons_count: '{n} lezioni', cert_close: 'Chiudi',
         part_basics: 'Le basi', part_deep_dive: 'Approfondimento',
         cert_profile_title: 'Certificati', cert_earned_on: 'Ottenuto il {date}', cert_stat_sub: 'Certificati ottenuti: {earned} su {total}', cert_goal_desc: '{done} lezioni su {total}',
+        sec_level: 'Livello generale', sec_lessons: 'Lezioni completate', sec_numbers: 'In cifre', sec_goals: 'Prossimi obiettivi',
     },
 };
 
