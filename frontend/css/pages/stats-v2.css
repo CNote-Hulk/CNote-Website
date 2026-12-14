@@ -80,3 +80,6 @@
     .sd-sec--goals .next-goal-item { flex-basis: 200px; }
     .sd-sec--goals .next-goal-item__lock { display: block; }
 }
+
+/* The label text carries its own emoji (shared i18n string); the card already has an icon tile */
+.sd-numbers .statsd-card__label svg, .sd-mini .statsd-card__label svg { display: none; }
