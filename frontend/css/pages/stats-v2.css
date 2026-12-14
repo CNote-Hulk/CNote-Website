@@ -179,3 +179,7 @@
 /* Keep the section titles small on every screen (the home panels' h2 rules are bigger on mobile) */
 .home-panel .sd-sec .sd-sec__title { font-size: 0.68rem; line-height: 1.2; font-family: inherit; }
 .sd-share { white-space: nowrap; }
+
+/* Flex/grid items default to min-width:auto, so a long nowrap row (certificate chips, goals) widened the whole
+   panel past the screen. Let every level of the panel shrink; the rows scroll inside themselves. */
+.dashboard-main, .dashboard-content, .home-panel, #ps-root, #ps-root .sd-sec, #ps-root .statsd-card { min-width: 0; max-width: 100%; }
