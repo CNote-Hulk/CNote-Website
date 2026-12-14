@@ -79,7 +79,7 @@
         },
         "id": "atari-home-pong",
         "technologies": {
-            "other": "Chip LSI, circuitos integrados, salida de RF, partitura digital",
+            "other": "Chip LSI, circuitos integrados, salida RF, marcador digital",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -100,7 +100,7 @@
             "tflops": "N/A",
             "units": "N/A",
             "frequency": "N/A",
-            "capabilities": "Visualización en blanco y negro, partitura digital, síntesis de audio",
+            "capabilities": "Pantalla en blanco y negro, marcador digital, síntesis de audio",
             "architecture": "Analógico"
         },
         "history": "<strong>Contexto Histórico</strong><br><br>A mediados de los años 70, la única consola de videojuegos doméstica disponible era la Magnavox Odyssey, con ventas modestas y un mercado aún indefinido. El juego de arcade Pong de Atari se había convertido en un fenómeno comercial: instalado en 1972, el primer prototipo de arcade generaba ingresos diarios de 35–40 USD y bloqueaba su mecanismo de aceptación de monedas por sobrecarga. Se habían vendido más de 35.000 unidades de arcade, pero no había habido ningún intento serio de llevar la experiencia a los hogares.<br><br><strong>Desarrollo de la Consola</strong><br><br>En 1974, el ingeniero de Atari Harold Lee propuso crear una versión doméstica de PONG que se conectara directamente a los televisores del hogar, un proyecto con nombre en clave Darlene. La innovación central fue el uso de un chip LSI (Large-Scale Integration), el chip más avanzado en un producto de consumo en aquel momento. El diseño ofrecía puntuación digital en pantalla y sonido real — funciones anteriormente consideradas inalcanzables para productos domésticos. El chip era mucho más difícil de aplicar ingeniería inversa que las versiones arcade, lo que proporcionaba a Atari protección natural frente a la competencia.<br><br><strong>Lanzamiento</strong><br><br>Atari descubrió que los minoristas tradicionales consideraban el precio prohibitivo, lo que llevó a una asociación estratégica con Sears, el principal minorista estadounidense. Sears vendió Home Pong bajo su propia marca — Sears Tele-Games — y realizó un pedido inicial de 150.000 unidades para la temporada navideña de 1975. El pedido se cumplió en su totalidad, convirtiendo a Home Pong en el producto más vendido de Sears ese año. El éxito validó la viabilidad del mercado de videojuegos domésticos.<br><br><strong>Impacto en el Mercado</strong><br><br>El éxito comercial atrajo inmediatamente la atención legal. En abril de 1974, Magnavox demandó a Atari, alegando que el juego infringía las patentes de Sanders Associates. El libro de visitas que documentaba la presencia de Bushnell en la demostración del Odyssey en mayo de 1972 sirvió como prueba decisiva. En junio de 1976, Atari pagó 1,5 millones de USD en ocho cuotas. El éxito de Home Pong también generó un vasto mercado de imitaciones — a las que Bushnell llamaba “chacales”: Nintendo, Coleco y Taito lanzaron sus propias versiones de tenis electrónico. Atari continuó lanzando múltiples variantes: PONG Original, PONG Doubles, Super PONG con cuatro variantes y Ultra PONG con dieciséis juegos.<br><br><strong>Legado</strong><br><br>Home Pong demostró que los videojuegos domésticos podían constituir un mercado viable y rentable, estableciendo el modelo de distribución a través de los grandes minoristas. Hoy, PONG ocupa un lugar permanente en la colección de la Smithsonian Institution en Washington D.C. y fue incluido en el World Video Game Hall of Fame en 2015. Su relevancia continua ha sido demostrada a través de lanzamientos modernos — Pong World en iOS en 2012 y Pong Quest en 2020 — prueba de que el diseño original sigue siendo fundamental en el ADN de la industria de los videojuegos.",
@@ -352,7 +352,7 @@
             "units": "Personalizado",
             "tflops": "N/A",
             "architecture": "Intel 8244/8245",
-            "capabilities": "4 sprites de 8x8, 16 colores, caracteres bitmap"
+            "capabilities": "4 sprites de 8×8, 16 colores, caracteres de mapa de bits"
         },
         "generation": 2,
         "memory": {
@@ -519,7 +519,7 @@
             "frequency": "N/A",
             "units": "N/A",
             "tflops": "N/A",
-            "architecture": "LCD direct",
+            "architecture": "LCD directo",
             "capabilities": "LCD de 16×16 píxeles"
         },
         "manufacturer": "Milton Bradley",
@@ -561,7 +561,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Controlador analógico"
+            "other": "Mando analógico"
         },
         "image": "assets/images/consoles/atari-5200.webp",
         "output_video": {
@@ -572,7 +572,7 @@
         },
         "gpu": {
             "architecture": "ANTIC/GTIA",
-            "capabilities": "Jugador/misil",
+            "capabilities": "Gráficos player/missile",
             "frequency": "1.79 MHz",
             "units": "Personalizado",
             "tflops": "N/A"
@@ -735,7 +735,7 @@
         "technologies": {
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "Monitor incorporado",
+            "other": "Monitor integrado",
             "ray_tracing": false
         },
         "dimensions": {
@@ -785,7 +785,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Sistema de discos Famicom, cruceta direccional, estricto control de calidad de la biblioteca"
+            "other": "Famicom Disk System, cruceta direccional, estricto control de calidad del catálogo"
         },
         "manufacturer": "Nintendo",
         "advantages": [
@@ -930,7 +930,7 @@
         "technologies": {
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "Cruceta, Zapper, R.O.B., 10NES, Sello Oficial de Calidad",
+            "other": "Cruceta, Zapper, R.O.B., 10NES, Sello Oficial de Calidad de Nintendo",
             "ray_tracing": false
         },
         "output_video": {
@@ -1035,7 +1035,7 @@
         "technologies": {
             "backwards_compatibility": "SG-1000",
             "ray_tracing": false,
-            "other": "YM2413 FM (Japonia), gafas 3D SegaScope, Light Phaser, BIOS de 8 KB, TMR SEGA",
+            "other": "YM2413 FM (Japón), gafas 3D SegaScope, Light Phaser, BIOS de 8 KB, TMR SEGA",
             "vrr": false
         },
         "dimensions": {
@@ -1079,7 +1079,7 @@
             "tflops": "N/A",
             "units": "Personalizado",
             "architecture": "MARIA",
-            "capabilities": "100 sprites, 256 colores, 25 colores por línea"
+            "capabilities": "100 sprites, 256 colores, 25 colores/línea"
         },
         "image": "assets/images/consoles/atari-7800.webp",
         "output_video": {
@@ -1117,7 +1117,7 @@
         "history": "<strong>Contexto Histórico</strong><br><br>A mediados de los años 80, el mercado de consolas estaba dividido entre la NES en Japón y América del Norte y la Master System en Europa. Ambas eran arquitecturas de 8 bits, y los juegos de arcade de la época superaban cada vez más sus capacidades gráficas. Hudson Soft, un desarrollador de software experimentado en ports de arcade, y NEC, un gigante de la industria electrónica, vieron la oportunidad de lanzar una consola compacta pero técnicamente capaz, que pudiera rivalizar con los sistemas comercializados como “16 bits”.<br><br><strong>Desarrollo de la Consola</strong><br><br>El PC Engine utiliza el procesador HuC6280, derivado de la familia 6502/65C02, con dos modos de frecuencia: 1,79 MHz y 7,16 MHz. Aunque la CPU era de 8 bits, el subsistema gráfico compuesto por el HuC6270 (VDC) y el HuC6260 (VCE) configuraba una solución híbrida con capacidades de nivel de 16 bits: 64 KB de VRAM, resoluciones entre 256×224 y 512×240, 512 colores con 482 visualizables simultáneamente y 64 sprites. El PSG de 6 canales con paneo estéreo y reproducción PCM completaba un perfil de audio flexible. El HuC6280 también integraba una MMU que extendía el direccionamiento a 21 bits, permitiendo el acceso a hasta 2 MB de memoria física.<br><br><strong>Lanzamiento</strong><br><br>El PC Engine fue lanzado en Japón en octubre de 1987, convirtiéndose rápidamente en un serio competidor del Famicom. Las dimensiones de la carcasa — notablemente compactas para la época — eran un diferenciador visible. La consola introdujo el CD-ROM como soporte de almacenamiento opcional a través de la expansión CD-ROM², abriendo posibilidades para juegos más elaborados. En América del Norte, el relanzamiento bajo el nombre TurboGrafx-16 llegó más tarde y con un marketing menos efectivo, reduciendo su impacto.<br><br><strong>Impacto en el Mercado</strong><br><br>En Japón, el PC Engine logró superar al Famicom durante un período y construyó una biblioteca importante, especialmente en el género de shooters. El ecosistema de hardware creció rápidamente: los modelos CoreGrafx, SuperGrafx, TurboExpress y Duo ofrecían flexibilidad pero también introducían una fragmentación que confundía a los consumidores. El bloqueo regional de las HuCards limitaba el acceso a las importaciones. En Occidente, la entrada tardía al mercado y los mensajes de marketing poco claros socavaron las posibilidades de la consola.<br><br><strong>Legado</strong><br><br>El PC Engine fue pionero en la introducción del CD-ROM como soporte de almacenamiento para consolas — una innovación que definiría la próxima generación de hardware. La consola demuestra que la arquitectura híbrida puede trascender los límites de las clasificaciones estándar de “8 bits” o “16 bits”. Su valor sigue siendo relevante para los coleccionistas, respaldado por soluciones de acceso modernas a través de emulación, replicación FPGA y flash carts en hardware original.",
         "gpu": {
             "architecture": "HuC6270 (VDC) + HuC6260 (VCE)",
-            "capabilities": "64 KB de VRAM, 64 sprites (máx. 16 por línea), 512 colores (482 simultáneos)",
+            "capabilities": "64 KB de VRAM, 64 sprites (máx. 16/línea), 512 colores (482 simultáneos)",
             "frequency": "7.16 MHz",
             "tflops": "N/A",
             "units": "GPU dual de 16 bits"
@@ -1125,7 +1125,7 @@
         "storage": {
             "interface": "HuCard / CD-ROM",
             "speed": "N/A",
-            "type": "HuCard + CD-ROM² (complemento)"
+            "type": "HuCard + CD-ROM² (accesorio)"
         },
         "manufacturer": "NEC/Hudson",
         "advantages": [
@@ -1215,7 +1215,7 @@
             "bandwidth": "N/A",
             "bus": "16-bit",
             "type": "RAM",
-            "capacity": "64 KB de RAM + 64 KB de VRAM + 8 KB de RAM de audio"
+            "capacity": "64 KB RAM + 64 KB VRAM + 8 KB RAM de audio"
         },
         "name": "Sega Genesis",
         "history": "<strong>Contexto Histórico</strong><br><br>A finales de los años 80, Nintendo dominaba el mercado global de consolas a través de la NES y prácticamente negaba a los competidores el acceso a los desarrolladores externos mediante políticas contractuales restrictivas. Sega, presente con la Master System pero sin éxito significativo en América del Norte, buscaba una manera de romper esta dominancia. El mercado de los arcades evolucionaba rápidamente hacia títulos con gráficos 3D primitivos y acción rápida — experiencias que la NES no podía reproducir fielmente.<br><br><strong>Desarrollo de la Consola</strong><br><br>El Mega Drive fue diseñado por Hideki Sato y Masami Ishikawa como respuesta directa a la dominancia de Nintendo. La arquitectura utilizaba un procesador Motorola 68000 a 7,6 MHz, asistido por un Zilog Z80 a 3,58 MHz para el sonido y la compatibilidad con la Master System. La configuración incluía 64 KB de RAM principal, 64 KB de VRAM y 8 KB de RAM de audio, con una paleta de 512 colores de los cuales 61 se mostraban simultáneamente en pantalla. El diseño industrial se inspiró en los equipos hi-fi y la estética automovilística, para un perfil más maduro en comparación con la NES. El concepto “Blast Processing” se utilizó como mensaje de marketing para destacar la velocidad percibida del sistema.<br><br><strong>Lanzamiento</strong><br><br>El Mega Drive debutó en Japón el 29 de octubre de 1988, pero quedó por detrás de la Famicom en el mercado local. El lanzamiento de 1989 en América del Norte bajo el nombre Genesis fue respaldado por una estrategia comercial agresiva y asociaciones con grandes nombres del deporte y el entretenimiento. Sonic the Hedgehog (1991) se convirtió en la mascota no oficial y el principal impulsor de ventas, dándole a Sega la identidad que necesitaba. El Power Base Converter permitía ejecutar juegos de Master System.<br><br><strong>Impacto en el Mercado</strong><br><br>La Genesis rompió la dominancia de Nintendo en los mercados occidentales, alcanzando una cuota de mercado del 55% en América del Norte en 1992. Sega Channel (1994) anticipó la distribución digital moderna, permitiendo descargar juegos a través de la televisión por cable. Las controversias sobre la violencia en títulos como Mortal Kombat llevaron a la creación del Videogame Rating Council (GA, MA-13, MA-17) en Estados Unidos — un precursor directo de los sistemas de clasificación modernos en todo el mundo. Los complementos Sega CD y 32X intentaron extender el ciclo de vida de la consola, pero fragmentaron al público y la oferta de software.<br><br><strong>Legado</strong><br><br>La Sega Genesis demostró que la dominancia de Nintendo podía ser desafiada con productos bien definidos y un marketing agresivo. Contribuyó a la regulación de la industria mediante la creación del primer sistema de clasificación de videojuegos en EE. UU., un precursor directo del ESRB. Aunque la producción oficial terminó en 1997, el legado de la consola sigue activo a través de relanzamientos de hardware, nuevos juegos en cartucho y una presencia constante en plataformas digitales.",
@@ -1340,7 +1340,7 @@
         },
         "image": "assets/images/consoles/game-boy.webp",
         "technologies": {
-            "other": "Cable de enlace",
+            "other": "Cable Link",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -1405,7 +1405,7 @@
             "cores": "1C",
             "architecture": "VL65NC02 (Mikey)",
             "tdp": "~2W",
-            "frequency": "4 MHz (media 3,6 MHz)"
+            "frequency": "4 MHz (3,6 MHz de media)"
         },
         "disadvantages": [
             "El precio de lanzamiento fue muy alto",
@@ -1502,7 +1502,7 @@
         },
         "technologies": {
             "ray_tracing": false,
-            "other": "Color retroiluminado",
+            "other": "Pantalla a color retroiluminada",
             "vrr": false,
             "backwards_compatibility": "SMS (adaptador)"
         },
@@ -1598,7 +1598,7 @@
         "manufacturer": "SNK",
         "storage": {
             "speed": "N/A",
-            "interface": "ROM (máx. 330 Mb, más tarde más de 700 Mb)",
+            "interface": "ROM (máx. 330 Mb, luego más de 700 Mb)",
             "type": "Cartucho"
         },
         "history": "<strong>Contexto Histórico</strong><br><br>A principios de los años 90, las consolas domésticas — incluidas Super Nintendo y Sega Genesis — ofrecían experiencias de juego significativamente inferiores a los mejores títulos de arcade de la época. Los ports de arcade implicaban inevitables compromisos gráficos y de jugabilidad. SNK, un fabricante de arcade con títulos de éxito como Fatal Fury y Art of Fighting, decidió eliminar esta brecha creando un sistema único: hardware idéntico tanto en el gabinete de arcade (MVS) como en la consola doméstica (AES).<br><br><strong>Desarrollo de la Consola</strong><br><br>Neo Geo fue diseñado en dos formatos complementarios: MVS para operadores comerciales y AES para usuarios domésticos, ambos utilizando exactamente el mismo hardware. La configuración técnica combinaba un Motorola 68000 a 12 MHz con un Zilog Z80 a 4 MHz para el sonido. El sistema operaba a 320×224 con una paleta de 65.536 colores, mostrando hasta 3.840 simultáneamente, más hasta 380 sprites y escalado en tiempo real. Los cartuchos alcanzaban inicialmente 330 Mb y posteriormente más de 700 Mb — tamaños inimaginables para otras consolas de la época. Neo Geo se comercializó como ‘24 bits’, reflejando el bus de datos gráficos.<br><br><strong>Lanzamiento</strong><br><br>Neo Geo AES fue lanzado en Japón en 1990, concebido inicialmente para alquiler debido a los altos costes de producción. La demanda del mercado lo transformó rápidamente en una consola premium. El lanzamiento en EE. UU. a $649,99 USD, junto con juegos a $200–300 USD, definió claramente el posicionamiento de lujo de la plataforma. El éxito del MVS en los salones recreativos sostuvo el ecosistema a largo plazo y justificó las continuas inversiones en desarrollo.<br><br><strong>Impacto en el Mercado</strong><br><br>Neo Geo ofrecía lo que ninguna otra consola doméstica podía: auténtica paridad arcade-hogar. Las series King of Fighters, Samurai Shodown, Fatal Fury y Metal Slug definieron el género de lucha y la acción 2D de alta calidad durante una década. El MVS recibió soporte oficial hasta 2004. Neo Geo CD intentó reducir los costes del software a través del CD-ROM, pero la unidad de velocidad única producía tiempos de carga excesivos. Hyper Neo Geo 64 no logró realizar la transición planificada al 3D.<br><br><strong>Legado</strong><br><br>Neo Geo AES sigue siendo el símbolo de la consola premium sin compromisos. Demostró que un público especializado pagará significativamente más por la autenticidad arcade. El mercado de coleccionistas de Neo Geo ha crecido de forma constante, con cartuchos raros alcanzando sumas considerables. La marca continuó con Neo Geo Mini y Arcade Stick Pro, y las series de SNK — Metal Slug, King of Fighters — siguen lanzándose en plataformas modernas.",
@@ -1612,7 +1612,7 @@
     {
         "gpu": {
             "architecture": "PPU (doble)",
-            "capabilities": "Mode 7, 32.768 colores (256 simultáneos), 128 sprites",
+            "capabilities": "Modo 7, 32.768 colores (256 simultáneos), 128 sprites",
             "frequency": "3.58 MHz",
             "tflops": "N/A",
             "units": "2 chips PPU"
@@ -1622,7 +1622,7 @@
             "bus": "16-bit",
             "type": "WRAM + VRAM + RAM de audio",
             "bandwidth": "N/A",
-            "capacity": "128 KB de RAM, 64 KB de VRAM, 64 KB de RAM de audio"
+            "capacity": "128 KB RAM, 64 KB VRAM, 64 KB RAM de audio"
         },
         "name": "Super Nintendo",
         "cpu": {
@@ -1641,7 +1641,7 @@
         "technologies": {
             "ray_tracing": false,
             "vrr": false,
-            "other": "Modo 7, Super FX/Super FX2, DSP, SA-1, audio de subsistema Sony",
+            "other": "Modo 7, Super FX/Super FX2, DSP, SA-1, subsistema de audio Sony",
             "backwards_compatibility": "N/A"
         },
         "image": "assets/images/consoles/snes.webp",
@@ -1751,7 +1751,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Green Book, CD-RTOS, Video CD prin DVC (MPEG-1), CD-Online/Web-i, TeleCD-i"
+            "other": "Green Book, CD-RTOS, Video CD mediante DVC (MPEG-1), CD-Online/Web-i, TeleCD-i"
         },
         "output_video": {
             "hdr": "N/A",
@@ -1939,7 +1939,7 @@
     {
         "technologies": {
             "vrr": false,
-            "other": "Audio de 16 bits con 24 canales, DualShock (1997), símbolos geométricos en los botones",
+            "other": "Audio de 16 bits y 24 canales, DualShock (1997), símbolos geométricos en los botones",
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
         },
@@ -1973,7 +1973,7 @@
         "name": "PlayStation 1",
         "gpu": {
             "architecture": "GPU personalizada",
-            "capabilities": "16,7 millones de colores (True Color), mapeado de texturas",
+            "capabilities": "16,7 millones de colores (True Color), mapeo de texturas",
             "frequency": "33.8 MHz",
             "tflops": "N/A",
             "units": "360.000 polígonos/s"
@@ -2138,7 +2138,7 @@
             "tflops": "N/A",
             "units": "Reality Immersion Technology",
             "architecture": "Reality Coprocessor (RCP)",
-            "capabilities": "Búfer Z, AA, filtrado trilineal, memoria unificada"
+            "capabilities": "Z-buffer, AA, filtrado trilineal, memoria unificada"
         },
         "output_video": {
             "refresh": "60 Hz",
@@ -2149,7 +2149,7 @@
         "image": "assets/images/consoles/nintendo-64.webp",
         "technologies": {
             "ray_tracing": false,
-            "other": "Palanca analógica estándar, 4 puertos para reproductores, audio de 16 bits y 44,1 kHz, Dolby Pro Logic, formato 16:9",
+            "other": "Stick analógico estándar, 4 puertos de mando, audio de 16 bits a 44,1 kHz, Dolby Pro Logic, formato 16:9",
             "vrr": false,
             "backwards_compatibility": "N/A"
         },
@@ -2197,7 +2197,7 @@
         "technologies": {
             "backwards_compatibility": "Game Boy",
             "vrr": false,
-            "other": "infrarrojo",
+            "other": "Infrarrojos",
             "ray_tracing": false
         },
         "gpu": {
@@ -2276,7 +2276,7 @@
         "technologies": {
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "Joystick con clic",
+            "other": "Joystick con microinterruptores",
             "ray_tracing": false
         },
         "gpu": {
@@ -2378,7 +2378,7 @@
     },
     {
         "technologies": {
-            "other": "Enlace de Dreamcast",
+            "other": "Enlace con Dreamcast",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "NGP"
@@ -2553,7 +2553,7 @@
         "technologies": {
             "ray_tracing": false,
             "vrr": false,
-            "other": "Reproducción de DVD, Adaptador de red, EyeToy",
+            "other": "Reproducción de DVD, adaptador de red, EyeToy",
             "backwards_compatibility": "PS1"
         },
         "manufacturer": "Sony",
@@ -2650,7 +2650,7 @@
         },
         "technologies": {
             "backwards_compatibility": "Game Boy/Color",
-            "other": "GC Link",
+            "other": "Enlace con GameCube",
             "vrr": false,
             "ray_tracing": false
         },
@@ -2734,7 +2734,7 @@
         ],
         "history": "<strong>Contexto Histórico</strong><br><br>A principios de los años 2000, PlayStation 2 ya había dominado el mercado con DVD integrado y una biblioteca masiva heredada de PS1. Microsoft había anunciado Xbox, su primer competidor directo en el mercado de consolas. Nintendo, con N64 acercándose a su retiro, necesitaba responder con una consola de sexta generación capaz de competir con ambos rivales, manteniendo su identidad como plataforma centrada en el gameplay.<br><br><strong>Desarrollo de la Consola</strong><br><br>GameCube era el proyecto ‘Dolphin’, desarrollado en asociación con ArtX e IBM. La CPU IBM Gekko a 485 MHz y la GPU ATI Flipper a 162 MHz, respaldadas por 24 MB de RAM MoSys 1T-SRAM, 3 MB de vídeo y 16 MB de buffer A/D, ofrecían un rendimiento real de 6–12 millones de polígonos por segundo. La consola abandonó los cartuchos por el GameCube Game Disc (8 cm, 1,5 GB) — un formato propietario que prevenía la piratería pero limitaba la capacidad frente al DVD. El diseño cuboide de 11,4×15×16 cm incluía un asa para la portabilidad. El mando reinventó la ergonomía: botón A sobredimensionado en el centro, gatillos analógicos L/R y C-Stick. WaveBird (2002) introdujo la conexión inalámbrica por RF sin línea de visión.<br><br><strong>Lanzamiento</strong><br><br>GameCube fue lanzada en Japón el 14 de septiembre de 2001, en América del Norte el 18 de noviembre de 2001 y en Europa el 3 de mayo de 2002, a $199 USD. Super Smash Bros. Melee como título de lanzamiento demostró el rendimiento gráfico. La conectividad con Game Boy Advance — GBA como pantalla secundaria — y Game Boy Player para ejecutar juegos portátiles en televisión completaron el ecosistema.<br><br><strong>Impacto en el Mercado</strong><br><br>GameCube vendió aproximadamente 22 millones de unidades, terminando la generación en tercer lugar tras PS2 (160+ millones) y Xbox (24 millones). La biblioteca incluía títulos excepcionales — Super Smash Bros. Melee, Mario Kart: Double Dash!!, The Wind Waker, Resident Evil 4 y Luigi's Mansion — pero la ausencia de DVD de vídeo debilitó el posicionamiento multimedia, y la ventaja temporal de PS2 erosionó el atractivo para el público general. La percepción de ‘juguete’ limitó la atracción del segmento adulto.<br><br><strong>Legado</strong><br><br>GameCube fue la última consola de Nintendo en competir directamente en especificaciones de hardware brutas. Sus lecciones llevaron a la estrategia ‘Blue Ocean’ de la empresa — en lugar de competir en potencia, Nintendo eligió la innovación del gameplay a través de Wii. El mando de GameCube es apreciado hoy en día por su ergonomía, y Super Smash Bros. Melee sigue siendo uno de los títulos competitivos más jugados en la historia de las consolas.",
         "gpu": {
-            "capabilities": "T\\u0026L",
+            "capabilities": "T&L",
             "architecture": "ATI Flipper",
             "tflops": "N/A",
             "units": "6-12M poly/s",
@@ -2823,7 +2823,7 @@
         },
         "name": "Xbox",
         "gpu": {
-            "capabilities": "T\\u0026L, PS",
+            "capabilities": "T&L, PS",
             "architecture": "NVIDIA NV2A",
             "units": "4 pipelines",
             "tflops": "~0.02 TFLOPS",
@@ -2925,7 +2925,7 @@
     {
         "gpu": {
             "architecture": "Graphics Core",
-            "capabilities": "gráficos tipo PS2",
+            "capabilities": "Gráficos tipo PS2",
             "frequency": "166 MHz",
             "tflops": "N/A",
             "units": "N/A"
@@ -2952,7 +2952,7 @@
         },
         "technologies": {
             "vrr": false,
-            "other": "Wi-Fi, Reproducción remota, Interfaz XMB, Navegador web",
+            "other": "Wi-Fi, Remote Play, interfaz XMB, navegador web",
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
         },
@@ -3098,6 +3098,12 @@
                     "width_mm": 269,
                     "height_mm": 76,
                     "depth_mm": 220
+                },
+                {
+                    "label": "Xbox 360 E (2013)",
+                    "depth_mm": 254,
+                    "width_mm": 264,
+                    "height_mm": 67
                 }
             ],
             "weight_g": {
@@ -3128,7 +3134,7 @@
         "storage": {
             "speed": "N/A",
             "interface": "NAND + tarjeta SD",
-            "type": "512 MB de flash interno"
+            "type": "Memoria flash interna de 512 MB"
         },
         "manufacturer": "Nintendo",
         "advantages": [
@@ -3196,7 +3202,7 @@
             "vrr": false,
             "other": "Blu-ray",
             "ray_tracing": false,
-            "backwards_compatibility": "PS1/PS2 (modelos tempranos)"
+            "backwards_compatibility": "PS1/PS2 (primeros modelos)"
         },
         "cpu": {
             "frequency": "3.2 GHz",
@@ -3371,27 +3377,54 @@
                 {
                     "width_mm": 134,
                     "height_mm": 74,
-                    "depth_mm": 21.2
+                    "depth_mm": 21.2,
+                    "label": "3DS (2011)"
+                },
+                {
+                    "label": "3DS XL (2012)",
+                    "width_mm": 156,
+                    "height_mm": 93,
+                    "depth_mm": 22
+                },
+                {
+                    "label": "2DS (2013)",
+                    "depth_mm": 20.3,
+                    "width_mm": 144,
+                    "height_mm": 127
+                },
+                {
+                    "label": "New 3DS (2014)",
+                    "depth_mm": 21.6,
+                    "width_mm": 142,
+                    "height_mm": 80.6
                 },
                 {
                     "label": "New 3DS XL (2014)",
+                    "depth_mm": 21.5,
                     "width_mm": 160,
-                    "height_mm": 93.5,
-                    "depth_mm": 21.5
+                    "height_mm": 93.5
+                },
+                {
+                    "label": "New 2DS XL (2017)",
+                    "depth_mm": 20.8,
+                    "width_mm": 159.36,
+                    "height_mm": 86.36
                 }
             ],
             "weight_g": {
                 "original": 235,
                 "xl": 336,
                 "new_3ds": 253,
-                "new_3ds_xl": 329
+                "new_3ds_xl": 329,
+                "2ds": 260,
+                "new_2ds_xl": 260
             }
         }
     },
     {
         "technologies": {
             "ray_tracing": false,
-            "other": "Pantalla táctil frontal + panel táctil, Sixaxis, Remote Play PS4/PS3",
+            "other": "Pantalla táctil frontal + panel táctil trasero, Sixaxis, Remote Play PS4/PS3",
             "vrr": false,
             "backwards_compatibility": "PSP (digital), PS1"
         },
@@ -3423,7 +3456,7 @@
         },
         "name": "PlayStation Vita",
         "gpu": {
-            "capabilities": "gráficos tipo PS3",
+            "capabilities": "Gráficos tipo PS3",
             "architecture": "PowerVR SGX543MP4+",
             "units": "128 núcleos",
             "tflops": "N/A",
@@ -3520,7 +3553,7 @@
             "backwards_compatibility": "Wii",
             "ray_tracing": false,
             "vrr": false,
-            "other": "GamePad de 6,2 pulgadas (480p), juego sin TV, jugabilidad asimétrica"
+            "other": "GamePad de 6,2 pulgadas (480p), Off-TV Play, jugabilidad asimétrica"
         },
         "image": "assets/images/consoles/nintendo-wii-u.webp",
         "output_video": {
@@ -3627,7 +3660,7 @@
             "tflops": "1.84 TFLOPS",
             "units": "18 CUs",
             "architecture": "AMD Radeon semipersonalizada",
-            "capabilities": "Computar"
+            "capabilities": "Compute"
         },
         "dimensions": {
             "models": [
@@ -3750,12 +3783,19 @@
                     "width_mm": 300,
                     "height_mm": 60,
                     "depth_mm": 230
+                },
+                {
+                    "label": "Xbox One S All-Digital Edition (2019, same chassis as Xbox One S)",
+                    "depth_mm": 220,
+                    "width_mm": 295,
+                    "height_mm": 64
                 }
             ],
             "weight_g": {
                 "original": 3560,
                 "s": 2900,
-                "x": 3810
+                "x": 3810,
+                "s_all_digital": 2450
             }
         }
     },
@@ -3809,7 +3849,7 @@
         ],
         "manufacturer": "Nintendo",
         "storage": {
-            "type": "Flash interno de 32 GB / 64 GB (OLED)",
+            "type": "Memoria flash interna de 32 GB / 64 GB (OLED)",
             "interface": "eMMC",
             "speed": "~100 MB/s"
         },
@@ -3843,6 +3883,12 @@
                     "width_mm": 208,
                     "height_mm": 91.1,
                     "depth_mm": 13.9
+                },
+                {
+                    "label": "Nintendo Switch OLED (handheld mode, 2021)",
+                    "depth_mm": 14,
+                    "width_mm": 242,
+                    "height_mm": 102
                 }
             ],
             "weight_g": {
@@ -3856,13 +3902,13 @@
         "technologies": {
             "ray_tracing": true,
             "vrr": true,
-            "other": "Tempest 3D AudioTech, disparadores hápticos/adaptativos DualSense, Wi-Fi 6/7",
+            "other": "Tempest 3D AudioTech, gatillos hápticos/adaptativos DualSense, Wi-Fi 6/7",
             "backwards_compatibility": "PS4 (más del 99% del catálogo)"
         },
         "image": "assets/images/consoles/ps5.webp",
         "output_video": {
             "hdr": "HDR10",
-            "upscaling": "PSSR (PS5 Pro), métodos clásicos en PS5",
+            "upscaling": "PSSR (PS5 Pro), métodos tradicionales en PS5",
             "refresh": "120 Hz",
             "resolution": "4K (objetivo de 60-120 FPS), 8K en casos seleccionados"
         },
@@ -3891,7 +3937,7 @@
             "tflops": "10.28 TFLOPS (PS5)",
             "units": "36 CU (PS5), +45% de rendimiento en PS5 Pro",
             "architecture": "RDNA 2",
-            "capabilities": "Ray tracing avanzado (2-3x más rápido en la Pro), PSSR"
+            "capabilities": "Ray tracing avanzado (2-3x más rápido en Pro), PSSR"
         },
         "release": 2020,
         "models": [
@@ -3939,6 +3985,12 @@
                     "width_mm": 96,
                     "height_mm": 358,
                     "depth_mm": 216
+                },
+                {
+                    "label": "PS5 Pro (CFI-7000, 2024)",
+                    "depth_mm": 216,
+                    "width_mm": 89,
+                    "height_mm": 388
                 }
             ],
             "weight_g": {
@@ -3987,7 +4039,7 @@
             "backwards_compatibility": "Xbox/360/One",
             "ray_tracing": true,
             "vrr": true,
-            "other": "Resumen rápido"
+            "other": "Quick Resume"
         },
         "image": "assets/images/consoles/xbox-series-x.webp",
         "output_video": {
@@ -4152,7 +4204,7 @@
             "upscaling": "DLSS"
         },
         "technologies": {
-            "other": "Joy-Con magnético, GameChat (voz/vídeo/compartir pantalla), motor de descompresión de archivos, Wi-Fi 6, Bluetooth 5.2",
+            "other": "Joy-Con magnéticos, GameChat (voz/vídeo/compartir pantalla), motor de descompresión de archivos, Wi-Fi 6, Bluetooth 5.2",
             "vrr": true,
             "ray_tracing": true,
             "backwards_compatibility": "Nintendo Switch (1.ª generación)"

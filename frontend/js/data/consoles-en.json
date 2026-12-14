@@ -82,7 +82,7 @@
             "units": "N/A",
             "frequency": "N/A",
             "tflops": "N/A",
-            "capabilities": "Black-white display, digital score, audio synthesis"
+            "capabilities": "Black-and-white display, digital score, audio synthesis"
         },
         "memory": {
             "type": "N/A",
@@ -351,7 +351,7 @@
             "units": "Custom",
             "frequency": "N/A",
             "tflops": "N/A",
-            "capabilities": "4 8x8 sprites, 16 colors, bitmap characters"
+            "capabilities": "4 8×8 sprites, 16 colors, bitmap characters"
         },
         "memory": {
             "type": "RAM",
@@ -430,7 +430,7 @@
         },
         "gpu": {
             "architecture": "STIC (Standard Television Interface Chip)",
-            "units": "8 sprites hardware",
+            "units": "8 hardware sprites",
             "frequency": "N/A",
             "tflops": "N/A",
             "capabilities": "Tile-based playfield, 16 colors"
@@ -498,7 +498,7 @@
             "tdp": "1 W / 110 mW"
         },
         "gpu": {
-            "architecture": "LCD direct",
+            "architecture": "Direct LCD",
             "units": "N/A",
             "frequency": "N/A",
             "tflops": "N/A",
@@ -577,7 +577,7 @@
             "units": "Custom",
             "frequency": "1.79 MHz",
             "tflops": "N/A",
-            "capabilities": "Player/missile"
+            "capabilities": "Player/missile graphics"
         },
         "memory": {
             "type": "RAM",
@@ -701,7 +701,7 @@
         },
         "gpu": {
             "architecture": "Vector display",
-            "units": "CRT vector",
+            "units": "Vector CRT",
             "frequency": "N/A",
             "tflops": "N/A",
             "capabilities": "Vector graphics"
@@ -801,7 +801,7 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "N/A",
-            "other": "Famicom Disk System, D-pad, Strict library quality control"
+            "other": "Famicom Disk System, D-pad, strict library quality control"
         },
         "advantages": [
             "Platform integrator for the Japanese market",
@@ -954,7 +954,7 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "N/A",
-            "other": "D-pad, Zapper, R.O.B., 10NES, Official Seal of Quality"
+            "other": "D-pad, Zapper, R.O.B., 10NES, Official Nintendo Seal of Quality"
         },
         "advantages": [
             "Relaunched the North American market after the 1983 crash",
@@ -1028,7 +1028,7 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "SG-1000",
-            "other": "YM2413 FM (Japonia), SegaScope 3-D Glasses, Light Phaser, BIOS 8 KB, TMR SEGA"
+            "other": "YM2413 FM (Japan), SegaScope 3-D Glasses, Light Phaser, 8 KB BIOS, TMR SEGA"
         },
         "advantages": [
             "Graphics hardware superior to NES in the 8-bit era",
@@ -1075,7 +1075,7 @@
             "units": "Custom",
             "frequency": "7.16 MHz",
             "tflops": "N/A",
-            "capabilities": "100 sprites, 256 colors, 25 colors per line"
+            "capabilities": "100 sprites, 256 colors, 25 colors/line"
         },
         "memory": {
             "type": "RAM",
@@ -1146,7 +1146,7 @@
         ],
         "image": "assets/images/consoles/pc-engine.webp",
         "cpu": {
-            "architecture": "HuC6280 (derived from MOS 6502/WDC 65C02)",
+            "architecture": "HuC6280 (MOS 6502/WDC 65C02 derivative)",
             "proces_nm": "N/A",
             "cores": "1C",
             "frequency": "1.79 MHz / 7.16 MHz",
@@ -1157,7 +1157,7 @@
             "units": "Dual 16-bit GPU",
             "frequency": "7.16 MHz",
             "tflops": "N/A",
-            "capabilities": "64 KB VRAM, 64 sprites (max. 16 per line), 512 colors (482 simultaneous)"
+            "capabilities": "64 KB VRAM, 64 sprites (max. 16/line), 512 colors (482 simultaneous)"
         },
         "memory": {
             "type": "RAM + MMU",
@@ -1412,7 +1412,7 @@
             "architecture": "VL65NC02 (Mikey)",
             "proces_nm": "N/A",
             "cores": "1C",
-            "frequency": "4 MHz (average 3.6 MHz)",
+            "frequency": "4 MHz (3.6 MHz average)",
             "tdp": "~2W"
         },
         "gpu": {
@@ -1523,7 +1523,7 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "SMS (adapter)",
-            "other": "Backlit color"
+            "other": "Backlit color screen"
         },
         "advantages": [
             "Color screen with backlight",
@@ -1639,7 +1639,7 @@
         ],
         "image": "assets/images/consoles/snes.webp",
         "cpu": {
-            "architecture": "Ricoh 5A22 (derived from WDC 65C816)",
+            "architecture": "Ricoh 5A22 (WDC 65C816 derivative)",
             "proces_nm": "1.0 µm",
             "cores": "1C",
             "frequency": "1.79-3.58 MHz",
@@ -1766,7 +1766,7 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "N/A",
-            "other": "Green Book, CD-RTOS, Video CD prin DVC (MPEG-1), CD-Online/Web-i, TeleCD-i"
+            "other": "Green Book, CD-RTOS, Video CD via DVC (MPEG-1), CD-Online/Web-i, TeleCD-i"
         },
         "advantages": [
             "Pioneered the home multimedia center concept.",
@@ -1969,7 +1969,7 @@
             "tdp": "~10W"
         },
         "gpu": {
-            "architecture": "GPU custom",
+            "architecture": "Custom GPU",
             "units": "360,000 polygons/sec",
             "frequency": "33.8 MHz",
             "tflops": "N/A",
@@ -1996,7 +1996,7 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "N/A",
-            "other": "16-bit audio with 24 channels, DualShock (1997), geometric symbols on the buttons"
+            "other": "16-bit 24-channel audio, DualShock (1997), geometric button symbols"
         },
         "advantages": [
             "First platform to exceed 100 million units sold.",
@@ -2084,7 +2084,7 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "N/A",
-            "other": "Motorola 68EC000 audio @ 11.3 MHz, Yamaha YMF292 SCSP (32 channels), 4MB RAM cartridge"
+            "other": "Motorola 68EC000 audio @ 11.3 MHz, Yamaha YMF292 SCSP (32 channels), 4 MB RAM cartridge"
         },
         "advantages": [
             "Excellence in 2D games and arcade ports.",
@@ -2289,7 +2289,7 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "N/A",
-            "other": "Clicky joystick"
+            "other": "Clicky microswitch joystick"
         },
         "advantages": [
             "Excellent clicky joystick",
@@ -2669,11 +2669,11 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "Game Boy/Color",
-            "other": "GC Link"
+            "other": "GameCube Link"
         },
         "advantages": [
             "Near-SNES graphics",
-            "GB backward compatibility/GBC",
+            "GB/GBC backward compatibility",
             "Excellent library",
             "Ergonomic form factor"
         ],
@@ -2906,11 +2906,11 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "GBA",
-            "other": "Touch screen, Wi-Fi"
+            "other": "Touchscreen, Wi-Fi"
         },
         "advantages": [
             "Dual screen with touch",
-            "GB backward compatibilityA",
+            "GBA backward compatibility",
             "Integrated Wi-Fi",
             "Microphone"
         ],
@@ -2996,7 +2996,7 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "N/A",
-            "other": "Wi-Fi, Remote Play, XMB Interface, Browser Web"
+            "other": "Wi-Fi, Remote Play, XMB Interface, Web Browser"
         },
         "advantages": [
             "Over 80 million units sold",
@@ -3110,6 +3110,12 @@
                     "width_mm": 269,
                     "height_mm": 76,
                     "depth_mm": 220
+                },
+                {
+                    "label": "Xbox 360 E (2013)",
+                    "depth_mm": 254,
+                    "width_mm": 264,
+                    "height_mm": 67
                 }
             ],
             "weight_g": {
@@ -3385,20 +3391,47 @@
                 {
                     "width_mm": 134,
                     "height_mm": 74,
-                    "depth_mm": 21.2
+                    "depth_mm": 21.2,
+                    "label": "3DS (2011)"
+                },
+                {
+                    "label": "3DS XL (2012)",
+                    "width_mm": 156,
+                    "height_mm": 93,
+                    "depth_mm": 22
+                },
+                {
+                    "label": "2DS (2013)",
+                    "depth_mm": 20.3,
+                    "width_mm": 144,
+                    "height_mm": 127
+                },
+                {
+                    "label": "New 3DS (2014)",
+                    "depth_mm": 21.6,
+                    "width_mm": 142,
+                    "height_mm": 80.6
                 },
                 {
                     "label": "New 3DS XL (2014)",
+                    "depth_mm": 21.5,
                     "width_mm": 160,
-                    "height_mm": 93.5,
-                    "depth_mm": 21.5
+                    "height_mm": 93.5
+                },
+                {
+                    "label": "New 2DS XL (2017)",
+                    "depth_mm": 20.8,
+                    "width_mm": 159.36,
+                    "height_mm": 86.36
                 }
             ],
             "weight_g": {
                 "original": 235,
                 "xl": 336,
                 "new_3ds": 253,
-                "new_3ds_xl": 329
+                "new_3ds_xl": 329,
+                "2ds": 260,
+                "new_2ds_xl": 260
             }
         }
     },
@@ -3543,7 +3576,7 @@
             "ray_tracing": false,
             "vrr": false,
             "backwards_compatibility": "Wii",
-            "other": "GamePad 6,2 inchi (480p), Off-TV Play, gameplay asimetric"
+            "other": "6.2-inch GamePad (480p), Off-TV Play, asymmetric gameplay"
         },
         "advantages": [
             "Enables Off-TV Play directly on GamePad",
@@ -3618,7 +3651,7 @@
         "storage": {
             "type": "HDD 500 GB / 1 TB",
             "interface": "SATA II",
-            "speed": "5.400 RPM"
+            "speed": "5,400 RPM"
         },
         "output_video": {
             "resolution": "1080p",
@@ -3767,12 +3800,19 @@
                     "width_mm": 300,
                     "height_mm": 60,
                     "depth_mm": 230
+                },
+                {
+                    "label": "Xbox One S All-Digital Edition (2019, same chassis as Xbox One S)",
+                    "depth_mm": 220,
+                    "width_mm": 295,
+                    "height_mm": 64
                 }
             ],
             "weight_g": {
                 "original": 3560,
                 "s": 2900,
-                "x": 3810
+                "x": 3810,
+                "s_all_digital": 2450
             }
         }
     },
@@ -3860,6 +3900,12 @@
                     "width_mm": 208,
                     "height_mm": 91.1,
                     "depth_mm": 13.9
+                },
+                {
+                    "label": "Nintendo Switch OLED (handheld mode, 2021)",
+                    "depth_mm": 14,
+                    "width_mm": 242,
+                    "height_mm": 102
                 }
             ],
             "weight_g": {
@@ -3917,13 +3963,13 @@
         "storage": {
             "type": "Custom NVMe SSD 825 GB/1 TB (PS5), 2 TB (PS5 Pro)",
             "interface": "PCIe 4.0",
-            "speed": "5.5 GB/s (raw), 8-9 GB/s effective (compression)"
+            "speed": "5.5 GB/s (raw), 8-9 GB/s effective (compressed)"
         },
         "output_video": {
             "resolution": "4K (targeting 60-120 FPS), 8K in select cases",
             "refresh": "120 Hz",
             "hdr": "HDR10",
-            "upscaling": "PSSR (PS5 Pro), classic methods on PS5"
+            "upscaling": "PSSR (PS5 Pro), traditional upscaling on PS5"
         },
         "technologies": {
             "ray_tracing": true,
@@ -3957,6 +4003,12 @@
                     "width_mm": 96,
                     "height_mm": 358,
                     "depth_mm": 216
+                },
+                {
+                    "label": "PS5 Pro (CFI-7000, 2024)",
+                    "depth_mm": 216,
+                    "width_mm": 89,
+                    "height_mm": 388
                 }
             ],
             "weight_g": {
@@ -4131,7 +4183,7 @@
         },
         "gpu": {
             "architecture": "NVIDIA Ampere",
-            "units": "1.536 CUDA cores",
+            "units": "1,536 CUDA cores",
             "frequency": "N/A",
             "tflops": "N/A",
             "capabilities": "Ray Tracing, DLSS, VRR"

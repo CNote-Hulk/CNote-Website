@@ -12,7 +12,7 @@
         "id": "magnavox-odyssey",
         "image": "assets/images/consoles/magnavox-odyssey.webp",
         "advantages": [
-            " Première console de jeux vidéo domestique au monde ",
+            "Première console de jeux vidéo domestique au monde",
             "Concepts fondamentaux établis (jeux interchangeables)",
             "Un brevet novateur a généré plus de 100 millions de dollars américains"
         ],
@@ -73,13 +73,13 @@
             "Rapidement inondé par les clones (Nintendo, Coleco, Taito)",
             "Le procès Magnavox a coûté 1,5 million de dollars",
             "Le jeu principal se limite au tennis électronique",
-            " Les marges bénéficiaires s'érodent sous l'effet d'une concurrence rapide "
+            "Les marges bénéficiaires s'érodent sous l'effet d'une concurrence rapide"
         ],
         "advantages": [
-            " Premier jeu vidéo à succès commercial de l'histoire ",
+            "Premier jeu vidéo à succès commercial de l'histoire",
             "Des revenus 4 fois supérieurs à ceux des salles d'arcade classiques",
-            " Partenariat Sears : 150 000 unités vendues en 1975 ",
-            " La puce LSI la plus avancée du marché grand public ",
+            "Partenariat Sears : 150 000 unités vendues en 1975",
+            "La puce LSI la plus avancée du marché grand public",
             "Reconnu à vie par le Smithsonian et le Temple de la renommée"
         ],
         "image": "assets/images/consoles/atari-home-pong.webp",
@@ -97,7 +97,7 @@
         "gpu": {
             "architecture": "Analogique",
             "frequency": "N/A",
-            "capabilities": "Affichage noir et blanc, partition numérique, synthèse audio",
+            "capabilities": "Affichage noir et blanc, score numérique, synthèse audio",
             "units": "N/A",
             "tflops": "N/A"
         },
@@ -115,7 +115,7 @@
             "interface": "N/A"
         },
         "technologies": {
-            "other": " Puce LSI, circuits intégrés, sortie RF, score numérique ",
+            "other": "Puce LSI, circuits intégrés, sortie RF, score numérique",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -131,20 +131,20 @@
     {
         "image": "assets/images/consoles/coleco-telstar.webp",
         "advantages": [
-            " Plus d'un million d'unités vendues au prix de 50 dollars ",
+            "Plus d'un million d'unités vendues au prix de 50 dollars",
             "Plus de 14 variantes uniques ciblant divers segments de marché",
             "Telstar Arcade avec l'innovation des cartouches interchangeables",
-            " Partenariat avec Nintendo pour les composants optiques ",
-            " Un design géométrique futuriste apprécié des collectionneurs ",
-            " Fourniture régulière de puces en tant que client privilégié de General Instrument "
+            "Partenariat avec Nintendo pour les composants optiques",
+            "Un design géométrique futuriste apprécié des collectionneurs",
+            "Fourniture régulière de puces en tant que client privilégié de General Instrument"
         ],
         "disadvantages": [
-            " Quatorze ou quinze modèles lancés en deux ans inondent le marché ",
+            "Quatorze ou quinze modèles lancés en deux ans inondent le marché",
             "Limité aux jeux de type Pong simples et à leurs dérivés",
             "Erreurs de programmation : scores infinis et boucles sans fin",
-            " Une crise massive des stocks conduit l'entreprise à la faillite ",
-            " Rupture totale avec l'architecture ColecoVision qui a succédé à ColecoVision ",
-            " La domination du marché s'érode rapidement en raison de la saturation du marché "
+            "Une crise massive des stocks conduit l'entreprise à la faillite",
+            "Rupture totale avec l'architecture ColecoVision qui a succédé à ColecoVision",
+            "La domination du marché s'érode rapidement en raison de la saturation du marché"
         ],
         "memory": {
             "capacity": "N/A",
@@ -283,13 +283,13 @@
         ],
         "id": "atari-2600",
         "advantages": [
-            " Premier à populariser les cartouches interchangeables à grande échelle ",
+            "Premier à populariser les cartouches interchangeables à grande échelle",
             "Plus de 30 millions d'unités vendues (1977-1992)",
             "Bibliothèque de 523 jeux officiels",
-            " Space Invaders, l'application phare pour l'adoption ",
+            "Space Invaders, l'application phare pour l'adoption",
             "Ports de contrôle compatibles avec MSX, Commodore 64, Amiga",
             "Pionnier du développement tiers (Activision)",
-            " Carol Shaw : première femme conceptrice de jeux vidéo "
+            "Carol Shaw : première femme conceptrice de jeux vidéo"
         ],
         "image": "assets/images/consoles/atari-2600.webp",
         "memory": {
@@ -301,9 +301,9 @@
         "disadvantages": [
             "128 octets de RAM, c'est extrêmement limité",
             "Le crash du jeu vidéo Pac-Man et E.T. en 1983",
-            " De nombreux jeux nécessitaient des manuels pour être compris ",
-            "Prix initial élevé de 199,99 $ (équivalent à 1 064 $ en 2025)",
-            " Des graphismes primitifs comparés aux versions arcade originales ",
+            "De nombreux jeux nécessitaient des manuels pour être compris",
+            "Prix initial élevé de 199,99 $ (équivalent à 1 064 $ en 2025)",
+            "Des graphismes primitifs comparés aux versions arcade originales",
             "Palette de couleurs et capacités de sprites limitées"
         ],
         "dimensions": {
@@ -344,8 +344,8 @@
         "id": "magnavox-odyssey-2",
         "advantages": [
             "Le seul clavier à membrane QWERTY sur le marché",
-            " Le module de synthèse vocale Voice avec son amélioré ",
-            " Jeux éducatifs et hybrides de Master Strategy ",
+            "Le module de synthèse vocale Voice avec son amélioré",
+            "Jeux éducatifs et hybrides de Master Strategy",
             "Assistance internationale (Videopac G7000 en Europe)",
             "Champion au Brésil et en Europe",
             "50 titres publiés avec une identité visuelle distinctive"
@@ -358,11 +358,11 @@
             "capacity": "128 octets"
         },
         "disadvantages": [
-            " Seulement 128 octets de RAM externe, c'est extrêmement limitant ",
+            "Seulement 128 octets de RAM externe, c'est extrêmement limitant",
             "Graphismes utilisant des caractères BIOS prédéfinis",
             "Seulement 4 sprites monochromes 8x8",
             "Poursuite judiciaire entre KC Munchkin et Atari (retirée du marché)",
-            " Assistance limitée de tiers en Amérique du Nord ",
+            "Assistance limitée de tiers en Amérique du Nord",
             "Des joysticks en forme d'étoile limitant les mouvements fluides"
         ],
         "output_video": {
@@ -386,7 +386,7 @@
         "gpu": {
             "architecture": "Intel 8244/8245",
             "frequency": "N/A",
-            "capabilities": "128 octets",
+            "capabilities": "4 sprites 8×8, 16 couleurs, caractères bitmap",
             "units": "Personnalisé",
             "tflops": "N/A"
         },
@@ -411,7 +411,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": " Manette de disque à 16 directions, pavé numérique, Intellivoice, PlayCable "
+            "other": "Manette de disque à 16 directions, pavé numérique, Intellivoice, PlayCable"
         },
         "name": "Intellivision",
         "output_video": {
@@ -431,11 +431,11 @@
         },
         "advantages": [
             "Première console 16 bits avec CP1610",
-            " Des graphismes à base de tuiles supérieurs aux autres plateformes ",
-            " Contrôleur de disque capable de 16 directions ",
+            "Des graphismes à base de tuiles supérieurs aux autres plateformes",
+            "Contrôleur de disque capable de 16 directions",
             "Synthèse vocale intégrée (Intellivoice)",
             "PlayCable : premier service de téléchargement de jeux télévisés (1981)",
-            " Poker et Blackjack à Las Vegas : 1,939 million d'unités "
+            "Poker et Blackjack à Las Vegas : 1,939 million d'unités"
         ],
         "image": "assets/images/consoles/intellivision.webp",
         "memory": {
@@ -445,12 +445,12 @@
             "bandwidth": "N/A"
         },
         "disadvantages": [
-            " Seulement 1456 octets de RAM, c'est extrêmement limité ",
-            " Manette de disque difficile à utiliser pour certains joueurs ",
+            "Seulement 1456 octets de RAM, c'est extrêmement limité",
+            "Manette de disque difficile à utiliser pour certains joueurs",
             "Composant clavier (Baleine bleue) annulé, seulement 4 000 unités",
             "Fréquence d'images limitée à 20 Hz par la ROM d'exécution",
             "Pertes financières massives (280 millions de dollars) en 1983",
-            " Des accords de licence ont forcé l'arrêt de la production en 1990 "
+            "Des accords de licence ont forcé l'arrêt de la production en 1990"
         ],
         "release": 1979,
         "models": [
@@ -491,7 +491,7 @@
             "architecture": "LCD direct",
             "tflops": "N/A",
             "units": "N/A",
-            "capabilities": "64 octets"
+            "capabilities": "LCD 16×16 pixels"
         },
         "storage": {
             "speed": "N/A",
@@ -519,16 +519,16 @@
         },
         "disadvantages": [
             "Écran 16x16 pixels, clarté de jeu limitée",
-            " La dégradation des écrans a rendu de nombreux appareils illisibles ",
-            " Les cartouches étaient vulnérables aux décharges électrostatiques ",
+            "La dégradation des écrans a rendu de nombreux appareils illisibles",
+            "Les cartouches étaient vulnérables aux décharges électrostatiques",
             "Le clavier s'est usé rapidement avec une utilisation répétée",
             "Bibliothèque officielle limitée, avec seulement 12 titres"
         ],
         "advantages": [
-            " Première console portable à cartouches interchangeables ",
-            " Concept reprogrammable dix ans avant le Game Boy ",
-            " Faible coût de l'unité de base ",
-            " La révision de TI a amélioré l'efficacité énergétique "
+            "Première console portable à cartouches interchangeables",
+            "Concept reprogrammable dix ans avant le Game Boy",
+            "Faible coût de l'unité de base",
+            "La révision de TI a amélioré l'efficacité énergétique"
         ],
         "image": "assets/images/consoles/microvision.webp",
         "id": "microvision",
@@ -550,8 +550,8 @@
     },
     {
         "disadvantages": [
-            " Contrôleurs défectueux sans autocentrage ",
-            " Faible fiabilité du joystick ",
+            "Contrôleurs défectueux sans autocentrage",
+            "Faible fiabilité du joystick",
             "Initialement incompatible avec la bibliothèque 2600"
         ],
         "memory": {
@@ -564,7 +564,7 @@
         "advantages": [
             "Graphismes supérieurs à ceux de l'Atari 2600",
             "Palette riche (128/256 couleurs)",
-            " Matériel basé sur les ordinateurs Atari "
+            "Matériel basé sur les ordinateurs Atari"
         ],
         "id": "atari-5200",
         "cpu": {
@@ -591,7 +591,7 @@
             "frequency": "1.79 MHz",
             "tflops": "N/A",
             "units": "Personnalisé",
-            "capabilities": "Joueur/missile"
+            "capabilities": "Graphismes player/missile"
         },
         "generation": 2,
         "manufacturer": "Atari",
@@ -604,7 +604,7 @@
         "name": "Atari 5200",
         "technologies": {
             "vrr": false,
-            "other": "Contrôleur analogique",
+            "other": "Manette analogique",
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
         },
@@ -666,15 +666,15 @@
             "capacity": "1 KB"
         },
         "disadvantages": [
-            " Manette ergonomique médiocre ",
-            " Défaillance de la fiabilité de l'ordinateur Adam ",
+            "Manette ergonomique médiocre",
+            "Défaillance de la fiabilité de l'ordinateur Adam",
             "Vulnérable au krach de 1983"
         ],
         "advantages": [
             "Conversions fidèles des jeux d'arcade",
             "Donkey Kong comme titre inclus dans l'emballage",
-            " Compatibilité Atari 2600 ",
-            " Composants matériels haute performance "
+            "Compatibilité Atari 2600",
+            "Composants matériels haute performance"
         ],
         "image": "assets/images/consoles/colecovision.webp",
         "dimensions": {
@@ -724,9 +724,9 @@
         "models": [],
         "id": "vectrex",
         "advantages": [
-            " Affichage vectoriel intégré, clarté extrême ",
-            " Aucune pixellisation, des images nettes et fluides ",
-            " Premier périphérique 3D pour consoles ",
+            "Affichage vectoriel intégré, clarté extrême",
+            "Aucune pixellisation, des images nettes et fluides",
+            "Premier périphérique 3D pour consoles",
             "Des portages arcade fidèles et innovants"
         ],
         "image": "assets/images/consoles/vectrex.webp",
@@ -737,10 +737,10 @@
             "capacity": "1 KB"
         },
         "disadvantages": [
-            " Écran monochrome, principal défaut perçu ",
-            " Bibliothèque limitée, seulement ~28 titres ",
+            "Écran monochrome, principal défaut perçu",
+            "Bibliothèque limitée, seulement ~28 titres",
             "Bruit électromagnétique constant (Le bourdonnement)",
-            " Un timing défavorable avec le crash de 1983 "
+            "Un timing défavorable avec le crash de 1983"
         ],
         "dimensions": {
             "width_mm": 191,
@@ -782,11 +782,11 @@
             "Incompatible avec les cartouches NES internationales"
         ],
         "advantages": [
-            " Intégrateur de plateforme pour le marché japonais ",
-            " Manette à croix directionnelle révolutionnaire et durable ",
-            " Extension innovante du système de disque Famicom ",
+            "Intégrateur de plateforme pour le marché japonais",
+            "Manette à croix directionnelle révolutionnaire et durable",
+            "Extension innovante du système de disque Famicom",
             "Une immense bibliothèque de plus de 700 titres",
-            " Design compact et élégant rouge crème "
+            "Design compact et élégant rouge crème"
         ],
         "image": "assets/images/consoles/famicom.webp",
         "manufacturer": "Nintendo",
@@ -808,7 +808,7 @@
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "Système Famicom Disk, croix directionnelle, contrôle qualité strict de la bibliothèque"
+            "other": "Famicom Disk System, croix directionnelle, contrôle qualité strict de la ludothèque"
         },
         "output_video": {
             "resolution": "256×240",
@@ -829,14 +829,14 @@
         "advantages": [
             "Les prévisions de ventes ont dépassé les estimations dès la première année",
             "A posé les bases technologiques du Master System",
-            " Réduction des coûts grâce à des composants standardisés ",
+            "Réduction des coûts grâce à des composants standardisés",
             "Disponible sur cartouches et Sega My Card"
         ],
         "disadvantages": [
             "Techniquement inférieure à la Famicom à son lancement",
-            " Distribution officielle limitée en dehors du Japon ",
-            " Le joystick initial avait une mauvaise ergonomie ",
-            " Aucune prise en charge matérielle pour le défilement en arrière-plan "
+            "Distribution officielle limitée en dehors du Japon",
+            "Le joystick initial avait une mauvaise ergonomie",
+            "Aucune prise en charge matérielle pour le défilement en arrière-plan"
         ],
         "memory": {
             "bus": "8-bit",
@@ -887,7 +887,7 @@
             "speed": "N/A"
         },
         "gpu": {
-            "capabilities": "1 Ko de RAM + 16 Ko de VRAM",
+            "capabilities": "256×192, 16 couleurs, 32 sprites",
             "units": "Personnalisé",
             "tflops": "N/A",
             "frequency": "10.74 MHz",
@@ -907,7 +907,7 @@
         "gpu": {
             "tflops": "N/A",
             "units": "Personnalisé",
-            "capabilities": "2 Ko de RAM + 2 Ko de VRAM + 256 octets de RAM pour les sprites",
+            "capabilities": "256×240, 54 couleurs, max. 25 simultanées",
             "frequency": "5.37 MHz",
             "architecture": "Ricoh 2C02"
         },
@@ -926,7 +926,7 @@
         },
         "technologies": {
             "vrr": false,
-            "other": "D-pad, Zapper, ROB, 10NES, Sigiliul Oficial de Calitate",
+            "other": "Croix directionnelle, Zapper, R.O.B., 10NES, Sceau officiel de qualité Nintendo",
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
         },
@@ -938,22 +938,22 @@
             "capacity": "2 KB de RAM + 2 KB de VRAM + 256 octets de RAM de sprites"
         },
         "disadvantages": [
-            " Le connecteur à 72 broches était sujet à des défauts ",
-            " Le code 10NES provoquait fréquemment l'erreur de clignotement du voyant rouge. ",
-            " Master System offrait un matériel de qualité supérieure "
+            "Le connecteur à 72 broches était sujet à des défauts",
+            "Le code 10NES provoquait fréquemment l'erreur de clignotement du voyant rouge.",
+            "Master System offrait un matériel de qualité supérieure"
         ],
         "advantages": [
-            " Relance du marché nord-américain après le krach de 1983 ",
+            "Relance du marché nord-américain après le krach de 1983",
             "Une vaste bibliothèque avec des franchises emblématiques",
-            " Modèle strict de licence par un tiers ",
-            " Accessoires et croix directionnelle à fort impact "
+            "Modèle strict de licence par un tiers",
+            "Accessoires et croix directionnelle à fort impact"
         ],
         "image": "assets/images/consoles/nes.webp",
         "id": "nes",
         "cpu": {
             "frequency": "1.79 / 1.66 MHz",
             "proces_nm": "2.0 µm",
-            "architecture": "Ricoh 2A03 / 2A07 (basé sur le MOS 6502)",
+            "architecture": "Ricoh 2A03 / 2A07 (basé sur MOS 6502)",
             "tdp": "~5W",
             "cores": "1C"
         },
@@ -996,8 +996,8 @@
         "name": "Sega Master System",
         "gpu": {
             "frequency": "10.74 MHz",
-            "architecture": "VDP (basé sur le TMS9918, Mode 4)",
-            "capabilities": "8 Ko de RAM + 16 Ko de VRAM",
+            "architecture": "VDP (basé sur TMS9918, Mode 4)",
+            "capabilities": "256×192, 32 couleurs simultanées sur 64, 64 sprites",
             "units": "Personnalisé",
             "tflops": "N/A"
         },
@@ -1024,10 +1024,10 @@
         ],
         "id": "sega-master-system",
         "advantages": [
-            " Matériel graphique supérieur à celui de la NES à l'ère des 8 bits ",
+            "Matériel graphique supérieur à celui de la NES à l'ère des 8 bits",
             "Palette plus riche : 32 couleurs simultanées parmi 64",
-            " Solide succès commercial en Europe ",
-            " Longévité exceptionnelle sur le marché brésilien "
+            "Solide succès commercial en Europe",
+            "Longévité exceptionnelle sur le marché brésilien"
         ],
         "image": "assets/images/consoles/sega-master-system.webp",
         "memory": {
@@ -1037,10 +1037,10 @@
             "capacity": "8 KB RAM + 16 KB VRAM"
         },
         "disadvantages": [
-            " Faibles ventes au Japon et en Amérique du Nord ",
-            " Les politiques de Nintendo limitent le soutien des tiers ",
-            " La distribution de Tonka a affecté la localisation du jeu ",
-            " Le bouton Pause de la console était peu pratique. "
+            "Faibles ventes au Japon et en Amérique du Nord",
+            "Les politiques de Nintendo limitent le soutien des tiers",
+            "La distribution de Tonka a affecté la localisation du jeu",
+            "Le bouton Pause de la console était peu pratique."
         ],
         "dimensions": {
             "width_mm": 236,
@@ -1066,8 +1066,8 @@
         },
         "id": "atari-7800",
         "advantages": [
-            " Compatibilité native avec la quasi-totalité des jeux 2600 ",
-            " La puce MARIA gère de nombreux objets avec un scintillement réduit ",
+            "Compatibilité native avec la quasi-totalité des jeux 2600",
+            "La puce MARIA gère de nombreux objets avec un scintillement réduit",
             "Des conversions d'arcade solides pour l'époque",
             "Était rentable grâce à ses faibles coûts"
         ],
@@ -1080,9 +1080,9 @@
         },
         "disadvantages": [
             "Le lancement a été retardé de près de deux ans",
-            " Le son de TIA était déjà dépassé en 1986 ",
-            " Le soutien des éditeurs tiers est limité par les exclusivités de Nintendo ",
-            " Réduction des efforts marketing limitant les ventes "
+            "Le son de TIA était déjà dépassé en 1986",
+            "Le soutien des éditeurs tiers est limité par les exclusivités de Nintendo",
+            "Réduction des efforts marketing limitant les ventes"
         ],
         "storage": {
             "type": "Cartouche",
@@ -1092,7 +1092,7 @@
         "technologies": {
             "backwards_compatibility": "Atari 2600",
             "ray_tracing": false,
-            "other": " Puce MARIA, signature numérique de la cartouche, POKEY en option dans la cartouche ",
+            "other": "Puce MARIA, signature numérique de la cartouche, POKEY en option dans la cartouche",
             "vrr": false
         },
         "name": "Atari 7800",
@@ -1105,7 +1105,7 @@
         "manufacturer": "Atari",
         "generation": 3,
         "gpu": {
-            "capabilities": "4 Ko",
+            "capabilities": "100 sprites, 256 couleurs, 25 couleurs/ligne",
             "tflops": "N/A",
             "units": "Personnalisé",
             "architecture": "MARIA",
@@ -1124,7 +1124,7 @@
         "gpu": {
             "frequency": "7.16 MHz",
             "architecture": "HuC6270 (VDC) + HuC6260 (VCE)",
-            "capabilities": "8 Ko de RAM ; jusqu'à 2 Mo adressables",
+            "capabilities": "64 Ko de VRAM, 64 sprites (max. 16/ligne), 512 couleurs (482 simultanées)",
             "tflops": "N/A",
             "units": "GPU double 16 bits"
         },
@@ -1137,7 +1137,7 @@
             "resolution": "256×224 jusqu'à 512×240"
         },
         "technologies": {
-            "other": " CD-ROM², Super CD-ROM², Arcade Card, verrouillage régional HuCard ",
+            "other": "CD-ROM², Super CD-ROM², Arcade Card, verrouillage régional HuCard",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -1149,10 +1149,10 @@
             "speed": "N/A"
         },
         "disadvantages": [
-            " Le lancement retardé en Occident a réduit l'impact commercial. ",
-            " La fragmentation du matériel a créé de la confusion chez les acheteurs. ",
-            " Le marketing axé sur les technologies 16 bits a éclipsé l'architecture hybride réelle. ",
-            " Le verrouillage régional des cartes HuCard limite l'accès aux importations. "
+            "Le lancement retardé en Occident a réduit l'impact commercial.",
+            "La fragmentation du matériel a créé de la confusion chez les acheteurs.",
+            "Le marketing axé sur les technologies 16 bits a éclipsé l'architecture hybride réelle.",
+            "Le verrouillage régional des cartes HuCard limite l'accès aux importations."
         ],
         "memory": {
             "bus": "8-bit",
@@ -1162,10 +1162,10 @@
         },
         "image": "assets/images/consoles/pc-engine.webp",
         "advantages": [
-            " Console extrêmement compacte pour son époque. ",
+            "Console extrêmement compacte pour son époque.",
             "Introduction du CD-ROM sur les consoles via une extension optionnelle.",
             "Des graphismes compétitifs par rapport aux systèmes commercialisés comme étant 16 bits.",
-            " Un son flexible avec 6 canaux et une panoramique stéréo. "
+            "Un son flexible avec 6 canaux et une panoramique stéréo."
         ],
         "id": "pc-engine",
         "cpu": {
@@ -1247,21 +1247,21 @@
         "advantages": [
             "A brisé la domination de Nintendo sur les marchés occidentaux.",
             "Une bibliothèque bien fournie en jeux d'action, de sport et d'arcade.",
-            " Sonic est devenu un moteur de ventes majeur. ",
-            " Sega Channel anticipait la distribution numérique moderne. "
+            "Sonic est devenu un moteur de ventes majeur.",
+            "Sega Channel anticipait la distribution numérique moderne."
         ],
         "image": "assets/images/consoles/sega-genesis.webp",
         "memory": {
             "type": "RAM",
             "bandwidth": "N/A",
             "bus": "16-bit",
-            "capacity": "64 KB de RAM + 64 KB de VRAM + 8 KB de RAM audio"
+            "capacity": "64 Ko RAM + 64 Ko VRAM + 8 Ko RAM audio"
         },
         "disadvantages": [
-            " Faibles performances commerciales sur le marché japonais. ",
-            " Les extensions Sega CD et 32X ont fragmenté le marché. ",
+            "Faibles performances commerciales sur le marché japonais.",
+            "Les extensions Sega CD et 32X ont fragmenté le marché.",
             "Les controverses liées au jeu ont suscité des pressions politiques.",
-            " La communication technique a été éclipsée par un marketing agressif. "
+            "La communication technique a été éclipsée par un marketing agressif."
         ],
         "cpu": {
             "cores": "1C",
@@ -1312,14 +1312,14 @@
         "image": "assets/images/consoles/game-boy.webp",
         "advantages": [
             "Portabilité révolutionnaire",
-            " Longue autonomie de la batterie ",
-            " Pack Tetris ",
+            "Longue autonomie de la batterie",
+            "Pack Tetris",
             "Bibliothèque massive"
         ],
         "disadvantages": [
-            " Écran monochrome sans rétroéclairage ",
+            "Écran monochrome sans rétroéclairage",
             "Graphismes limités",
-            " Sans couleur "
+            "Sans couleur"
         ],
         "memory": {
             "bandwidth": "N/A",
@@ -1356,7 +1356,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": " Câble de liaison "
+            "other": "Câble Link"
         },
         "storage": {
             "speed": "N/A",
@@ -1405,16 +1405,16 @@
         "cpu": {
             "tdp": "~2W",
             "cores": "1C",
-            "frequency": "4 MHz (moyenne 3,6 MHz)",
+            "frequency": "4 MHz (3,6 MHz en moyenne)",
             "architecture": "VL65NC02 (Mikey)",
             "proces_nm": "N/A"
         },
         "id": "atari-lynx",
         "advantages": [
-            " Premier appareil portable avec écran LCD couleur rétroéclairé ",
-            " Mise à l'échelle et distorsion des sprites matériels ",
-            " Conception ambidextre avec rotation à 180° ",
-            " Comlynx permet un multijoueur étendu "
+            "Premier appareil portable avec écran LCD couleur rétroéclairé",
+            "Mise à l'échelle et distorsion des sprites matériels",
+            "Conception ambidextre avec rotation à 180°",
+            "Comlynx permet un multijoueur étendu"
         ],
         "image": "assets/images/consoles/atari-lynx.webp",
         "memory": {
@@ -1425,10 +1425,10 @@
         },
         "disadvantages": [
             "Le prix de lancement était très élevé",
-            " Six piles AA ont duré environ 4 à 5 heures. ",
-            " Boîtier encombrant réduisant la portabilité ",
+            "Six piles AA ont duré environ 4 à 5 heures.",
+            "Boîtier encombrant réduisant la portabilité",
             "La bibliothèque était plus petite qu'une Game Boy",
-            " Le soutien des tiers est resté limité "
+            "Le soutien des tiers est resté limité"
         ],
         "storage": {
             "speed": "N/A",
@@ -1492,9 +1492,9 @@
             "Bibliothèque plus petite que GB"
         ],
         "advantages": [
-            " Écran couleur avec rétroéclairage ",
+            "Écran couleur avec rétroéclairage",
             "Adaptateur compatible SMS",
-            " Matériel robuste "
+            "Matériel robuste"
         ],
         "image": "assets/images/consoles/sega-game-gear.webp",
         "id": "sega-game-gear",
@@ -1532,7 +1532,7 @@
             "ray_tracing": false,
             "backwards_compatibility": "SMS (adaptateur)",
             "vrr": false,
-            "other": " Couleur rétroéclairée "
+            "other": "Écran couleur rétroéclairé"
         },
         "name": "Sega Game Gear",
         "dimensions": {
@@ -1551,7 +1551,7 @@
             "hdr": "N/A"
         },
         "storage": {
-            "interface": "ROM (max 330 Mb, plus tard plus de 700 Mb)",
+            "interface": "ROM (max. 330 Mb, puis plus de 700 Mb)",
             "type": "Cartouche",
             "speed": "N/A"
         },
@@ -1574,8 +1574,8 @@
         "advantages": [
             "Une véritable égalité entre l'expérience en salle d'arcade et à domicile.",
             "Performances 2D supérieures à celles des concurrents directs de l'époque.",
-            " MVS a fourni un soutien officiel jusqu'en 2004. ",
-            " La série SNK a défini le genre du jeu de combat dans les années 90. "
+            "MVS a fourni un soutien officiel jusqu'en 2004.",
+            "La série SNK a défini le genre du jeu de combat dans les années 90."
         ],
         "image": "assets/images/consoles/neo-geo-aes.webp",
         "memory": {
@@ -1586,9 +1586,9 @@
         },
         "disadvantages": [
             "Le prix de la console était prohibitif pour le grand public.",
-            " Les jeux coûtent bien plus cher que la moyenne de la concurrence. ",
+            "Les jeux coûtent bien plus cher que la moyenne de la concurrence.",
             "Le Neo Geo CD souffrait de temps de chargement lents.",
-            " L'Hyper Neo Geo 64 a été un échec commercial rapide. "
+            "L'Hyper Neo Geo 64 a été un échec commercial rapide."
         ],
         "cpu": {
             "tdp": "~15W",
@@ -1626,7 +1626,7 @@
         },
         "name": "Super Nintendo",
         "technologies": {
-            "other": "Mode 7, Super FX/Super FX2, DSP, SA-1, subsistant audio Sony",
+            "other": "Mode 7, Super FX/Super FX2, DSP, SA-1, sous-système audio Sony",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -1639,7 +1639,7 @@
         "gpu": {
             "tflops": "N/A",
             "units": "2 puces PPU",
-            "capabilities": "128 Ko de RAM, 64 Ko de VRAM, 64 Ko de RAM audio",
+            "capabilities": "Mode 7, 32 768 couleurs (256 simultanées), 128 sprites",
             "frequency": "3.58 MHz",
             "architecture": "PPU (double)"
         },
@@ -1647,22 +1647,22 @@
         "manufacturer": "Nintendo",
         "image": "assets/images/consoles/snes.webp",
         "advantages": [
-            " Des graphismes et un son supérieurs pour sa génération. ",
-            " Le mode 7 permettait d'obtenir des effets pseudo-3D convaincants. ",
+            "Des graphismes et un son supérieurs pour sa génération.",
+            "Le mode 7 permettait d'obtenir des effets pseudo-3D convaincants.",
             "Une solide bibliothèque de jeux de plateforme, de RPG et de jeux de combat.",
-            " Les puces intégrées aux cartouches ont prolongé la durée de vie de la plateforme. "
+            "Les puces intégrées aux cartouches ont prolongé la durée de vie de la plateforme."
         ],
         "disadvantages": [
             "Ce lancement est intervenu après celui des principaux concurrents 16 bits.",
-            " Des politiques strictes imposées par des tiers ont créé des tensions. ",
-            " La censure initiale a affecté la perception de certains jeux. ",
-            " Les cartouches ont maintenu des coûts logiciels élevés. "
+            "Des politiques strictes imposées par des tiers ont créé des tensions.",
+            "La censure initiale a affecté la perception de certains jeux.",
+            "Les cartouches ont maintenu des coûts logiciels élevés."
         ],
         "memory": {
             "bus": "16-bit",
             "type": "WRAM + VRAM + RAM audio",
             "bandwidth": "N/A",
-            "capacity": "128 KB de RAM, 64 KB de VRAM, 64 KB de RAM audio"
+            "capacity": "128 Ko RAM, 64 Ko VRAM, 64 Ko RAM audio"
         },
         "cpu": {
             "tdp": "~10W",
@@ -1710,7 +1710,7 @@
         "technologies": {
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
-            "other": "Livre vert, CD-RTOS, Video CD prin DVC (MPEG-1), CD-Online/Web-i, TeleCD-i",
+            "other": "Green Book, CD-RTOS, Video CD via DVC (MPEG-1), CD-Online/Web-i, TeleCD-i",
             "vrr": false
         },
         "name": "Philips CD-i",
@@ -1742,13 +1742,13 @@
             "Inclut du contenu éducatif et culturel interactif."
         ],
         "disadvantages": [
-            " Le prix initial a fortement limité l'adoption. ",
-            " L’identité du produit est restée confuse pour le public. ",
-            " La manette standard était peu performante pour les jeux dynamiques. ",
-            " Le matériel semblait obsolète comparé aux nouvelles consoles et aux PC. "
+            "Le prix initial a fortement limité l'adoption.",
+            "L’identité du produit est restée confuse pour le public.",
+            "La manette standard était peu performante pour les jeux dynamiques.",
+            "Le matériel semblait obsolète comparé aux nouvelles consoles et aux PC."
         ],
         "memory": {
-            "capacity": "1 MB (extensible ; +1,5 MB avec DVC)",
+            "capacity": "1 Mo (extensible ; +1,5 Mo avec DVC)",
             "bus": "16-bit",
             "bandwidth": "N/A",
             "type": "RAM"
@@ -1796,14 +1796,14 @@
         },
         "disadvantages": [
             "Le prix de 699 USD a limité l'adoption à un marché de niche.",
-            " Le modèle de licence a empêché une baisse rapide des prix. ",
+            "Le modèle de licence a empêché une baisse rapide des prix.",
             "Bibliothèque dominée par des vidéos FMV de faible qualité.",
-            " La PlayStation et la Saturn ont rapidement neutralisé l'avantage initial. "
+            "La PlayStation et la Saturn ont rapidement neutralisé l'avantage initial."
         ],
         "advantages": [
             "Première console 32 bits lancée sur le marché.",
             "Graphismes 3D texturés natifs sans puces supplémentaires.",
-            " Les faibles redevances versées aux développeurs ont attiré de nombreux tiers. ",
+            "Les faibles redevances versées aux développeurs ont attiré de nombreux tiers.",
             "Multimédia avancé : CD audio, CD photo, CD vidéo."
         ],
         "image": "assets/images/consoles/3do.webp",
@@ -1860,7 +1860,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": " Dolby Surround, CD photo, CD vidéo (MPEG), connexion en série, aucun verrouillage régional "
+            "other": "Dolby Surround, CD photo, CD vidéo (MPEG), connexion en série, aucun verrouillage régional"
         },
         "dimensions": {
             "width_mm": 464,
@@ -1884,7 +1884,7 @@
         ],
         "advantages": [
             "Présentée comme la première console 64 bits.",
-            " Tempest 2000 est presque universellement considéré comme le meilleur jeu. ",
+            "Tempest 2000 est presque universellement considéré comme le meilleur jeu.",
             "Sorti en tant que plateforme ouverte en 1999 pour le développement amateur.",
             "Prix de lancement compétitif : 249,95 $."
         ],
@@ -1979,16 +1979,16 @@
             "Première plateforme à dépasser les 100 millions d'unités vendues.",
             "Lecteur CD-ROM moins cher avec une capacité de 650 Mo.",
             "Un catalogue de plus de 3 000 jeux, près d'un milliard d'exemplaires vendus.",
-            " La manette DualShock est devenue la norme dans l'industrie. "
+            "La manette DualShock est devenue la norme dans l'industrie."
         ],
         "image": "assets/images/consoles/ps1.webp",
         "generation": 5,
         "manufacturer": "Sony",
         "gpu": {
-            "capabilities": "2 Mo de RAM, 1 Mo de VRAM",
+            "capabilities": "16,7 millions de couleurs (True Color), placage de textures",
             "units": "360 000 polygones/s",
             "tflops": "N/A",
-            "architecture": "GPU personnalisée",
+            "architecture": "GPU personnalisé",
             "frequency": "33.8 MHz"
         },
         "storage": {
@@ -2060,9 +2060,9 @@
         ],
         "disadvantages": [
             "Architecture extrêmement complexe avec 8 processeurs.",
-            " Le lancement surprise à l'E3 1995 a aliéné les détaillants. ",
-            " L'absence d'un jeu Sonic en 3D était un facteur critique. ",
-            " L’utilisation de quadrilatères plutôt que de triangles a découragé les développeurs tiers. "
+            "Le lancement surprise à l'E3 1995 a aliéné les détaillants.",
+            "L'absence d'un jeu Sonic en 3D était un facteur critique.",
+            "L’utilisation de quadrilatères plutôt que de triangles a découragé les développeurs tiers."
         ],
         "memory": {
             "type": "Work RAM + VRAM + Sound RAM",
@@ -2079,7 +2079,7 @@
         "name": "Sega Saturn",
         "technologies": {
             "vrr": false,
-            "other": "Audio Motorola 68EC000 à 11,3 MHz, processeur Yamaha YMF292 SCSP (32 canaux), cartouche de RAM de 4 Mo",
+            "other": "Audio Motorola 68EC000 à 11,3 MHz, Yamaha YMF292 SCSP (32 canaux), cartouche RAM de 4 Mo",
             "backwards_compatibility": "N/A",
             "ray_tracing": false
         },
@@ -2116,7 +2116,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Manette analogique standard, 4 ports joueurs, audio 16 bits 44,1 kHz, Dolby Pro Logic, format 16:9"
+            "other": "Stick analogique standard, 4 ports manette, audio 16 bits 44,1 kHz, Dolby Pro Logic, format 16:9"
         },
         "name": "Nintendo 64",
         "storage": {
@@ -2137,7 +2137,7 @@
         "cpu": {
             "cores": "1C",
             "tdp": "~15W",
-            "architecture": "NEC VR4300 (basé sur le MIPS R4300i)",
+            "architecture": "NEC VR4300 (basé sur MIPS R4300i)",
             "proces_nm": "350 nm",
             "frequency": "93.75 MHz"
         },
@@ -2156,14 +2156,14 @@
         "image": "assets/images/consoles/nintendo-64.webp",
         "advantages": [
             "Première fois que le joystick analogique est proposé de série.",
-            " Quatre ports pour joueurs intégrés nativement. ",
-            " Temps de chargement quasi inexistants grâce aux cartouches. ",
-            " Filtrage trilinéaire pour des textures lisses et un anticrénelage. ",
+            "Quatre ports pour joueurs intégrés nativement.",
+            "Temps de chargement quasi inexistants grâce aux cartouches.",
+            "Filtrage trilinéaire pour des textures lisses et un anticrénelage.",
             "Une bibliothèque proposant des jeux de grande qualité et des innovations majeures."
         ],
         "disadvantages": [
             "Capacité limitée : cartouche de 64 Mo contre CD de 650 Mo.",
-            " Les coûts de production élevés ont fait grimper les prix du jeu. ",
+            "Les coûts de production élevés ont fait grimper les prix du jeu.",
             "L'aliénation des développeurs tiers (Square, Enix migrent vers Sony).",
             "Petite bibliothèque : seulement 388 titres officiels.",
             "Compression agressive pour les textures et le son, pas de FMV."
@@ -2172,7 +2172,7 @@
             "bus": "9-bit",
             "type": "RDRAM (Rambus)",
             "bandwidth": "562 MB/s",
-            "capacity": "4 MB (extensible à 8 MB via l'Expansion Pak)"
+            "capacity": "4 Mo (extensible à 8 Mo via Expansion Pak)"
         },
         "dimensions": {
             "width_mm": 284,
@@ -2191,7 +2191,7 @@
         "name": "Game Boy Color",
         "technologies": {
             "vrr": false,
-            "other": " Infrarouge ",
+            "other": "Infrarouge",
             "ray_tracing": false,
             "backwards_compatibility": "Game Boy"
         },
@@ -2211,10 +2211,10 @@
             "frequency": "N/A"
         },
         "advantages": [
-            " Écran couleur ",
-            " Compatibilité descendante GB ",
+            "Écran couleur",
+            "Compatibilité descendante GB",
             "Pokémon Or/Argent",
-            " Bonne autonomie de la batterie "
+            "Bonne autonomie de la batterie"
         ],
         "image": "assets/images/consoles/game-boy-color.webp",
         "memory": {
@@ -2224,9 +2224,9 @@
             "capacity": "32 KB"
         },
         "disadvantages": [
-            " Pas de rétroéclairage ",
+            "Pas de rétroéclairage",
             "Matériel modeste",
-            " Mise à niveau progressive "
+            "Mise à niveau progressive"
         ],
         "release": 1998,
         "models": [],
@@ -2259,7 +2259,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Joystick à clic"
+            "other": "Joystick à micro-interrupteurs"
         },
         "name": "Neo Geo Pocket",
         "storage": {
@@ -2287,7 +2287,7 @@
         "disadvantages": [
             "Monochrome uniquement",
             "Durée de vie courte",
-            " Petite bibliothèque "
+            "Petite bibliothèque"
         ],
         "memory": {
             "capacity": "12 KB",
@@ -2298,8 +2298,8 @@
         "image": "assets/images/consoles/neo-geo-pocket.webp",
         "advantages": [
             "Excellent joystick à clic",
-            " Longue autonomie de la batterie ",
-            " Jeux SNK "
+            "Longue autonomie de la batterie",
+            "Jeux SNK"
         ],
         "dimensions": {
             "width_mm": 125,
@@ -2310,11 +2310,11 @@
     },
     {
         "disadvantages": [
-            " L'annonce de la PS2 avec lecteur DVD intégré a anéanti les perspectives ",
-            " Manque de soutien d'Electronic Arts et de jeux de sport ",
-            " Format GD-ROM contre capacité limitée des DVD ",
+            "L'annonce de la PS2 avec lecteur DVD intégré a anéanti les perspectives",
+            "Manque de soutien d'Electronic Arts et de jeux de sport",
+            "Format GD-ROM contre capacité limitée des DVD",
             "Absence de protection DRM : piratage facile et exploitation de la faille MIL-CD",
-            " Pertes financières ayant entraîné un retrait forcé dans les 15 mois "
+            "Pertes financières ayant entraîné un retrait forcé dans les 15 mois"
         ],
         "memory": {
             "bus": "64-bit",
@@ -2324,7 +2324,7 @@
         },
         "image": "assets/images/consoles/sega-dreamcast.webp",
         "advantages": [
-            " Première console avec modem intégré et jeu en ligne ",
+            "Première console avec modem intégré et jeu en ligne",
             "VMU révolutionnaire : écran, jeux portables, sauvegardes",
             "Une architecture standard permettant des portages arcade parfaits",
             "Bibliothèque créative et expérimentale (plus de 600 jeux)",
@@ -2396,7 +2396,7 @@
             "backwards_compatibility": "NGP",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Lien Dreamcast"
+            "other": "Liaison Dreamcast"
         },
         "output_video": {
             "resolution": "160×152 couleur",
@@ -2414,10 +2414,10 @@
             "architecture": "Personnalisé"
         },
         "advantages": [
-            " Écran couleur ",
+            "Écran couleur",
             "Superbe joystick",
             "Excellents jeux de combat",
-            " Connectivité Dreamcast "
+            "Connectivité Dreamcast"
         ],
         "image": "assets/images/consoles/neo-geo-pocket-color.webp",
         "memory": {
@@ -2428,8 +2428,8 @@
         },
         "disadvantages": [
             "Petite bibliothèque",
-            " Pas de rétroéclairage ",
-            " SNK a fait faillite "
+            "Pas de rétroéclairage",
+            "SNK a fait faillite"
         ],
         "release": 1999,
         "models": [],
@@ -2478,9 +2478,9 @@
             "tflops": "N/A"
         },
         "advantages": [
-            " Design ultra-mince ",
+            "Design ultra-mince",
             "Une pile AA (30 h+)",
-            " Orientation rotative "
+            "Orientation rotative"
         ],
         "image": "assets/images/consoles/wonderswan.webp",
         "memory": {
@@ -2492,7 +2492,7 @@
         "disadvantages": [
             "Monochrome uniquement",
             "Japon uniquement",
-            " Aucune localisation "
+            "Aucune localisation"
         ],
         "release": 1999,
         "models": [
@@ -2579,16 +2579,16 @@
             "capacity": "32 MB"
         },
         "disadvantages": [
-            " L'architecture d'Emotion Engine était difficile à appréhender pour les petites équipes. ",
-            " Le commerce en ligne est arrivé plus tard que ses concurrents. ",
+            "L'architecture d'Emotion Engine était difficile à appréhender pour les petites équipes.",
+            "Le commerce en ligne est arrivé plus tard que ses concurrents.",
             "Les modèles d'origine nécessitaient un adaptateur réseau pour Ethernet"
         ],
         "advantages": [
-            " Console la plus vendue, plus de 160 millions d'unités ",
-            " Le lecteur DVD intégré a accéléré l'adoption des formats ",
-            " Compatibilité PS1 avec plus de 1 100 jeux ",
+            "Console la plus vendue, plus de 160 millions d'unités",
+            "Le lecteur DVD intégré a accéléré l'adoption des formats",
+            "Compatibilité PS1 avec plus de 1 100 jeux",
             "Une bibliothèque immense, plus de 3 800 titres",
-            " Durée de vie exceptionnelle de 13 ans "
+            "Durée de vie exceptionnelle de 13 ans"
         ],
         "image": "assets/images/consoles/ps2.webp",
         "dimensions": {
@@ -2616,7 +2616,7 @@
         "technologies": {
             "backwards_compatibility": "Game Boy/Color",
             "ray_tracing": false,
-            "other": "Lien GC",
+            "other": "Liaison GameCube",
             "vrr": false
         },
         "name": "Game Boy Advance",
@@ -2666,7 +2666,7 @@
         "id": "game-boy-advance",
         "image": "assets/images/consoles/game-boy-advance.webp",
         "advantages": [
-            " Des graphismes proches de ceux de la Super Nintendo ",
+            "Des graphismes proches de ceux de la Super Nintendo",
             "Compatibilité descendante GB/GBC",
             "Excellente bibliothèque",
             "Facteur de forme ergonomique"
@@ -2697,17 +2697,17 @@
         "image": "assets/images/consoles/nintendo-gamecube.webp",
         "advantages": [
             "Prix de lancement compétitif (199 $)",
-            " Matériel puissant, avec un processeur de 485 MHz et un processeur graphique de 162 MHz ",
-            " Manette ergonomique avec gâchettes analogiques et joystick C ",
+            "Matériel puissant, avec un processeur de 485 MHz et un processeur graphique de 162 MHz",
+            "Manette ergonomique avec gâchettes analogiques et joystick C",
             "Une solide bibliothèque de jeux propriétaires : Melee, Mario Kart, Wind Waker",
-            " Connectivité GBA et Game Boy Player pour bibliothèque portable "
+            "Connectivité GBA et Game Boy Player pour bibliothèque portable"
         ],
         "disadvantages": [
-            " Pas de lecture de DVD, sur un marché dominé par le DVD ",
-            " Les disques de 1,5 Go obligeaient à installer les jeux sur deux disques ",
-            " Son aspect ludique a limité son attrait pour les adultes ",
-            " Avantage du lancement de la PS2 et compatibilité avec la PS1 ",
-            " Concentration partagée entre GameCube et Game Boy Advance "
+            "Pas de lecture de DVD, sur un marché dominé par le DVD",
+            "Les disques de 1,5 Go obligeaient à installer les jeux sur deux disques",
+            "Son aspect ludique a limité son attrait pour les adultes",
+            "Avantage du lancement de la PS2 et compatibilité avec la PS1",
+            "Concentration partagée entre GameCube et Game Boy Advance"
         ],
         "memory": {
             "capacity": "24 MB (Main) + 3 MB (Video) + 16 MB (A/D Buffer)",
@@ -2756,7 +2756,7 @@
         "gpu": {
             "units": "6-12M poly/s",
             "tflops": "N/A",
-            "capabilities": "T\\u0026L",
+            "capabilities": "T&L",
             "architecture": "ATI Flipper",
             "frequency": "162 MHz"
         },
@@ -2777,7 +2777,7 @@
             "architecture": "NVIDIA NV2A",
             "units": "4 pipelines",
             "tflops": "~0.02 TFLOPS",
-            "capabilities": "T\\u0026L, PS"
+            "capabilities": "T&L, PS"
         },
         "name": "Xbox",
         "technologies": {
@@ -2821,8 +2821,8 @@
             "Controller Duke - dimensions massives",
             "Grandes dimensions de la console",
             "Pertes financières de 125 $/unité",
-            " L'échec commercial au Japon ",
-            " Condensateur d'horloge défectueux dans les premiers modèles "
+            "L'échec commercial au Japon",
+            "Condensateur d'horloge défectueux dans les premiers modèles"
         ],
         "memory": {
             "bandwidth": "6.4 GB/s",
@@ -2832,10 +2832,10 @@
         },
         "image": "assets/images/consoles/xbox.webp",
         "advantages": [
-            " La console la plus puissante au lancement ",
+            "La console la plus puissante au lancement",
             "Xbox Live - service en ligne révolutionnaire",
-            " Disque dur intégré de 8 Go ",
-            " Une architecture de type PC, facile à utiliser pour les développeurs ",
+            "Disque dur intégré de 8 Go",
+            "Une architecture de type PC, facile à utiliser pour les développeurs",
             "Halo : Combat Evolved - l'application phare par excellence"
         ],
         "dimensions": {
@@ -2855,7 +2855,7 @@
         "name": "Nintendo DS",
         "technologies": {
             "vrr": false,
-            "other": " Écran tactile, Wi-Fi ",
+            "other": "Écran tactile, Wi-Fi",
             "ray_tracing": false,
             "backwards_compatibility": "GBA"
         },
@@ -2875,9 +2875,9 @@
             "architecture": "3D personnalisé"
         },
         "advantages": [
-            " Double écran tactile ",
+            "Double écran tactile",
             "Compatibilité descendante GBA",
-            " Wi-Fi intégré ",
+            "Wi-Fi intégré",
             "Microphone"
         ],
         "image": "assets/images/consoles/nintendo-ds.webp",
@@ -2888,8 +2888,8 @@
             "capacity": "4 MB"
         },
         "disadvantages": [
-            " Graphismes 3D limités ",
-            " Basse résolution ",
+            "Graphismes 3D limités",
+            "Basse résolution",
             "Construction plastique"
         ],
         "release": 2004,
@@ -2941,7 +2941,7 @@
         "name": "PlayStation Portable",
         "technologies": {
             "vrr": false,
-            "other": "Wi-Fi, Lecture à distance, Interface XMB, Navigateur Web",
+            "other": "Wi-Fi, Lecture à distance, interface XMB, navigateur Web",
             "backwards_compatibility": "N/A",
             "ray_tracing": false
         },
@@ -2961,9 +2961,9 @@
             "units": "N/A"
         },
         "advantages": [
-            " Plus de 80 millions d'unités vendues ",
+            "Plus de 80 millions d'unités vendues",
             "Expérience multimédia complète (jeux, films UMD, musique, internet)",
-            " Écran large de 4,3 pouces de qualité supérieure ",
+            "Écran large de 4,3 pouces de qualité supérieure",
             "Une bibliothèque solide avec des franchises AAA (God of War, GTA, MGS)",
             "Lecture à distance pour la connexion à la PlayStation 3"
         ],
@@ -2976,9 +2976,9 @@
         },
         "disadvantages": [
             "A perdu la concurrence face à la Nintendo DS (plus de 150 millions d'unités)",
-            " Problèmes massifs de piratage via des firmwares personnalisés ",
-            " Le format UMD lent est abandonné pour la vidéo ",
-            " L’essor des smartphones (iPhone) a éliminé le besoin d’appareils dédiés. "
+            "Problèmes massifs de piratage via des firmwares personnalisés",
+            "Le format UMD lent est abandonné pour la vidéo",
+            "L’essor des smartphones (iPhone) a éliminé le besoin d’appareils dédiés."
         ],
         "release": 2004,
         "models": [
@@ -3033,7 +3033,7 @@
         "technologies": {
             "backwards_compatibility": "Xbox (sélection)",
             "ray_tracing": false,
-            "other": " Kinect ",
+            "other": "Kinect",
             "vrr": false
         },
         "name": "Xbox 360",
@@ -3045,7 +3045,7 @@
         "gpu": {
             "architecture": "ATI Xenos",
             "frequency": "500 MHz",
-            "capabilities": "Shaders unifiés, 10 Mo eDRAM",
+            "capabilities": "Shaders unifiés, 10 Mo d'eDRAM",
             "units": "240 shaders",
             "tflops": "0.24 TFLOPS"
         },
@@ -3078,17 +3078,17 @@
         "image": "assets/images/consoles/xbox360.webp",
         "advantages": [
             "Xbox Live révolutionnaire - Plus de 30 millions d'abonnés en 2011",
-            " Système de gestion des performances - nouvelle norme industrielle ",
-            " Kinect - l'appareil électronique le plus vendu ",
+            "Système de gestion des performances - nouvelle norme industrielle",
+            "Kinect - l'appareil électronique le plus vendu",
             "Xbox Live Arcade - plateforme pionnière pour les jeux indépendants",
-            " 84 millions d'unités vendues dans le monde "
+            "84 millions d'unités vendues dans le monde"
         ],
         "disadvantages": [
-            " Anneau rouge de la mort - taux de défaillance matérielle élevé ",
-            " Coût de réparation du RROD : 1,15 milliard de dollars ",
-            " Contraintes thermiques du GPU et problèmes de soudure ",
-            " DVD au lieu de Blu-ray comparé à la PS3 ",
-            " Modèle d'origine bruyant et surchauffant "
+            "Anneau rouge de la mort - taux de défaillance matérielle élevé",
+            "Coût de réparation du RROD : 1,15 milliard de dollars",
+            "Contraintes thermiques du GPU et problèmes de soudure",
+            "DVD au lieu de Blu-ray comparé à la PS3",
+            "Modèle d'origine bruyant et surchauffant"
         ],
         "memory": {
             "type": "GDDR3",
@@ -3109,6 +3109,12 @@
                     "width_mm": 269,
                     "height_mm": 76,
                     "depth_mm": 220
+                },
+                {
+                    "label": "Xbox 360 E (2013)",
+                    "depth_mm": 254,
+                    "width_mm": 264,
+                    "height_mm": 67
                 }
             ],
             "weight_g": {
@@ -3120,9 +3126,9 @@
     },
     {
         "disadvantages": [
-            " Aucune sortie HD native ",
-            " Certaines versions ont supprimé la prise en charge de la GameCube ",
-            " Les mouvements répétitifs peuvent causer de l'inconfort. "
+            "Aucune sortie HD native",
+            "Certaines versions ont supprimé la prise en charge de la GameCube",
+            "Les mouvements répétitifs peuvent causer de l'inconfort."
         ],
         "memory": {
             "bandwidth": "3.9 GB/s",
@@ -3132,10 +3138,10 @@
         },
         "image": "assets/images/consoles/nintendo-wii.webp",
         "advantages": [
-            " La commande gestuelle est intuitive pour le grand public. ",
+            "La commande gestuelle est intuitive pour le grand public.",
             "Vaste bibliothèque avec des titres propriétaires de très grande qualité",
-            " Le modèle RVL-001 exécute nativement les jeux GameCube ",
-            " Options de modification économiques et performantes "
+            "Le modèle RVL-001 exécute nativement les jeux GameCube",
+            "Options de modification économiques et performantes"
         ],
         "id": "nintendo-wii",
         "release": 2006,
@@ -3179,7 +3185,7 @@
         "name": "Nintendo Wii",
         "storage": {
             "speed": "N/A",
-            "type": "512 MB de flash interne",
+            "type": "Mémoire flash interne de 512 Mo",
             "interface": "NAND + carte SD"
         },
         "output_video": {
@@ -3197,7 +3203,7 @@
     },
     {
         "advantages": [
-            " Lecteur Blu-ray intégré - Catalyseur de format HD ",
+            "Lecteur Blu-ray intégré - Catalyseur de format HD",
             "Cellule BE : performances théoriques de 204,8 GFLOPS",
             "Réseau PlayStation gratuit pour le multijoueur",
             "Exclusivités légendaires : Uncharted, The Last of Us",
@@ -3211,10 +3217,10 @@
             "type": "XDR + GDDR3"
         },
         "disadvantages": [
-            " L'architecture cellulaire est extrêmement difficile à appréhender pour les développeurs. ",
-            " Prix de lancement : 499 $ à 599 $ considéré comme excessif ",
-            "Faille de sécurité du PSN en 2011 : 77 millions de comptes compromis",
-            " Investissement dans le développement cellulaire : 400 millions de dollars ",
+            "L'architecture cellulaire est extrêmement difficile à appréhender pour les développeurs.",
+            "Prix de lancement : 499 $ à 599 $ considéré comme excessif",
+            "Faille de sécurité du PSN en 2011 : 77 millions de comptes compromis",
+            "Investissement dans le développement cellulaire : 400 millions de dollars",
             "Vendu initialement à perte"
         ],
         "release": 2006,
@@ -3248,7 +3254,7 @@
         },
         "technologies": {
             "vrr": false,
-            "other": " Blu-ray ",
+            "other": "Blu-ray",
             "backwards_compatibility": "PS1/PS2 (premiers modèles)",
             "ray_tracing": false
         },
@@ -3332,13 +3338,13 @@
             "bus": "64-bit"
         },
         "disadvantages": [
-            " La 3D est fatigante pour les yeux ",
+            "La 3D est fatigante pour les yeux",
             "Matériel modeste",
             "Batterie faible"
         ],
         "advantages": [
             "3D sans lunettes",
-            " Compatibilité descendante DS ",
+            "Compatibilité descendante DS",
             "StreetPass",
             "Vaste bibliothèque"
         ],
@@ -3383,20 +3389,47 @@
                 {
                     "width_mm": 134,
                     "height_mm": 74,
-                    "depth_mm": 21.2
+                    "depth_mm": 21.2,
+                    "label": "3DS (2011)"
+                },
+                {
+                    "label": "3DS XL (2012)",
+                    "width_mm": 156,
+                    "height_mm": 93,
+                    "depth_mm": 22
+                },
+                {
+                    "label": "2DS (2013)",
+                    "depth_mm": 20.3,
+                    "width_mm": 144,
+                    "height_mm": 127
+                },
+                {
+                    "label": "New 3DS (2014)",
+                    "depth_mm": 21.6,
+                    "width_mm": 142,
+                    "height_mm": 80.6
                 },
                 {
                     "label": "New 3DS XL (2014)",
+                    "depth_mm": 21.5,
                     "width_mm": 160,
-                    "height_mm": 93.5,
-                    "depth_mm": 21.5
+                    "height_mm": 93.5
+                },
+                {
+                    "label": "New 2DS XL (2017)",
+                    "depth_mm": 20.8,
+                    "width_mm": 159.36,
+                    "height_mm": 86.36
                 }
             ],
             "weight_g": {
                 "original": 235,
                 "xl": 336,
                 "new_3ds": 253,
-                "new_3ds_xl": 329
+                "new_3ds_xl": 329,
+                "2ds": 260,
+                "new_2ds_xl": 260
             }
         }
     },
@@ -3409,7 +3442,7 @@
             "architecture": "PowerVR SGX543MP4+",
             "tflops": "N/A",
             "units": "128 cœurs",
-            "capabilities": "Graphismes similaires à ceux de la PS3"
+            "capabilities": "Graphismes proches de la PS3"
         },
         "storage": {
             "type": "Game Card + carte mémoire",
@@ -3421,7 +3454,7 @@
             "backwards_compatibility": "PSP (digital), PS1",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Écran tactile frontal + pavé tactile étendu, Sixaxis, Remote Play PS4/PS3"
+            "other": "Écran tactile avant + pavé tactile arrière, Sixaxis, Remote Play PS4/PS3"
         },
         "output_video": {
             "upscaling": "N/A",
@@ -3436,17 +3469,17 @@
             "bandwidth": "3.2 GB/s"
         },
         "disadvantages": [
-            " Échec commercial avec seulement 15 à 16 millions d'unités vendues ",
-            " Cartes mémoire propriétaires extrêmement chères (32 Go = 120 $) ",
-            " Sony a arrêté le développement de jeux AAA en 2015 ",
+            "Échec commercial avec seulement 15 à 16 millions d'unités vendues",
+            "Cartes mémoire propriétaires extrêmement chères (32 Go = 120 $)",
+            "Sony a arrêté le développement de jeux AAA en 2015",
             "Perte de concurrence face aux smartphones et à la Nintendo 3DS"
         ],
         "advantages": [
-            " Écran OLED de 5 pouces aux couleurs éclatantes (modèle original) ",
+            "Écran OLED de 5 pouces aux couleurs éclatantes (modèle original)",
             "Deux joysticks analogiques et commandes Sixaxis complètes",
             "Lecture à distance pour les jeux en streaming depuis la PS4",
             "Un écosystème indépendant solide et une précieuse bibliothèque de JRPG",
-            " Une communauté active de modding et de création de logiciels amateurs en 2025-2026 "
+            "Une communauté active de modding et de création de logiciels amateurs en 2025-2026"
         ],
         "image": "assets/images/consoles/ps-vita.webp",
         "id": "ps-vita",
@@ -3498,7 +3531,7 @@
             "resolution": "1080p"
         },
         "technologies": {
-            "other": "Manette de jeu 6,2 pouces (480p), Jeu hors TV, gameplay asymétrique",
+            "other": "GamePad 6,2 pouces (480p), Off-TV Play, gameplay asymétrique",
             "vrr": false,
             "backwards_compatibility": "Wii",
             "ray_tracing": false
@@ -3525,10 +3558,10 @@
             "Un catalogue de jeux exclusifs précieux pour l'écosystème Nintendo"
         ],
         "disadvantages": [
-            " Un marketing confus a limité l'adoption ",
+            "Un marketing confus a limité l'adoption",
             "Les ventes sont restées bien en deçà des prévisions",
-            " Le soutien des tiers était limité ",
-            " L'autonomie de la batterie de la manette est modeste. "
+            "Le soutien des tiers était limité",
+            "L'autonomie de la batterie de la manette est modeste."
         ],
         "memory": {
             "bus": "64-bit",
@@ -3604,7 +3637,7 @@
         },
         "disadvantages": [
             "Longs temps de chargement sur disque dur",
-            " Ventilateur bruyant lors de matchs exigeants ",
+            "Ventilateur bruyant lors de matchs exigeants",
             "Fréquence d'images instable dans les nouveaux jeux compétitifs",
             "Certains serveurs de services en production fermeront en 2026"
         ],
@@ -3612,20 +3645,20 @@
             "Une bibliothèque immense à petit prix",
             "Fonctionne toujours avec d'importants titres cross-gen",
             "Des exclusivités Sony fortes et variées",
-            " Point d'entrée accessible pour PlayStation VR "
+            "Point d'entrée accessible pour PlayStation VR"
         ],
         "image": "assets/images/consoles/ps4.webp",
         "manufacturer": "Sony",
         "generation": 8,
         "gpu": {
-            "capabilities": "Calculer",
+            "capabilities": "Compute",
             "units": "18 CUs",
             "tflops": "1.84 TFLOPS",
             "frequency": "800 MHz",
             "architecture": "AMD Radeon semi-personnalisée"
         },
         "storage": {
-            "speed": "5.400 RPM",
+            "speed": "5 400 tr/min",
             "type": "HDD 500 GB / 1 TB",
             "interface": "SATA II"
         },
@@ -3701,9 +3734,9 @@
         },
         "disadvantages": [
             "Longs temps de chargement dus au disque dur mécanique",
-            " Ne reçoit plus la plupart des nouveautés ",
+            "Ne reçoit plus la plupart des nouveautés",
             "Absence de la fonction moderne de reprise rapide",
-            " Le modèle original est encombrant et plus difficile à intégrer. "
+            "Le modèle original est encombrant et plus difficile à intégrer."
         ],
         "memory": {
             "capacity": "8 GB",
@@ -3716,7 +3749,7 @@
             "Prix d'occasion abordable pour entrer dans l'écosystème Xbox",
             "Distribue des jeux physiques à bas prix sur le marché local",
             "Fonctionne parfaitement comme centre multimédia de salon",
-            " Rétrocompatibilité sur trois générations de Xbox "
+            "Rétrocompatibilité sur trois générations de Xbox"
         ],
         "manufacturer": "Microsoft",
         "generation": 8,
@@ -3765,12 +3798,19 @@
                     "width_mm": 300,
                     "height_mm": 60,
                     "depth_mm": 230
+                },
+                {
+                    "label": "Xbox One S All-Digital Edition (2019, same chassis as Xbox One S)",
+                    "depth_mm": 220,
+                    "width_mm": 295,
+                    "height_mm": 64
                 }
             ],
             "weight_g": {
                 "original": 3560,
                 "s": 2900,
-                "x": 3810
+                "x": 3810,
+                "s_all_digital": 2450
             }
         }
     },
@@ -3805,16 +3845,16 @@
             "capacity": "4 GB"
         },
         "disadvantages": [
-            " Les prix des jeux Nintendo baissent rarement de manière significative ",
-            " La puce Tegra X1 est technologiquement obsolète. ",
-            " La dérive des Joy-Con reste un problème récurrent. ",
-            " Ses performances sont inférieures à celles des ordinateurs portables modernes. "
+            "Les prix des jeux Nintendo baissent rarement de manière significative",
+            "La puce Tegra X1 est technologiquement obsolète.",
+            "La dérive des Joy-Con reste un problème récurrent.",
+            "Ses performances sont inférieures à celles des ordinateurs portables modernes."
         ],
         "advantages": [
-            " Concept hybride abouti, avec commutation de mode instantanée ",
-            " Bibliothèque interne très riche et variée ",
-            " Marché de l'occasion accessible pour le matériel et les accessoires ",
-            " Un écosystème solide pour les jeux indépendants et locaux "
+            "Concept hybride abouti, avec commutation de mode instantanée",
+            "Bibliothèque interne très riche et variée",
+            "Marché de l'occasion accessible pour le matériel et les accessoires",
+            "Un écosystème solide pour les jeux indépendants et locaux"
         ],
         "image": "assets/images/consoles/nintendo-switch.webp",
         "generation": 8,
@@ -3828,7 +3868,7 @@
         },
         "storage": {
             "speed": "~100 MB/s",
-            "type": "Flash interne de 32 GB / 64 GB (OLED)",
+            "type": "Mémoire flash interne 32 Go / 64 Go (OLED)",
             "interface": "eMMC"
         },
         "technologies": {
@@ -3858,6 +3898,12 @@
                     "width_mm": 208,
                     "height_mm": 91.1,
                     "depth_mm": 13.9
+                },
+                {
+                    "label": "Nintendo Switch OLED (handheld mode, 2021)",
+                    "depth_mm": 14,
+                    "width_mm": 242,
+                    "height_mm": 102
                 }
             ],
             "weight_g": {
@@ -3871,7 +3917,7 @@
         "gpu": {
             "units": "36 CU (PS5), +45% de performances sur PS5 Pro",
             "tflops": "10.28 TFLOPS (PS5)",
-            "capabilities": "16 Go",
+            "capabilities": "Ray tracing avancé (2 à 3x plus rapide sur Pro), PSSR",
             "architecture": "RDNA 2",
             "frequency": "2.23 GHz"
         },
@@ -3885,7 +3931,7 @@
         },
         "name": "PlayStation 5",
         "technologies": {
-            "other": "Technologie audio 3D Tempest, déclencheurs haptiques/adaptatifs DualSense, Wi-Fi 6/7",
+            "other": "Tempest 3D AudioTech, gâchettes haptiques/adaptatives DualSense, Wi-Fi 6/7",
             "vrr": true,
             "ray_tracing": true,
             "backwards_compatibility": "PS4 (plus de 99% de la ludothèque)"
@@ -3893,7 +3939,7 @@
         "storage": {
             "type": "SSD NVMe personnalisé 825 GB/1 TB (PS5), 2 TB (PS5 Pro)",
             "interface": "PCIe 4.0",
-            "speed": "5,5 GB/s (brut), 8-9 GB/s effectifs (compression)"
+            "speed": "5,5 Go/s (brut), 8-9 Go/s effectifs (compression)"
         },
         "history": "<strong>Contexte Historique</strong><br><br>À la fin des années 2010, la PlayStation 4 avait dominé la génération avec 117+ millions d'unités, mais était limitée par son HDD mécanique lent, une puissance graphique insuffisante pour la 4K native à 60 fps et l'absence de ray tracing matériel. La Xbox Series X avait annoncé 12 TFLOPS contre 1,84 TFLOPS de la PS4 Pro. Sony devait répondre avec une console qui éliminerait les temps de chargement — la principale frustration citée par les joueurs — et offrirait une qualité graphique 4K authentique.<br><br><strong>Développement de la Console</strong><br><br>La PS5 fut construite autour d'un SSD PCIe 4.0 personnalisé à 5,5 Go/s bruts (8–9 Go/s effectifs avec compression) — 100 fois plus rapide que le HDD de la PS4. Le CPU AMD Zen 2 à 8 cœurs à 3,5 GHz variable et le GPU RDNA 2 avec 36 CU à 2,23 GHz délivrant 10,28 TFLOPS, avec ray tracing matériel et Variable Rate Shading. 16 Go de GDDR6 à 448 Go/s complétaient une plateforme moderne. Tempest 3D Audio fournit un son spatial sans équipement spécial. La DualSense introduisit des gâchettes adaptatives (résistance variable) et un retour haptique granulaire — une réinvention complète du contrôleur par rapport à la DualShock 4.<br><br><strong>Lancement</strong><br><br>La PS5 fut lancée le 12 novembre 2020 en Amérique du Nord à 499 USD (avec lecteur) et 399 USD (Digital Edition). La demande dépassa massivement l'offre pendant les 18 premiers mois en raison de pénuries de semi-conducteurs. Spider-Man: Miles Morales et Demon's Souls Remake furent les titres de lancement emblématiques. PS5 Slim (2023) réduisit les dimensions, et PS5 Pro (2024) ajouta +45% de puissance GPU et un ray tracing 2 à 3 fois plus rapide.<br><br><strong>Impact sur le Marché</strong><br><br>La PS5 dépassa les 50 millions d'unités vendues en 2024. Les exclusivités Sony — Returnal, Ratchet & Clank: Rift Apart, Horizon Forbidden West, God of War: Ragnarok, Spider-Man 2 — exploitèrent le SSD et la DualSense pour des expériences auparavant impossibles. La compatibilité descendante avec plus de 99% de la bibliothèque PS4 assura une transition sans friction.<br><br><strong>Héritage</strong><br><br>La PS5 a démontré qu'un SSD rapide peut être tout aussi transformateur qu'un saut générationnel en puissance brute. La DualSense a redéfini le retour haptique des manettes et influencé la conception future des contrôleurs. Tempest 3D Audio et le ray tracing matériel ont établi de nouveaux standards d'immersion. La PlayStation 6 est anticipée pour 2027–2028, et la PS5 a un cycle d'utilisation et de support commercial solide en 2026.",
         "id": "playstation-5",
@@ -3924,10 +3970,10 @@
             }
         ],
         "disadvantages": [
-            " La PS5 Pro a un prix élevé par rapport au modèle standard. ",
+            "La PS5 Pro a un prix élevé par rapport au modèle standard.",
             "Le lecteur optique est optionnel sur PS5 Pro",
-            " L'adoption des logiciels pour PS VR2 est limitée ",
-            " PlayStation Portal nécessite une connexion Wi-Fi stable "
+            "L'adoption des logiciels pour PS VR2 est limitée",
+            "PlayStation Portal nécessite une connexion Wi-Fi stable"
         ],
         "memory": {
             "bus": "256-bit",
@@ -3938,9 +3984,9 @@
         "image": "assets/images/consoles/ps5.webp",
         "advantages": [
             "Bibliothèque PS4 compatible dans une très large mesure",
-            " Le SSD réduit considérablement les temps de chargement ",
-            " DualSense offre un retour haptique et des gâchettes adaptatives ",
-            " La PS5 Pro prend mieux en charge la 4K à 60-120 FPS "
+            "Le SSD réduit considérablement les temps de chargement",
+            "DualSense offre un retour haptique et des gâchettes adaptatives",
+            "La PS5 Pro prend mieux en charge la 4K à 60-120 FPS"
         ],
         "dimensions": {
             "models": [
@@ -3955,6 +4001,12 @@
                     "width_mm": 96,
                     "height_mm": 358,
                     "depth_mm": 216
+                },
+                {
+                    "label": "PS5 Pro (CFI-7000, 2024)",
+                    "depth_mm": 216,
+                    "width_mm": 89,
+                    "height_mm": 388
                 }
             ],
             "weight_g": {
@@ -3983,8 +4035,8 @@
         "id": "xbox-series-x",
         "advantages": [
             "12 TFLOPS - le plus puissant",
-            " Game Pass offre un excellent rapport qualité-prix ",
-            " Compatibilité ascendante étendue ",
+            "Game Pass offre un excellent rapport qualité-prix",
+            "Compatibilité ascendante étendue",
             "1 To de stockage standard"
         ],
         "image": "assets/images/consoles/xbox-series-x.webp",
@@ -3995,9 +4047,9 @@
             "capacity": "16 GB"
         },
         "disadvantages": [
-            " SSD plus lent que celui de la PS5 ",
-            " Peu d'exclusivités au lancement ",
-            " Design polarisant "
+            "SSD plus lent que celui de la PS5",
+            "Peu d'exclusivités au lancement",
+            "Design polarisant"
         ],
         "storage": {
             "speed": "2.4 GB/s",
@@ -4009,7 +4061,7 @@
             "backwards_compatibility": "Xbox/360/One",
             "ray_tracing": true,
             "vrr": true,
-            "other": " Résumé rapide "
+            "other": "Quick Resume"
         },
         "output_video": {
             "upscaling": "Auto HDR",
@@ -4040,11 +4092,11 @@
             "Prix abordable",
             "Compact et silencieux",
             "Game Pass inclus",
-            " La nouvelle génération à petit budget "
+            "La nouvelle génération à petit budget"
         ],
         "disadvantages": [
             "Seulement 4 TFLOPS",
-            " Pas de disque optique ",
+            "Pas de disque optique",
             "Stockage limité à 512 Go"
         ],
         "memory": {
@@ -4081,7 +4133,7 @@
         },
         "name": "Xbox Series S",
         "technologies": {
-            "other": " Entièrement numérique ",
+            "other": "Entièrement numérique",
             "vrr": true,
             "ray_tracing": true,
             "backwards_compatibility": "Xbox One"
@@ -4112,7 +4164,7 @@
         "gpu": {
             "capabilities": "Ray Tracing, DLSS, VRR",
             "tflops": "N/A",
-            "units": "1.536 cœurs CUDA",
+            "units": "1 536 cœurs CUDA",
             "architecture": "NVIDIA Ampere",
             "frequency": "N/A"
         },
@@ -4141,8 +4193,8 @@
             "Prix élevé (449,99 $)",
             "Jeux premium coûteux (jusqu'à 80 $)",
             "Autonomie de la batterie limitée (2 à 6,5 heures)",
-            " Risques de dérive persistante du joystick Joy-Con ",
-            " Le prix des écrans fait grimper les attentes en matière de qualité "
+            "Risques de dérive persistante du joystick Joy-Con",
+            "Le prix des écrans fait grimper les attentes en matière de qualité"
         ],
         "memory": {
             "capacity": "12 GB",
@@ -4153,11 +4205,11 @@
         "image": "assets/images/consoles/nintendo-switch-2.webp",
         "advantages": [
             "Intégration sociale avancée grâce à GameChat",
-            " Écran LCD de 7,9 pouces avec un taux de rafraîchissement de 120 Hz ",
+            "Écran LCD de 7,9 pouces avec un taux de rafraîchissement de 120 Hz",
             "Ray Tracing et DLSS pour des performances 4K",
             "Joy-Con magnétique avec accès rapide à GameChat",
             "Compatibilité étendue avec la bibliothèque Switch 1",
-            " Conception de béquille robuste "
+            "Conception de béquille robuste"
         ],
         "id": "nintendo-switch-2",
         "cpu": {

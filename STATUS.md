@@ -15,6 +15,10 @@ own notes.
 - DB `consoles_translations`: `models` (variant names/years) copied from `en` into ro/de/es/fr/it (they had none, so the app's variant row was empty outside English); ~125 technical values still in English in de/es/fr/it translated with exact-string replacement (en untouched). Seeds `frontend/js/data/consoles-{lang}.json` synced.
 - `PUT /api/consoles/:id` now also copies the saved `models` onto the other language rows (language-neutral), so admin edits no longer leave them stale.
 
+### Console data: seeds = the DB, app reads it live (2026-12-14, third pass)
+- The two passes above ran in parallel (cloud session → remote; a local session → DB + uncommitted seeds). Three-way check per field: the DB already holds every remote fix (except 2 stylistic Italian "di" changes) and is equal or better wherever they differ (fr Mo/Go, "8 hardware sprites"...), so `consoles-{lang}.json` + `consoles-data.js` were re-exported from `consoles_translations` (identical, 52 × 6 checked).
+- The app's console list and Compare read only the bundled assets (spec fields still English outside en) — they now also fetch `GET /api/consoles?lang=` like the detail page; assets re-exported, installed on the S24 (CNote-Application `9f49402`).
+
 ### Last game played: covers that 404 upstream are skipped (2026-12-11)
 - `lastGameCover` (`routes/users.js`) takes the 5 closest catalogue rows (similarity ≥ 0.45) and uses the first whose cover
   actually loads (`HEAD` on the libretro/IGDB/TGDB URL; mirrored R2 keys trusted). Title shown = closest row's. Cause: Crash

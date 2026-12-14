@@ -70,13 +70,13 @@
             "frequency": "N/A",
             "tflops": "N/A",
             "units": "N/A",
-            "capabilities": "Afișaj alb-negru, partitură digitală, sinteză audio"
+            "capabilities": "Afișaj alb-negru, scor digital, sinteză audio"
         },
         "name": "Atari Home Pong",
         "technologies": {
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
-            "other": "cip LSI, circuite integrate, ieșire RF, partitură digitală",
+            "other": "Cip LSI, circuite integrate, ieșire RF, scor digital",
             "vrr": false
         },
         "storage": {
@@ -366,7 +366,7 @@
             "50 de titluri lansate cu identitate vizuală distinctă"
         ],
         "gpu": {
-            "capabilities": "128 octeți",
+            "capabilities": "4 sprite-uri 8×8, 16 culori, caractere bitmap",
             "units": "Personalizat",
             "tflops": "N/A",
             "frequency": "N/A",
@@ -425,7 +425,7 @@
         "gpu": {
             "architecture": "STIC (Standard Television Interface Chip)",
             "frequency": "N/A",
-            "capabilities": "Câmp de joc pe bază de plăci, 16 culori",
+            "capabilities": "Câmp de joc bazat pe tile-uri, 16 culori",
             "tflops": "N/A",
             "units": "8 sprite-uri hardware"
         },
@@ -554,7 +554,7 @@
         "gpu": {
             "frequency": "1.79 MHz",
             "architecture": "ANTIC/GTIA",
-            "capabilities": "Jucător/rachetă",
+            "capabilities": "Grafică player/missile",
             "units": "Personalizat",
             "tflops": "N/A"
         },
@@ -563,7 +563,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Controler analogic"
+            "other": "Controller analogic"
         },
         "storage": {
             "speed": "N/A",
@@ -662,7 +662,7 @@
         "disadvantages": [
             "Controler ergonomic slab",
             "Eșec de fiabilitate al computerului Adam",
-            "Vulnerabil la accidentul din 1983"
+            "Vulnerabilă la criza jocurilor video din 1983"
         ],
         "memory": {
             "bandwidth": "N/A",
@@ -673,9 +673,9 @@
         "image": "assets/images/consoles/colecovision.webp",
         "advantages": [
             "Conversii arcade fidele",
-            "Donkey Kong ca titlu inclus",
-            "Componente hardware de înaltă performanță",
-            "Componente hardware performante"
+            "Donkey Kong inclus ca titlu la pachet",
+            "Compatibilitate cu Atari 2600 (prin adaptor)",
+            "Componente hardware de înaltă performanță"
         ],
         "dimensions": {
             "width_mm": 349,
@@ -776,7 +776,7 @@
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "Famicom Disk System, D-pad, control strict al calității bibliotecii de jocuri"
+            "other": "Famicom Disk System, D-pad, control strict al calității jocurilor"
         },
         "memory": {
             "bandwidth": "N/A",
@@ -849,7 +849,7 @@
         "gpu": {
             "architecture": "Texas Instruments TMS9918A",
             "frequency": "10.74 MHz",
-            "capabilities": "1 KB RAM + 16 KB VRAM",
+            "capabilities": "256×192, 16 culori, 32 de sprite-uri",
             "units": "Personalizat",
             "tflops": "N/A"
         },
@@ -908,7 +908,7 @@
         "gpu": {
             "tflops": "N/A",
             "units": "Personalizat",
-            "capabilities": "2 KB RAM + 2 KB VRAM + 256 octeți RAM sprite",
+            "capabilities": "256×240, 54 de culori, max. 25 simultane",
             "architecture": "Ricoh 2C02",
             "frequency": "5.37 MHz"
         },
@@ -920,7 +920,7 @@
         "technologies": {
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
-            "other": "D-pad, Zapper, R.O.B., 10NES, Sigiliul Oficial de Calitate",
+            "other": "D-pad, Zapper, R.O.B., 10NES, Sigiliul Oficial de Calitate Nintendo",
             "vrr": false
         },
         "name": "Nintendo NES",
@@ -1036,10 +1036,10 @@
         "generation": 3,
         "manufacturer": "Sega",
         "gpu": {
-            "capabilities": "8 KB RAM + 16 KB VRAM",
+            "capabilities": "256×192, 32 de culori simultane din 64, 64 de sprite-uri",
             "tflops": "N/A",
             "units": "Personalizat",
-            "architecture": "VDP (bazat pe TMS9918, Modul IV)",
+            "architecture": "VDP (bazat pe TMS9918, Modul 4)",
             "frequency": "10.74 MHz"
         },
         "history": "<strong>Context Istoric</strong><br><br>La mijlocul anilor 1980, NES-ul Nintendo câștigase rapid dominanța pe piețele nord-americane și japoneze după criza nord-americană a jocurilor video din 1983. Sega, cu SG-1000 și Mark III lansate în Japonia, căuta să cucerească piețele occidentale cu o consolă superioară din punct de vedere tehnic. Politicile de licențiere exclusivă ale Nintendo limitau dezvoltatorii terți, creând o oportunitate pentru Sega de a atrage studiouri nemulțumite și consumatori care doreau alternative.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Master System a provenit din linia SG-1000, punctul de plecare real fiind Mark III, lansat în Japonia pe 20 octombrie 1985. VDP-ul proiectat intern, bazat pe designul TMS9918 și extins în Modul IV, oferea o rezoluție de 256×192 cu 32 de culori simultane dintr-o paletă de 64 — mai bogată decât NES. Sistemul gestiona până la 64 de sprite-uri cu o limită de 8 pe linie. Sunetul standard provenea de la SN76489, în timp ce varianta japoneză putea adăuga FM-ul YM2413 pentru o semnătură audio net superioară. Consola suporta cartușe ROM și Sega Cards, un format compact mai accesibil. Perifericele neobișnuite includeau Light Phaser și SegaScope 3-D Glasses.<br><br><strong>Lansare</strong><br><br>În 1986, Sega a reproiectat platforma pentru piața americană sub numele Master System, cu un design vizual orientat spre electronice moderne. Ambalajul cu grilă albă era memorabil, dar impactul de marketing a rămas sub așteptări. În 1987, drepturile de distribuție în SUA au fost transferate către Tonka — o companie fără experiență în electronice — ceea ce a încetinit localizarea titlurilor importante și a slăbit poziționarea comercială a platformei. În Europa și Brazilia, distribuția locală eficientă a produs rezultate mult mai bune.<br><br><strong>Impact pe Piață</strong><br><br>Deși hardware-ul Master System era superior tehnic față de NES, vânzările din Japonia și America de Nord au rămas slabe din cauza politicilor Nintendo care limitau suportul dezvoltatorilor terți. Consola și-a construit o identitate puternică în Europa și mai ales în Brazilia, unde relația cu Tectoy a transformat-o într-un fenomen durabil cu producție extinsă pe termen lung. Butonul Pause plasat pe consolă — nu pe controler — rămâne o decizie de design criticată în utilizarea zilnică.<br><br><strong>Moștenire</strong><br><br>Master System rămâne o platformă esențială pentru înțelegerea tranziției Sega de la arcade la consolele de acasă. Longevitatea excepțională în Brazilia — unde consola a fost produsă și vândută timp de decenii întregi — demonstrează că succesul comercial depinde la fel de mult de distribuție și adaptare locală ca și de calitatea hardware. Consola a pregătit terenul tehnic și comercial pentru succesul erei Mega Drive.",
@@ -1052,9 +1052,9 @@
     },
     {
         "advantages": [
+            "Compatibilitate nativă cu aproape toate jocurile Atari 2600",
+            "Cipul MARIA gestionează multe obiecte cu pâlpâire redusă",
             "Conversii arcade solide pentru epoca sa",
-            "A fost profitabil datorită costurilor reduse",
-            "Conversii arcade solide pentru epoca lor",
             "A fost profitabilă datorită costurilor reduse"
         ],
         "image": "assets/images/consoles/atari-7800.webp",
@@ -1100,14 +1100,14 @@
         "name": "Atari 7800",
         "technologies": {
             "vrr": false,
-            "other": "Cip MARIA, semnătură digitală a cartușului, POKEY opțional în cartuș",
+            "other": "Cip MARIA, semnătură digitală pe cartuș, POKEY opțional în cartuș",
             "backwards_compatibility": "Atari 2600",
             "ray_tracing": false
         },
         "gpu": {
             "tflops": "N/A",
             "units": "Personalizat",
-            "capabilities": "4 KB",
+            "capabilities": "100 sprite-uri, 256 culori, 25 culori/linie",
             "architecture": "MARIA",
             "frequency": "7.16 MHz"
         },
@@ -1125,7 +1125,7 @@
         "gpu": {
             "architecture": "HuC6270 (VDC) + HuC6260 (VCE)",
             "frequency": "7.16 MHz",
-            "capabilities": "8 KB RAM; până la 2 MB adresabil",
+            "capabilities": "VRAM 64 KB, 64 sprite-uri (max. 16/linie), 512 culori (482 simultane)",
             "units": "GPU dublu pe 16 biți",
             "tflops": "N/A"
         },
@@ -1240,7 +1240,7 @@
         "name": "Sega Genesis",
         "technologies": {
             "vrr": false,
-            "other": "Procesare explozivă, Canalul Sega, VRC (GA/MA-13/MA-17), CD Sega, 32X",
+            "other": "Blast Processing, Sega Channel, VRC (GA/MA-13/MA-17), Sega CD, 32X",
             "ray_tracing": false,
             "backwards_compatibility": "Master System (Power Base Converter)"
         },
@@ -1376,7 +1376,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Cablu de legătură"
+            "other": "Cablu Link"
         },
         "name": "Game Boy",
         "dimensions": {
@@ -1516,7 +1516,7 @@
         },
         "name": "Sega Game Gear",
         "technologies": {
-            "other": "Color, cu iluminare din spate",
+            "other": "Ecran color iluminat din spate",
             "vrr": false,
             "backwards_compatibility": "SMS (adapter)",
             "ray_tracing": false
@@ -1561,7 +1561,7 @@
         },
         "name": "Neo Geo AES",
         "storage": {
-            "interface": "ROM (max 330 Mb, ulterior peste 700 Mb)",
+            "interface": "ROM (max. 330 Mb, ulterior peste 700 Mb)",
             "type": "Cartuș",
             "speed": "N/A"
         },
@@ -1644,7 +1644,7 @@
             "architecture": "PPU (dual)",
             "units": "2 PPU chips",
             "tflops": "N/A",
-            "capabilities": "128 KB RAM, 64 KB VRAM, 64 KB RAM audio"
+            "capabilities": "Mode 7, 32.768 de culori (256 simultane), 128 de sprite-uri"
         },
         "image": "assets/images/consoles/snes.webp",
         "advantages": [
@@ -1770,7 +1770,7 @@
         "name": "Philips CD-i",
         "technologies": {
             "vrr": false,
-            "other": "Carte Verde, CD-RTOS, CD Video prin DVC (MPEG-1), CD-Online/Web-i, TeleCD-i",
+            "other": "Green Book, CD-RTOS, Video CD prin DVC (MPEG-1), CD-Online/Web-i, TeleCD-i",
             "backwards_compatibility": "N/A",
             "ray_tracing": false
         },
@@ -1927,7 +1927,7 @@
         "technologies": {
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
-            "other": "Jaglink (LAN), sunet stereo CD pe 16 biți, platformă deschisă din 1999",
+            "other": "Jaglink (LAN), sunet CD stereo pe 16 biți, platformă deschisă din 1999",
             "vrr": false
         },
         "output_video": {
@@ -1987,7 +1987,7 @@
         "generation": 5,
         "manufacturer": "Sony",
         "gpu": {
-            "capabilities": "2 MB RAM, 1 MB VRAM",
+            "capabilities": "16,7 milioane de culori (True Color), mapare de texturi",
             "units": "360.000 poligoane/sec",
             "tflops": "N/A",
             "architecture": "GPU personalizat",
@@ -1997,7 +1997,7 @@
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "Audio 16-bit 24 canale, DualShock (1997), simboluri geometrice pe butoane"
+            "other": "Audio 16-bit pe 24 de canale, DualShock (1997), simboluri geometrice pe butoane"
         },
         "name": "PlayStation 1",
         "storage": {
@@ -2089,7 +2089,7 @@
         },
         "name": "Sega Saturn",
         "technologies": {
-            "other": "Motorola 68EC000 audio la 11,3 MHz, Yamaha YMF292 SCSP (32 de canale), cartuș RAM de 4 MB",
+            "other": "Audio Motorola 68EC000 @ 11,3 MHz, Yamaha YMF292 SCSP (32 de canale), cartuș RAM de 4 MB",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -2128,31 +2128,31 @@
         },
         "disadvantages": [
             "Capacitate limitată: cartuș de 64 MB față de CD de 650 MB.",
-            "Costurile mari de producție au scumpit jocurile.",
-            "Dezvoltatorii terți s-au îndepărtat (Square și Enix au trecut la Sony).",
+            "Costurile ridicate de producție au crescut prețurile jocurilor.",
+            "Înșederea dezvoltatorilor terți (Square, Enix migrează către Sony).",
             "Bibliotecă mică: doar 388 de titluri oficiale.",
             "Compresie agresivă pentru texturi și sunet, fără FMV."
         ],
         "memory": {
-            "capacity": "4 MB (extensibil la 8 MB via Expansion Pak)",
+            "capacity": "4 MB (extensibil la 8 MB prin Expansion Pak)",
             "type": "RDRAM (Rambus)",
             "bandwidth": "562 MB/s",
             "bus": "9-bit"
         },
         "image": "assets/images/consoles/nintendo-64.webp",
         "advantages": [
-            "Prima consolă cu stick analogic ca dotare standard.",
-            "Patru porturi pentru controllere integrate nativ.",
-            "Timpi de încărcare aproape inexistenți datorită cartușelor.",
-            "Filtrare trilineară pentru texturi fine și anti-aliasing.",
-            "Bibliotecă de jocuri de înaltă calitate și inovații majore."
+            "Primul cu stick analogic ca dotare standard.",
+            "Porturi pentru patru jucători integrate nativ.",
+            "Timp de încărcare aproape inexistent datorită cartușelor.",
+            "Filtrare triliniară pentru texturi netede și anti-aliasing.",
+            "Bibliotecă cu jocuri de înaltă calitate și inovații majore."
         ],
         "generation": 5,
         "manufacturer": "Nintendo",
         "gpu": {
             "units": "Reality Immersion Technology",
             "tflops": "N/A",
-            "capabilities": "Z-buffer, anti-aliasing, filtrare trilineară, memorie unificată",
+            "capabilities": "Z-buffer, AA, filtrare triliniară, memorie unificată",
             "architecture": "Reality Coprocessor (RCP)",
             "frequency": "62.5 MHz"
         },
@@ -2160,7 +2160,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Stick analogic standard, 4 porturi pentru controllere, audio pe 16 biți la 44,1 kHz, Dolby Pro Logic, format 16:9"
+            "other": "Stick analogic standard, 4 porturi pentru jucători, audio 16-bit 44,1 kHz, Dolby Pro Logic, format 16:9"
         },
         "name": "Nintendo 64",
         "storage": {
@@ -2184,11 +2184,10 @@
     },
     {
         "advantages": [
-            "Primul cu stick analogic ca dotare standard.",
-            "Porturi pentru patru jucători integrate nativ.",
-            "Timp de încărcare aproape inexistent datorită cartușelor.",
-            "Filtrare triliniară pentru texturi netede și anti-aliasing.",
-            "Bibliotecă cu jocuri de înaltă calitate și inovații majore."
+            "Ecran color",
+            "Compatibilitate retroactivă GB",
+            "Pokémon Aur/Argint",
+            "Durata bună de viață a bateriei"
         ],
         "image": "assets/images/consoles/game-boy-color.webp",
         "memory": {
@@ -2198,11 +2197,9 @@
             "capacity": "32 KB"
         },
         "disadvantages": [
-            "Capacitate limitată: cartuș de 64 MB față de CD de 650 MB.",
-            "Costurile ridicate de producție au crescut prețurile jocurilor.",
-            "Înșederea dezvoltatorilor terți (Square, Enix migrează către Sony).",
-            "Bibliotecă mică: doar 388 de titluri oficiale.",
-            "Compresie agresivă pentru texturi și sunet, fără FMV."
+            "Fără iluminare din spate",
+            "Hardware modest",
+            "Actualizare incrementală"
         ],
         "release": 1998,
         "models": [],
@@ -2222,7 +2219,7 @@
         },
         "name": "Game Boy Color",
         "technologies": {
-            "other": "Stick analogic standard, 4 porturi player, audio pe 16 biți și 44,1 kHz, Dolby Pro Logic, format 16:9",
+            "other": "Infraroșu",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "Game Boy"
@@ -2238,7 +2235,7 @@
         "gpu": {
             "frequency": "N/A",
             "architecture": "LCD personalizat",
-            "capabilities": "Z-buffer, AA, filtrare triliniară, memorie unificată",
+            "capabilities": "40 de sprite-uri",
             "units": "N/A",
             "tflops": "N/A"
         },
@@ -2252,15 +2249,14 @@
     {
         "image": "assets/images/consoles/neo-geo-pocket.webp",
         "advantages": [
-            "Ecran color",
-            "Compatibilitate retroactivă GB",
-            "Pokémon Aur/Argint",
-            "Durata bună de viață a bateriei"
+            "Joystick excelent cu clic",
+            "Durata lungă de viață a bateriei",
+            "Jocuri SNK"
         ],
         "disadvantages": [
-            "Fără iluminare din spate",
-            "Hardware modest",
-            "Actualizare incrementală"
+            "Numai monocrom",
+            "Durata de viață scurtă",
+            "Bibliotecă mică"
         ],
         "memory": {
             "bandwidth": "N/A",
@@ -2289,7 +2285,7 @@
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "Joystick cu clic mecanic"
+            "other": "Joystick cu microcontacte (clicky)"
         },
         "name": "Neo Geo Pocket",
         "storage": {
@@ -2298,7 +2294,7 @@
             "type": "Cartuș"
         },
         "gpu": {
-            "capabilities": "40 de sprite-uri",
+            "capabilities": "64 de sprite-uri",
             "tflops": "N/A",
             "units": "N/A",
             "frequency": "N/A",
@@ -2331,21 +2327,21 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Modem integrat (33.6k/56k), VMU, Windows CE, NAOMI arcade hardware"
+            "other": "Modem integrat (33,6k/56k), VMU, Windows CE, hardware arcade NAOMI"
         },
         "gpu": {
             "frequency": "100 MHz",
             "architecture": "NEC PowerVR2 CLX2",
             "units": "3–7 mil. poligoane/s",
             "tflops": "N/A",
-            "capabilities": "64 sprite-uri"
+            "capabilities": "T&L, randare amânată (deferred rendering)"
         },
         "manufacturer": "Sega",
         "generation": 6,
         "advantages": [
-            "Joystick excelent cu clic",
-            "Durata lungă de viață a bateriei",
-            "Jocuri SNK",
+            "Prima consolă cu modem integrat și jocuri online",
+            "VMU revoluționar: ecran, mini-jocuri portabile, salvări",
+            "Arhitectură standard care permite portări arcade perfecte",
             "Bibliotecă creativă și experimentală (peste 600 de jocuri)",
             "Jocuri emblematice: Sonic Adventure, Shenmue, PSO, Soulcalibur"
         ],
@@ -2357,11 +2353,11 @@
             "capacity": "16 MB + 8 MB video + 2 MB audio"
         },
         "disadvantages": [
-            "Numai monocrom",
-            "Durata de viață scurtă",
-            "Bibliotecă mică",
-            "Fără protecție DRM: piraterie ușoară și exploit MIL-CD",
-            "Pierderile financiare au forțat retragerea în 15 luni"
+            "Anunțul PS2 cu DVD integrat i-a distrus perspectivele",
+            "Lipsa suportului Electronic Arts și a jocurilor sportive",
+            "Format GD-ROM vs. capacitate limitată a DVD-urilor",
+            "Fără protecție DRM: piraterie ușoară și exploatare MIL-CD",
+            "Pierderile financiare au obligat la retragere în termen de 15 luni"
         ],
         "cpu": {
             "frequency": "200 MHz",
@@ -2397,7 +2393,7 @@
         },
         "name": "Neo Geo Pocket Color",
         "technologies": {
-            "other": "Modem integrat (33.6k/56k), VMU, Windows CE, hardware arcade NAOMI",
+            "other": "Conectivitate Dreamcast",
             "vrr": false,
             "backwards_compatibility": "NGP",
             "ray_tracing": false
@@ -2413,7 +2409,7 @@
         "gpu": {
             "frequency": "N/A",
             "architecture": "Personalizat",
-            "capabilities": "T&L, randare amânată",
+            "capabilities": "64 de sprite-uri",
             "units": "N/A",
             "tflops": "N/A"
         },
@@ -2429,10 +2425,10 @@
         },
         "id": "neo-geo-pocket-color",
         "advantages": [
-            "Prima consolă cu modem integrat și jocuri online",
-            "VMU revoluționar: ecran, jocuri portabile, salvări",
-            "Arhitectură standard care permite porturi arcade perfecte",
-            "Bibliotecă creativă și experimentală (peste 600 de jocuri)"
+            "Ecran color",
+            "Joystick superb",
+            "Jocuri de luptă excelente",
+            "Conectivitate Dreamcast"
         ],
         "image": "assets/images/consoles/neo-geo-pocket-color.webp",
         "memory": {
@@ -2442,11 +2438,9 @@
             "bus": "8-bit"
         },
         "disadvantages": [
-            "Anunț PS2 cu DVD integrat distrus perspective",
-            "Lipsa suportului Electronic Arts și a jocurilor sportive",
-            "Format GD-ROM vs. capacitate limitată a DVD-urilor",
-            "Fără protecție DRM: piraterie ușoară și exploatare MIL-CD",
-            "Pierderile financiare au obligat la retragere în termen de 15 luni"
+            "Bibliotecă mică",
+            "Fără iluminare din spate",
+            "SNK a dat faliment"
         ],
         "dimensions": {
             "width_mm": 125,
@@ -2486,15 +2480,14 @@
             "capacity": "16 KB"
         },
         "disadvantages": [
-            "Bibliotecă mică",
-            "Fără iluminare din spate",
-            "SNK a dat faliment"
+            "Numai monocrom",
+            "Numai Japonia",
+            "Fără localizare"
         ],
         "advantages": [
-            "Ecran color",
-            "Joystick superb",
-            "Jocuri de luptă excelente",
-            "Conectivitate Dreamcast"
+            "Design ultra-subțire",
+            "O baterie AA (30h+)",
+            "Orientare rotativă"
         ],
         "image": "assets/images/consoles/wonderswan.webp",
         "manufacturer": "Bandai",
@@ -2502,7 +2495,7 @@
         "gpu": {
             "frequency": "N/A",
             "architecture": "Personalizat",
-            "capabilities": "64 sprite-uri",
+            "capabilities": "128 de sprite-uri",
             "tflops": "N/A",
             "units": "N/A"
         },
@@ -2514,7 +2507,7 @@
         "technologies": {
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
-            "other": "Joc vertical/orizontal",
+            "other": "Joc pe verticală/orizontală",
             "vrr": false
         },
         "name": "WonderSwan",
@@ -2540,16 +2533,16 @@
             "bandwidth": "3.2 GB/s"
         },
         "disadvantages": [
-            "Numai monocrom",
-            "Numai Japonia",
-            "Fără localizare"
+            "Arhitectura Emotion Engine era dificilă pentru echipele mici",
+            "Jocul online a venit mai târziu decât la rivali",
+            "Modelele originale necesitau Network Adaptor pentru Ethernet"
         ],
         "advantages": [
-            "Design ultra-subțire",
-            "O baterie AA (30h+)",
-            "Orientare rotativă",
-            "Bibliotecă uriașă, peste 3.800 de titluri",
-            "Durată de viață excepțională, de 13 ani"
+            "Cea mai vândută consolă din istorie, peste 160 de milioane de unități",
+            "Playerul DVD integrat a accelerat adoptarea formatului",
+            "Compatibilitate PS1 cu peste 1.100 de jocuri",
+            "Bibliotecă masivă, peste 3.800 de titluri",
+            "Durată de viață excepțională de 13 ani"
         ],
         "image": "assets/images/consoles/ps2.webp",
         "id": "playstation-2",
@@ -2575,7 +2568,7 @@
         "gpu": {
             "tflops": "N/A",
             "units": "N/A",
-            "capabilities": "128 sprite-uri",
+            "capabilities": "N/A",
             "frequency": "147 MHz",
             "architecture": "Graphics Synthesizer"
         },
@@ -2651,15 +2644,15 @@
             "capacity": "256 KB + 96 KB VRAM"
         },
         "disadvantages": [
-            "Arhitectura Emotion Engine a fost dificilă pentru echipele mici",
-            "Online-ul a apărut mai târziu decât rivalii",
+            "Fără iluminare din spate (original)",
+            "Ecran mic",
             "Baterii AA"
         ],
         "advantages": [
-            "Consola cea mai bine vândută, peste 160 de milioane de unități",
-            "Playerul DVD integrat a accelerat adoptarea formatului",
-            "Bibliotecă vastă, peste 3.800 de titluri",
-            "Durata de viață excepțională de 13 ani"
+            "Grafică aproape SNES",
+            "Compatibilitate retroactivă GB/GBC",
+            "Bibliotecă excelentă",
+            "Factor de formă ergonomic"
         ],
         "image": "assets/images/consoles/game-boy-advance.webp",
         "manufacturer": "Nintendo",
@@ -2680,7 +2673,7 @@
             "ray_tracing": false,
             "backwards_compatibility": "Game Boy/Color",
             "vrr": false,
-            "other": "Redare DVD, Adaptor de rețea, EyeToy"
+            "other": "Conectivitate GameCube (GC Link)"
         },
         "name": "Game Boy Advance",
         "output_video": {
@@ -2703,7 +2696,7 @@
     },
     {
         "gpu": {
-            "capabilities": "128 sprite-uri, rotație",
+            "capabilities": "T&L",
             "units": "6–12 mil. poligoane/s",
             "tflops": "N/A",
             "frequency": "162 MHz",
@@ -2727,7 +2720,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "WaveBird (RF), GBA link, Game Boy Player"
+            "other": "WaveBird (RF), conectivitate GBA, Game Boy Player"
         },
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 2000, PlayStation 2 dominase deja piața cu DVD integrat și o bibliotecă masivă moștenită de la PS1. Microsoft anunțase Xbox, primul său concurent direct pe piața consolelor. Nintendo, cu N64 apropiindu-se de retragere, trebuia să răspundă cu o consolă de a șasea generație capabilă să concureze cu ambii rivali, menținând în același timp identitatea sa de platformă centrată pe gameplay.<br><br><strong>Dezvoltarea Consolei</strong><br><br>GameCube era proiectul „Dolphin”, dezvoltat în parteneriat cu ArtX și IBM. CPU-ul IBM Gekko la 485 MHz și GPU-ul ATI Flipper la 162 MHz, susținute de 24 MB MoSys 1T-SRAM RAM, 3 MB video și 16 MB A/D Buffer, ofereau performanțe reale de 6–12 milioane de poligoane pe secundă. Consola a abandonat cartușele în favoarea GameCube Game Disc (8 cm, 1,5 GB) — un format proprietar care prevene pirateria, dar limita capacitatea față de DVD. Designul cuboid de 11,4×15×16 cm includea o mâneră pentru portabilitate. Controlerul reinventa ergonomia: butonul A supradimensionat în centru, trigger-e analogice L/R și C-Stick. WaveBird (2002) a introdus wireless prin RF fără linie vizuală.<br><br><strong>Lansare</strong><br><br>GameCube a fost lansat în Japonia pe 14 septembrie 2001, în America de Nord pe 18 noiembrie 2001 și în Europa pe 3 mai 2002, la prețul de 199 USD. Super Smash Bros. Melee ca titlu de lansare a demonstrat performanța grafică. Conectivitatea cu Game Boy Advance — GBA ca ecran secundar — și Game Boy Player pentru rularea jocurilor portabile pe TV au completat ecosistemul.<br><br><strong>Impact pe Piață</strong><br><br>GameCube a vândut aproximativ 22 de milioane de unități, terminând generația pe locul trei după PS2 (160+ milioane) și Xbox (24 de milioane). Biblioteca includea titluri excepționale — Super Smash Bros. Melee, Mario Kart: Double Dash!!, The Wind Waker, Resident Evil 4 și Luigi's Mansion — dar absența DVD-ului video a slăbit poziționarea multimedia, iar avantajul temporal al PS2 a erodat atractivitatea pentru publicul larg. Percepția de „jucărie” a limitat atragerea demografiei adulte.<br><br><strong>Moștenire</strong><br><br>GameCube a fost ultima consolă Nintendo care a concurat direct pe specificații hardware brute. Lecțiile sale au dus la strategia „Ocean Albastru” a companiei — în loc să concureze pe putere, Nintendo a ales inovarea gameplay-ului prin Wii. Controlerul GameCube este apreciat și astăzi pentru ergonomia sa, iar Super Smash Bros. Melee rămâne unul dintre cele mai jucate titluri competitive din istoria consolelor.",
         "id": "nintendo-gamecube",
@@ -2756,18 +2749,18 @@
             "capacity": "24 MB (principală) + 3 MB (video) + 16 MB (buffer A/D)"
         },
         "disadvantages": [
-            "Fără iluminare din spate (original)",
-            "Ecran mic",
-            "Baterii AA",
-            "Avantajul de lansare al PS2 și compatibilitatea cu PS1",
-            "Atenție împărțită între GameCube și Game Boy Advance"
+            "Fără redare DVD, într-o piață dominată de DVD-uri",
+            "Discurile de 1,5 GB au forțat jocurile pe două discuri",
+            "Percepția de jucărie a atracției limitate pentru adulți",
+            "Avantajul lansării PS2 și compatibilitatea cu PS1",
+            "Focalizarea separată între GameCube și Game Boy Advance"
         ],
         "advantages": [
-            "Grafică aproape SNES",
-            "Compatibilitate retroactivă GB/GBC",
-            "Bibliotecă excelentă",
-            "Factor de formă ergonomic",
-            "Conectivitate GBA și Game Boy Player pentru biblioteca portabilă"
+            "Preț de lansare competitiv (199 USD)",
+            "Hardware puternic, cu procesor de 485 MHz și GPU de 162 MHz",
+            "Controler ergonomic cu declanșatoare analogice și stick de comandă C",
+            "Bibliotecă solidă de jocuri first-party: Melee, Mario Kart, Wind Waker",
+            "Conectivitate GBA și Game Boy Player pentru bibliotecă portabilă"
         ],
         "image": "assets/images/consoles/nintendo-gamecube.webp",
         "dimensions": {
@@ -2779,11 +2772,11 @@
     },
     {
         "disadvantages": [
-            "Fără redare DVD, într-o piață dominată de DVD-uri",
-            "Discurile de 1,5 GB au forțat jocurile pe două discuri",
-            "Percepția de jucărie a atracției limitate pentru adulți",
-            "Avantajul lansării PS2 și compatibilitatea cu PS1",
-            "Focalizarea separată între GameCube și Game Boy Advance"
+            "Controller Duke - dimensiuni masive",
+            "Dimensiuni mari ale consolei",
+            "Pierderi financiare de 125 USD/unitate",
+            "Eșec comercial în Japonia",
+            "Condensator de ceas defect în unitățile timpurii"
         ],
         "memory": {
             "capacity": "64 MB",
@@ -2793,11 +2786,11 @@
         },
         "image": "assets/images/consoles/xbox.webp",
         "advantages": [
-            "Preț de lansare competitiv (199 USD)",
-            "Hardware puternic, cu procesor de 485 MHz și GPU de 162 MHz",
-            "Controler ergonomic cu declanșatoare analogice și stick de comandă C",
-            "Bibliotecă solidă de jocuri first-party: Melee, Mario Kart, Wind Waker",
-            "Conectivitate GBA și Game Boy Player pentru bibliotecă portabilă"
+            "Cea mai puternică consolă la lansare",
+            "Xbox Live - serviciu online revoluționar",
+            "Hard disk integrat de 8 GB",
+            "Arhitectură asemănătoare PC-ului, ușor de utilizat pentru dezvoltatori",
+            "Halo: Combat Evolved - o aplicație de succes definitorie"
         ],
         "id": "xbox",
         "release": 2001,
@@ -2824,7 +2817,7 @@
         "gpu": {
             "units": "4 pipeline-uri",
             "tflops": "~0.02 TFLOPS",
-            "capabilities": "T\\u0026L",
+            "capabilities": "T&L, PS",
             "architecture": "NVIDIA NV2A",
             "frequency": "233 MHz"
         },
@@ -2880,14 +2873,13 @@
             "architecture": "3D personalizat",
             "units": "N/A",
             "tflops": "N/A",
-            "capabilities": "T\\u0026L, PS"
+            "capabilities": "3D de bază"
         },
         "advantages": [
-            "Cea mai puternică consolă la lansare",
-            "Xbox Live - serviciu online revoluționar",
-            "Hard disk integrat de 8 GB",
-            "Arhitectură asemănătoare PC-ului, ușor de utilizat pentru dezvoltatori",
-            "Halo: Combat Evolved - o aplicație de succes definitorie"
+            "Ecran dublu cu atingere",
+            "Compatibilitate retroactivă GBA",
+            "Wi-Fi integrat",
+            "Microfon"
         ],
         "image": "assets/images/consoles/nintendo-ds.webp",
         "memory": {
@@ -2897,11 +2889,9 @@
             "bus": "16-bit"
         },
         "disadvantages": [
-            "Controller Duke - dimensiuni masive",
-            "Dimensiuni mari ale consolei",
-            "Pierderi financiare de 125 USD/unitate",
-            "Eșec comercial în Japonia",
-            "Condensator de ceas defect în unitățile timpurii"
+            "Grafică 3D limitată",
+            "Rezoluție scăzută",
+            "Construcție din plastic"
         ],
         "release": 2004,
         "models": [
@@ -2975,11 +2965,11 @@
         },
         "id": "psp",
         "advantages": [
-            "Ecran dublu cu atingere",
-            "Compatibilitate retroactivă GBA",
-            "Wi-Fi integrat",
-            "Microfon",
-            "Remote Play pentru conectarea la PlayStation 3"
+            "Peste 80 de milioane de unități vândute",
+            "Experiență multimedia completă (jocuri, filme UMD, muzică, internet)",
+            "Ecran lat de 4,3 inci de calitate superioară",
+            "Bibliotecă solidă cu francize AAA (God of War, GTA, MGS)",
+            "Redare la distanță pentru conectarea la PlayStation 3"
         ],
         "image": "assets/images/consoles/psp.webp",
         "memory": {
@@ -2989,10 +2979,10 @@
             "capacity": "32 MB (64 MB PSP-2000+)"
         },
         "disadvantages": [
-            "Grafică 3D limitată",
-            "Rezoluție scăzută",
-            "Construcție din plastic",
-            "Apariția smartphone-urilor (iPhone) a eliminat nevoia unui dispozitiv dedicat"
+            "Concurență pierdută în fața Nintendo DS (peste 150 de milioane de unități)",
+            "Probleme masive de piraterie prin intermediul firmware-ului personalizat",
+            "Format UMD lent abandonat pentru video",
+            "Ascensiunea smartphone-urilor (iPhone) a eliminat nevoia de dispozitive dedicate"
         ],
         "storage": {
             "type": "UMD (1.8 GB)",
@@ -3003,7 +2993,7 @@
         "technologies": {
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
-            "other": "Wi-Fi, Remote Play, XMB Interface, Browser Web",
+            "other": "Wi-Fi, Remote Play, interfață XMB, browser web",
             "vrr": false
         },
         "output_video": {
@@ -3015,7 +3005,7 @@
         "generation": 7,
         "manufacturer": "Sony",
         "gpu": {
-            "capabilities": "3D de bază",
+            "capabilities": "Grafică apropiată de PS2",
             "units": "N/A",
             "tflops": "N/A",
             "architecture": "Graphics Core",
@@ -3040,7 +3030,7 @@
         "gpu": {
             "frequency": "500 MHz",
             "architecture": "ATI Xenos",
-            "capabilities": "32 MB (64 MB PSP-2000+)",
+            "capabilities": "Shadere unificate, 10 MB eDRAM",
             "units": "240 de shadere",
             "tflops": "0.24 TFLOPS"
         },
@@ -3052,7 +3042,7 @@
         "name": "Xbox 360",
         "technologies": {
             "vrr": false,
-            "other": "Wi-Fi, Redare la distanță, Interfață XMB, Browser web",
+            "other": "Kinect",
             "ray_tracing": false,
             "backwards_compatibility": "Xbox (selectate)"
         },
@@ -3093,18 +3083,18 @@
             "bus": "128-bit"
         },
         "disadvantages": [
-            "Concurență pierdută în fața Nintendo DS (peste 150 de milioane de unități)",
-            "Probleme masive de piraterie prin intermediul firmware-ului personalizat",
-            "Format UMD lent abandonat pentru video",
-            "Ascensiunea smartphone-urilor (iPhone) a eliminat nevoia de dispozitive dedicate",
-            "Modelul original era zgomotos și se supraîncălzea"
+            "Inelul Roșu al Morții - rată ridicată de defecțiuni hardware",
+            "Costul reparării RROD: 1,15 miliarde de dolari",
+            "Stres termic GPU și probleme de lipire",
+            "DVD în loc de Blu-ray în comparație cu PS3",
+            "Modelul original este zgomotos și se supraîncălzește"
         ],
         "advantages": [
-            "Peste 80 de milioane de unități vândute",
-            "Experiență multimedia completă (jocuri, filme UMD, muzică, internet)",
-            "Ecran lat de 4,3 inci de calitate superioară",
-            "Bibliotecă solidă cu francize AAA (God of War, GTA, MGS)",
-            "Redare la distanță pentru conectarea la PlayStation 3"
+            "Xbox Live revoluționar - peste 30 de milioane de abonați până în 2011",
+            "Sistem de realizări - un nou standard industrial",
+            "Kinect - cel mai rapid dispozitiv electronic vândut",
+            "Xbox Live Arcade - platformă indie de pionierat",
+            "84 de milioane de unități vândute la nivel global"
         ],
         "image": "assets/images/consoles/xbox360.webp",
         "dimensions": {
@@ -3120,6 +3110,12 @@
                     "width_mm": 269,
                     "height_mm": 76,
                     "depth_mm": 220
+                },
+                {
+                    "label": "Xbox 360 E (2013)",
+                    "depth_mm": 254,
+                    "width_mm": 264,
+                    "height_mm": 67
                 }
             ],
             "weight_g": {
@@ -3131,7 +3127,7 @@
     },
     {
         "gpu": {
-            "capabilities": "Shadere unificate, 10 MB eDRAM",
+            "capabilities": "N/A",
             "units": "N/A",
             "tflops": "~0.01 TFLOPS",
             "frequency": "243 MHz",
@@ -3148,7 +3144,7 @@
         "name": "Nintendo Wii",
         "technologies": {
             "vrr": false,
-            "other": "Wii Remote, MotionPlus, Balance Board",
+            "other": "Telecomandă Wii, MotionPlus, Balance Board",
             "ray_tracing": false,
             "backwards_compatibility": "GameCube (RVL-001)"
         },
@@ -3182,11 +3178,10 @@
             }
         ],
         "disadvantages": [
-            "Inelul Roșu al Morții - rată ridicată de defecțiuni hardware",
-            "Costul reparării RROD: 1,15 miliarde de dolari",
-            "Stres termic GPU și probleme de lipire",
-            "DVD în loc de Blu-ray în comparație cu PS3",
-            "Modelul original este zgomotos și se supraîncălzește"
+            "Fără ieșire HD nativă",
+            "Serviciile online oficiale sunt închise",
+            "Unele revizii au eliminat suportul pentru GameCube",
+            "Mișcările repetitive pot cauza disconfort"
         ],
         "memory": {
             "capacity": "88 MB",
@@ -3196,11 +3191,10 @@
         },
         "image": "assets/images/consoles/nintendo-wii.webp",
         "advantages": [
-            "Xbox Live revoluționar - peste 30 de milioane de abonați până în 2011",
-            "Sistem de realizări - un nou standard industrial",
-            "Kinect - cel mai rapid dispozitiv electronic vândut",
-            "Xbox Live Arcade - platformă indie de pionierat",
-            "84 de milioane de unități vândute la nivel global"
+            "Controlul mișcării este intuitiv pentru publicul larg",
+            "Bibliotecă vastă cu titluri first-party foarte puternice",
+            "Modelul RVL-001 rulează nativ jocuri GameCube",
+            "Cost redus și opțiuni de modificare solide"
         ],
         "dimensions": {
             "width_mm": 157,
@@ -3221,10 +3215,10 @@
             "tflops": "0.23 TFLOPS"
         },
         "technologies": {
-            "other": "Telecomandă Wii, MotionPlus, placă de echilibru",
+            "other": "Blu-ray",
             "vrr": false,
             "ray_tracing": false,
-            "backwards_compatibility": "PS1/PS2 (modele timpurii)"
+            "backwards_compatibility": "PS1/PS2 (modelele timpurii)"
         },
         "name": "PlayStation 3",
         "storage": {
@@ -3239,11 +3233,11 @@
             "refresh": "60 Hz"
         },
         "disadvantages": [
-            "Fără ieșire HD nativă",
-            "Serviciile online oficiale sunt închise",
-            "Unele revizii au eliminat suportul pentru GameCube",
-            "Mișcările repetitive pot cauza disconfort",
-            "Vândută inițial în pierdere"
+            "Arhitectura Cell extrem de dificilă pentru dezvoltatori",
+            "Preț de lansare: 499-599 USD, considerat excesiv",
+            "Încălcare a securității PSN 2011: 77 de milioane de conturi compromise",
+            "Investiție în dezvoltarea celulelor: 400 de milioane de dolari",
+            "Inițial vândut cu pierdere financiară"
         ],
         "memory": {
             "capacity": "256 + 256 MB",
@@ -3253,10 +3247,10 @@
         },
         "image": "assets/images/consoles/ps3.webp",
         "advantages": [
-            "Controlul mișcării este intuitiv pentru publicul larg",
-            "Bibliotecă vastă cu titluri first-party foarte puternice",
-            "Modelul RVL-001 rulează nativ jocuri GameCube",
-            "Cost redus și opțiuni de modificare solide",
+            "Player Blu-ray integrat - catalizator format HD",
+            "Celula BE: performanță teoretică de 204,8 GFLOPS",
+            "PlayStation Network gratuit pentru multiplayer",
+            "Exclusivități legendare: Uncharted, The Last of Us",
             "87 de milioane de unități vândute"
         ],
         "id": "playstation-3",
@@ -3312,11 +3306,10 @@
     },
     {
         "advantages": [
-            "Player Blu-ray integrat - catalizator format HD",
-            "Celula BE: performanță teoretică de 204,8 GFLOPS",
-            "PlayStation Network gratuit pentru multiplayer",
-            "Exclusivități legendare: Uncharted, The Last of Us",
-            "87 de milioane de unități vândute"
+            "3D fără ochelari",
+            "Compatibilitate retroactivă DS",
+            "StreetPass",
+            "Bibliotecă vastă"
         ],
         "image": "assets/images/consoles/nintendo-3ds.webp",
         "memory": {
@@ -3326,11 +3319,9 @@
             "bus": "64-bit"
         },
         "disadvantages": [
-            "Arhitectura celulelor este extrem de dificilă pentru dezvoltatori",
-            "Preț de lansare: 499-599 USD, considerat excesiv",
-            "Încălcare a securității PSN 2011: 77 de milioane de conturi compromise",
-            "Investiție în dezvoltarea celulelor: 400 de milioane de dolari",
-            "Inițial vândut cu pierdere financiară"
+            "3D obositor pentru ochi",
+            "Hardware modest",
+            "Baterie slabă"
         ],
         "release": 2011,
         "models": [
@@ -3389,7 +3380,7 @@
         "manufacturer": "Nintendo",
         "generation": 8,
         "gpu": {
-            "capabilities": "256 MB GDDR3 VRAM",
+            "capabilities": "3D autostereoscopic",
             "tflops": "N/A",
             "units": "N/A",
             "frequency": "268 MHz",
@@ -3400,20 +3391,47 @@
                 {
                     "width_mm": 134,
                     "height_mm": 74,
-                    "depth_mm": 21.2
+                    "depth_mm": 21.2,
+                    "label": "3DS (2011)"
+                },
+                {
+                    "label": "3DS XL (2012)",
+                    "width_mm": 156,
+                    "height_mm": 93,
+                    "depth_mm": 22
+                },
+                {
+                    "label": "2DS (2013)",
+                    "depth_mm": 20.3,
+                    "width_mm": 144,
+                    "height_mm": 127
+                },
+                {
+                    "label": "New 3DS (2014)",
+                    "depth_mm": 21.6,
+                    "width_mm": 142,
+                    "height_mm": 80.6
                 },
                 {
                     "label": "New 3DS XL (2014)",
+                    "depth_mm": 21.5,
                     "width_mm": 160,
-                    "height_mm": 93.5,
-                    "depth_mm": 21.5
+                    "height_mm": 93.5
+                },
+                {
+                    "label": "New 2DS XL (2017)",
+                    "depth_mm": 20.8,
+                    "width_mm": 159.36,
+                    "height_mm": 86.36
                 }
             ],
             "weight_g": {
                 "original": 235,
                 "xl": 336,
                 "new_3ds": 253,
-                "new_3ds_xl": 329
+                "new_3ds_xl": 329,
+                "2ds": 260,
+                "new_2ds_xl": 260
             }
         }
     },
@@ -3424,7 +3442,7 @@
         "gpu": {
             "architecture": "PowerVR SGX543MP4+",
             "frequency": "200 MHz",
-            "capabilities": "3D autostereoscopic",
+            "capabilities": "Grafică apropiată de PS3",
             "tflops": "N/A",
             "units": "128 de nuclee"
         },
@@ -3453,17 +3471,17 @@
             "type": "RAM"
         },
         "disadvantages": [
-            "3D obositor pentru ochi",
-            "Hardware modest",
-            "Baterie slabă",
-            "A pierdut competiția cu smartphone-urile și cu Nintendo 3DS"
+            "Eșec comercial cu doar 15-16 milioane de unități vândute",
+            "Carduri de memorie proprietare extrem de scumpe (32 GB = 120 USD)",
+            "Sony a oprit dezvoltarea de jocuri AAA proprii în 2015",
+            "A pierdut concurența în fața smartphone-urilor și a Nintendo 3DS"
         ],
         "advantages": [
-            "3D fără ochelari",
-            "Compatibilitate retroactivă DS",
-            "StreetPass",
-            "Bibliotecă vastă",
-            "Comunitate activă de modding și homebrew în 2025–2026"
+            "Ecran OLED de 5 inci cu culori vibrante (modelul original)",
+            "Manete analogice duble și comenzi Sixaxis complete",
+            "Redare la distanță pentru streaming de jocuri de pe PS4",
+            "Ecosistem indie puternic și bibliotecă JRPG valoroasă",
+            "Comunitate activă de modding și homebrew în 2025-2026"
         ],
         "image": "assets/images/consoles/ps-vita.webp",
         "id": "ps-vita",
@@ -3513,14 +3531,14 @@
         "gpu": {
             "frequency": "550 MHz",
             "architecture": "AMD GX2",
-            "capabilities": "512 MB",
+            "capabilities": "N/A",
             "tflops": "0.35 TFLOPS",
             "units": "320 de shadere"
         },
         "technologies": {
             "backwards_compatibility": "Wii",
             "ray_tracing": false,
-            "other": "Ecran tactil frontal + touchpad complet, Sixaxis, Redare de la distanță PS4/PS3",
+            "other": "GamePad 6,2 inchi (480p), Off-TV Play, gameplay asimetric",
             "vrr": false
         },
         "name": "Nintendo Wii U",
@@ -3536,9 +3554,9 @@
             "refresh": "60 Hz"
         },
         "disadvantages": [
-            "Eșec comercial cu doar 15-16 milioane de unități vândute",
-            "Carduri de memorie proprietare extrem de scumpe (32 GB = 120 USD)",
-            "Am pierdut concurența în fața smartphone-urilor și a Nintendo 3DS",
+            "Marketingul confuz a limitat adoptarea",
+            "Vânzările au rămas mult sub așteptări",
+            "Asistența din partea terților a fost limitată",
             "Autonomia bateriei GamePad-ului este modestă"
         ],
         "memory": {
@@ -3549,11 +3567,9 @@
         },
         "image": "assets/images/consoles/nintendo-wii-u.webp",
         "advantages": [
-            "Ecran OLED de 5 inci cu culori vibrante (modelul original)",
-            "Manete analogice duble și comenzi Sixaxis complete",
-            "Redare la distanță pentru streaming de jocuri de pe PS4",
-            "Ecosistem indie puternic și bibliotecă JRPG valoroasă",
-            "Comunitate activă de modding și homebrew în 2025-2026"
+            "Permite jocul Off-TV direct pe ecranul GamePad-ului",
+            "Compatibilă cu jocurile și accesoriile Wii",
+            "Bibliotecă first-party valoroasă pentru ecosistemul Nintendo"
         ],
         "id": "nintendo-wii-u",
         "release": 2012,
@@ -3622,16 +3638,16 @@
         "manufacturer": "Sony",
         "image": "assets/images/consoles/ps4.webp",
         "advantages": [
-            "Permite redarea în afara televizorului direct pe GamePad",
-            "Bibliotecă proprie valoroasă pentru ecosistemul Nintendo",
+            "Bibliotecă masivă la cost redus",
+            "Încă rulează titluri importante cross-generation",
             "Exclusivități Sony puternice și variate",
-            "Punct de intrare accesibil în PlayStation VR"
+            "Punct de acces accesibil pentru PlayStation VR"
         ],
         "disadvantages": [
-            "Marketingul confuz a limitat adoptarea",
-            "Vânzările au rămas mult sub așteptări",
-            "Asistența din partea terților a fost limitată",
-            "Autonomia bateriei GamePad-ului este modestă"
+            "Timp lung de încărcare pe HDD",
+            "Ventilator zgomotos în jocuri solicitante",
+            "Rată de cadre instabilă în noile titluri competitive",
+            "Unele servere cu servicii live se vor închide în 2026"
         ],
         "memory": {
             "bus": "256-bit",
@@ -3699,7 +3715,7 @@
         },
         "technologies": {
             "vrr": false,
-            "other": "Orbis OS, Share Play, PS VR",
+            "other": "Intrare HDMI, Kinect 2.0, Blu-ray 4K UHD (S/X)",
             "ray_tracing": false,
             "backwards_compatibility": "Xbox original + Xbox 360 (selectate)"
         },
@@ -3717,13 +3733,13 @@
             "frequency": "853 MHz",
             "units": "12 CUs",
             "tflops": "1.3 TFLOPS",
-            "capabilities": "Calcul"
+            "capabilities": "N/A"
         },
         "advantages": [
-            "Bibliotecă masivă la cost redus",
-            "Încă rulează titluri importante cross-generation",
-            "Exclusivități Sony puternice și variate",
-            "Punct de acces accesibil pentru PlayStation VR"
+            "Preț accesibil la mâna a doua pentru intrarea în ecosistemul Xbox",
+            "Rulează jocuri fizice ieftine pe piața locală",
+            "Funcționează excelent ca centru media pentru sufragerie",
+            "Compatibilitate retroactivă între trei generații Xbox"
         ],
         "image": "assets/images/consoles/xbox-one.webp",
         "memory": {
@@ -3733,10 +3749,10 @@
             "bus": "256-bit"
         },
         "disadvantages": [
-            "Timp lung de încărcare pe HDD",
-            "Ventilator zgomotos în jocuri solicitante",
-            "Rată de cadre instabilă în noile titluri competitive",
-            "Unele servere cu servicii live se vor închide în 2026"
+            "Timpi lungi de încărcare din cauza HDD-ului mecanic",
+            "Nu mai primește majoritatea lansărilor noi",
+            "Îi lipsește funcția modernă de Reluare rapidă",
+            "Modelul original este voluminos și mai greu de integrat"
         ],
         "release": 2013,
         "models": [
@@ -3784,12 +3800,19 @@
                     "width_mm": 300,
                     "height_mm": 60,
                     "depth_mm": 230
+                },
+                {
+                    "label": "Xbox One S All-Digital Edition (2019, same chassis as Xbox One S)",
+                    "depth_mm": 220,
+                    "width_mm": 295,
+                    "height_mm": 64
                 }
             ],
             "weight_g": {
                 "original": 3560,
                 "s": 2900,
-                "x": 3810
+                "x": 3810,
+                "s_all_digital": 2450
             }
         }
     },
@@ -3847,16 +3870,16 @@
         "id": "nintendo-switch",
         "image": "assets/images/consoles/nintendo-switch.webp",
         "advantages": [
-            "Preț accesibil la mâna a doua pentru intrarea în ecosistemul Xbox",
-            "Rulează jocuri fizice ieftine pe piața locală",
-            "Funcționează excelent ca centru media pentru sufragerie",
-            "Compatibilitate retroactivă între trei generații Xbox"
+            "Concept hibrid matur, cu schimbare instantanee a modului",
+            "Bibliotecă proprie foarte puternică și variată",
+            "Piață second-hand accesibilă pentru hardware și accesorii",
+            "Ecosistem solid pentru jocuri indie și locale"
         ],
         "disadvantages": [
-            "Timpi lungi de încărcare din cauza HDD-ului mecanic",
-            "Nu mai primește majoritatea lansărilor noi",
-            "Îi lipsește funcția modernă de Reluare rapidă",
-            "Modelul original este voluminos și mai greu de integrat"
+            "Prețurile jocurilor Nintendo scad rareori semnificativ",
+            "Cipul Tegra X1 este depășit din punct de vedere tehnologic",
+            "Driftul Joy-Con rămâne o problemă recurentă",
+            "Performanța este inferioară PC-urilor portabile moderne"
         ],
         "memory": {
             "capacity": "4 GB",
@@ -3877,6 +3900,12 @@
                     "width_mm": 208,
                     "height_mm": 91.1,
                     "depth_mm": 13.9
+                },
+                {
+                    "label": "Nintendo Switch OLED (handheld mode, 2021)",
+                    "depth_mm": 14,
+                    "width_mm": 242,
+                    "height_mm": 102
                 }
             ],
             "weight_g": {
@@ -3888,10 +3917,10 @@
     },
     {
         "advantages": [
-            "Concept hibrid matur, cu schimbare instantanee a modului",
-            "Bibliotecă proprie foarte puternică și variată",
-            "Piață second-hand accesibilă pentru hardware și accesorii",
-            "Ecosistem solid pentru jocuri indie și locale"
+            "Compatibilitate foarte mare cu biblioteca PS4",
+            "SSD reduce semnificativ timpii de încărcare",
+            "DualSense oferă feedback haptic și declanșatoare adaptive",
+            "PS5 Pro suportă mai bine 4K la 60-120 FPS"
         ],
         "image": "assets/images/consoles/ps5.webp",
         "memory": {
@@ -3901,10 +3930,10 @@
             "bandwidth": "448 GB/s"
         },
         "disadvantages": [
-            "Prețurile jocurilor Nintendo scad rareori semnificativ",
-            "Cipul Tegra X1 este depășit din punct de vedere tehnologic",
-            "Driftul Joy-Con rămâne o problemă recurentă",
-            "Performanța este inferioară PC-urilor portabile moderne"
+            "PS5 Pro are un preț ridicat în comparație cu modelul standard",
+            "Unitatea optică este opțională pe PS5 Pro",
+            "PS VR2 are o adoptare limitată a software-ului",
+            "PlayStation Portal depinde de o conexiune Wi-Fi stabilă"
         ],
         "cpu": {
             "cores": "8C/16T",
@@ -3943,17 +3972,17 @@
         "storage": {
             "type": "SSD NVMe personalizat de 825 GB/1 TB (PS5), 2 TB (PS5 Pro)",
             "interface": "PCIe 4.0",
-            "speed": "5.5 GB/s (raw), 8-9 GB/s efectiv (compresie)"
+            "speed": "5,5 GB/s (brut), 8-9 GB/s efectiv (compresie)"
         },
         "name": "PlayStation 5",
         "technologies": {
-            "other": "Tempest 3D AudioTech, DualSense cu feedback haptic și trigger-e adaptive, Wi-Fi 6/7",
+            "other": "Tempest 3D AudioTech, feedback haptic și triggere adaptive DualSense, Wi-Fi 6/7",
             "vrr": true,
             "backwards_compatibility": "PS4 (peste 99% din bibliotecă)",
             "ray_tracing": true
         },
         "gpu": {
-            "capabilities": "Ray tracing avansat (de 2-3 ori mai rapid pe Pro), PSSR",
+            "capabilities": "Ray tracing avansat (de 2-3x mai rapid pe Pro), PSSR",
             "units": "36 CU (PS5), cu +45% performanță pe PS5 Pro",
             "tflops": "10.28 TFLOPS (PS5)",
             "frequency": "2.23 GHz",
@@ -3974,6 +4003,12 @@
                     "width_mm": 96,
                     "height_mm": 358,
                     "depth_mm": 216
+                },
+                {
+                    "label": "PS5 Pro (CFI-7000, 2024)",
+                    "depth_mm": 216,
+                    "width_mm": 89,
+                    "height_mm": 388
                 }
             ],
             "weight_g": {
@@ -3990,7 +4025,7 @@
         "gpu": {
             "architecture": "RDNA 2",
             "frequency": "1.825 GHz",
-            "capabilities": "16 GB",
+            "capabilities": "RT, mesh, VRS",
             "tflops": "12 TFLOPS",
             "units": "52 CUs"
         },
@@ -3999,7 +4034,7 @@
             "backwards_compatibility": "Xbox/360/One",
             "ray_tracing": true,
             "vrr": true,
-            "other": "Tempest 3D AudioTech, declanșatoare haptice/adaptive DualSense, Wi-Fi 6/7"
+            "other": "Quick Resume"
         },
         "storage": {
             "speed": "2.4 GB/s",
@@ -4029,10 +4064,9 @@
             "proces_nm": "7 nm"
         },
         "disadvantages": [
-            "PS5 Pro are un preț ridicat în comparație cu modelul standard",
-            "Unitatea optică este opțională pe PS5 Pro",
-            "PS VR2 are o adoptare limitată a software-ului",
-            "PlayStation Portal depinde de o conexiune Wi-Fi stabilă"
+            "SSD mai lent decât PS5",
+            "Puține exclusivități la lansare",
+            "Design polarizantă"
         ],
         "memory": {
             "bus": "320-bit",
@@ -4042,10 +4076,10 @@
         },
         "image": "assets/images/consoles/xbox-series-x.webp",
         "advantages": [
-            "Compatibilitate foarte mare cu biblioteca PS4",
-            "SSD reduce semnificativ timpii de încărcare",
-            "DualSense oferă feedback haptic și declanșatoare adaptive",
-            "PS5 Pro suportă mai bine 4K la 60-120 FPS"
+            "12 TFLOPS - cel mai puternic",
+            "Game Pass, valoare excelentă",
+            "Compatibilitate extinsă cu versiunile anterioare",
+            "Stocare standard de 1 TB"
         ],
         "dimensions": {
             "width_mm": 151,
@@ -4056,10 +4090,10 @@
     },
     {
         "advantages": [
-            "12 TFLOPS - cel mai puternic",
-            "Game Pass, valoare excelentă",
-            "Compatibilitate extinsă cu versiunile anterioare",
-            "Stocare standard de 1 TB"
+            "Preț accesibil",
+            "Compact și silențios",
+            "Game Pass inclus",
+            "Generație următoare cu buget redus"
         ],
         "image": "assets/images/consoles/xbox-series-s.webp",
         "memory": {
@@ -4069,9 +4103,9 @@
             "bandwidth": "224 GB/s"
         },
         "disadvantages": [
-            "SSD mai lent decât PS5",
-            "Puține exclusivități la lansare",
-            "Design polarizantă"
+            "Doar 4 TFLOPS",
+            "Fără disc optic",
+            "Spațiu de stocare limitat de 512 GB"
         ],
         "cpu": {
             "frequency": "3.6 GHz",
@@ -4107,7 +4141,7 @@
         "technologies": {
             "backwards_compatibility": "Xbox One",
             "ray_tracing": true,
-            "other": "All-Digital",
+            "other": "Exclusiv digitală (All-Digital)",
             "vrr": true
         },
         "name": "Xbox Series S",
@@ -4116,7 +4150,7 @@
             "frequency": "1.565 GHz",
             "tflops": "4 TFLOPS",
             "units": "20 CUs",
-            "capabilities": "RT, plasă, VRS"
+            "capabilities": "RT, VRS"
         },
         "manufacturer": "Microsoft",
         "generation": 9,
@@ -4144,11 +4178,11 @@
             "frequency": "N/A"
         },
         "disadvantages": [
-            "Doar 4 TFLOPS",
-            "Fără disc optic",
-            "Spațiu de stocare limitat de 512 GB",
-            "Risc persistent de stick drift la Joy-Con",
-            "Prețul ecranului ridică așteptările de calitate"
+            "Preț ridicat (449,99 USD)",
+            "Jocuri premium scumpe (până la 80 USD)",
+            "Autonomie limitată a bateriei (2-6,5 ore)",
+            "Risc persistent de drift la stick-urile Joy-Con",
+            "Prețul ridică așteptări mari față de ecranul LCD"
         ],
         "memory": {
             "capacity": "12 GB",
@@ -4158,19 +4192,19 @@
         },
         "image": "assets/images/consoles/nintendo-switch-2.webp",
         "advantages": [
-            "Preț accesibil",
-            "Compact și silențios",
-            "Game Pass inclus",
-            "Generație următoare cu buget redus",
+            "Integrare socială avansată prin GameChat",
+            "Ecran LCD de 7,9 inchi cu rată de reîmprospătare de 120 Hz",
+            "Ray Tracing și DLSS pentru performanță 4K",
+            "Joy-Con magnetice cu acces rapid la GameChat",
             "Compatibilitate extinsă cu biblioteca Switch 1",
-            "Suport rabatabil robust"
+            "Suport (kickstand) cu design robust"
         ],
         "generation": 9,
         "manufacturer": "Nintendo",
         "gpu": {
-            "units": "1.536 de nuclee CUDA",
+            "units": "1.536 nuclee CUDA",
             "tflops": "N/A",
-            "capabilities": "RT, VRS",
+            "capabilities": "Ray Tracing, DLSS, VRR",
             "architecture": "NVIDIA Ampere",
             "frequency": "N/A"
         },
@@ -4178,7 +4212,7 @@
             "ray_tracing": true,
             "backwards_compatibility": "Nintendo Switch (prima generație)",
             "vrr": true,
-            "other": "Joy-Con magnetice, GameChat (voce/video/partajare ecran), motor de decompresie a fișierelor, Wi-Fi 6, Bluetooth 5.2"
+            "other": "Joy-Con magnetice, GameChat (voce/video/partajare ecran), motor de decompresie hardware, Wi-Fi 6, Bluetooth 5.2"
         },
         "name": "Nintendo Switch 2",
         "storage": {

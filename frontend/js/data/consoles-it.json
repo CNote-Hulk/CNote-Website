@@ -80,14 +80,14 @@
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "chip LSI, circuiti integrati, uscita RF, partitura digitale"
+            "other": "Chip LSI, circuiti integrati, uscita RF, punteggio digitale"
         },
         "gpu": {
             "architecture": "Analogico",
             "frequency": "N/A",
             "units": "N/A",
             "tflops": "N/A",
-            "capabilities": "Display in bianco e nero, partitura digitale, sintesi audio"
+            "capabilities": "Display in bianco e nero, punteggio digitale, sintesi audio"
         },
         "generation": 1,
         "manufacturer": "Atari",
@@ -389,7 +389,7 @@
             "architecture": "Intel 8244/8245",
             "tflops": "N/A",
             "units": "Personalizzato",
-            "capabilities": "128 byte"
+            "capabilities": "4 sprite 8×8, 16 colori, caratteri bitmap"
         },
         "generation": 2,
         "manufacturer": "Magnavox",
@@ -424,7 +424,7 @@
         "gpu": {
             "units": "8 sprite hardware",
             "tflops": "N/A",
-            "capabilities": "1456 byte",
+            "capabilities": "Campo di gioco a tile, 16 colori",
             "frequency": "N/A",
             "architecture": "STIC (chip di interfaccia televisiva standard)"
         },
@@ -518,9 +518,9 @@
         "gpu": {
             "units": "N/A",
             "tflops": "N/A",
-            "capabilities": "LCD da 16×16 pixel",
+            "capabilities": "LCD 16×16 pixel",
             "frequency": "N/A",
-            "architecture": "LCD direct"
+            "architecture": "LCD diretto"
         },
         "storage": {
             "type": "Cartuccia ROM",
@@ -555,7 +555,7 @@
             "architecture": "ANTIC/GTIA",
             "units": "Personalizzato",
             "tflops": "N/A",
-            "capabilities": "Giocatore/missile"
+            "capabilities": "Grafica player/missile"
         },
         "generation": 2,
         "manufacturer": "Atari",
@@ -763,7 +763,7 @@
             "type": "Cartuccia"
         },
         "technologies": {
-            "other": "Famicom Disk System, D-pad, Rigoroso controllo di qualità della libreria",
+            "other": "Famicom Disk System, D-pad, rigoroso controllo di qualità del catalogo",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -833,7 +833,7 @@
         },
         "technologies": {
             "vrr": false,
-            "other": "Interruttore RF, Sega My Card (con raccoglitore di carte), SN76489AN",
+            "other": "Interruttore RF, Sega My Card (con Card Catcher), SN76489AN",
             "backwards_compatibility": "N/A",
             "ray_tracing": false
         },
@@ -947,7 +947,7 @@
             "speed": "N/A"
         },
         "technologies": {
-            "other": "D-pad, Zapper, ROB, 10NES, Sigiliul Oficial de Calitate",
+            "other": "D-pad, Zapper, R.O.B., 10NES, Sigillo Ufficiale di Qualità Nintendo",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -962,7 +962,7 @@
         "manufacturer": "Nintendo",
         "generation": 3,
         "gpu": {
-            "capabilities": "256×240, 54 colori, max. 25 simultanei",
+            "capabilities": "256×240, 54 colori, max 25 simultanei",
             "units": "Personalizzato",
             "tflops": "N/A",
             "frequency": "5.37 MHz",
@@ -990,7 +990,7 @@
             "ray_tracing": false,
             "backwards_compatibility": "SG-1000",
             "vrr": false,
-            "other": "YM2413 FM (Giappone), Occhiali 3D SegaScope, Light Phaser, BIOS 8 KB, TMR SEGA"
+            "other": "YM2413 FM (Giappone), occhiali 3D SegaScope, Light Phaser, BIOS 8 KB, TMR SEGA"
         },
         "name": "Sega Master System",
         "storage": {
@@ -1075,7 +1075,7 @@
         "gpu": {
             "tflops": "N/A",
             "units": "Personalizzato",
-            "capabilities": "100 sprite, 256 colori, 25 colori per linea",
+            "capabilities": "100 sprite, 256 colori, 25 colori/linea",
             "architecture": "MARIA",
             "frequency": "7.16 MHz"
         },
@@ -1171,7 +1171,7 @@
         "generation": 4,
         "manufacturer": "NEC/Hudson",
         "gpu": {
-            "capabilities": "8 KB di RAM; fino a 2 MB indirizzabili",
+            "capabilities": "64 KB di VRAM, 64 sprite (max 16/linea), 512 colori (482 simultanei)",
             "units": "GPU dual a 16 bit",
             "tflops": "N/A",
             "architecture": "HuC6270 (VDC) + HuC6260 (VCE)",
@@ -1224,7 +1224,7 @@
             "La comunicazione tecnica è stata oscurata da un marketing aggressivo."
         ],
         "memory": {
-            "capacity": "64 KB di RAM + 64 KB di VRAM + 8 KB di RAM audio",
+            "capacity": "64 KB RAM + 64 KB VRAM + 8 KB RAM audio",
             "bus": "16-bit",
             "type": "RAM",
             "bandwidth": "N/A"
@@ -1326,7 +1326,7 @@
             "interface": "ROM"
         },
         "technologies": {
-            "other": "Cavo di collegamento",
+            "other": "Cavo Link",
             "vrr": false,
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
@@ -1500,7 +1500,7 @@
             "backwards_compatibility": "SMS (adattatore)",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Colore retroilluminato"
+            "other": "Schermo a colori retroilluminato"
         },
         "storage": {
             "interface": "ROM",
@@ -1547,11 +1547,11 @@
         "technologies": {
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
-            "other": "Parità MVS/AES, memory card JEIDA ver. 3, strisce di sprite",
+            "other": "Parità MVS/AES, scheda di memoria JEIDA ver. 3, strisce di sprite",
             "vrr": false
         },
         "storage": {
-            "interface": "ROM (max 330 Mb, in seguito oltre 700 Mb)",
+            "interface": "ROM (max 330 Mb, poi oltre 700 Mb)",
             "type": "Cartuccia",
             "speed": "N/A"
         },
@@ -1606,7 +1606,7 @@
         "memory": {
             "bandwidth": "N/A",
             "type": "RAM",
-            "bus": "24 bit (dati grafici)",
+            "bus": "24-bit (dati grafici)",
             "capacity": "64 KB"
         },
         "dimensions": {
@@ -1644,7 +1644,7 @@
             "type": "WRAM + VRAM + RAM audio",
             "bandwidth": "N/A",
             "bus": "16-bit",
-            "capacity": "128 KB di RAM, 64 KB di VRAM, 64 KB di RAM audio"
+            "capacity": "128 KB RAM, 64 KB VRAM, 64 KB RAM audio"
         },
         "disadvantages": [
             "Il lancio è avvenuto dopo i principali rivali a 16 bit.",
@@ -1664,7 +1664,7 @@
         "gpu": {
             "architecture": "PPU (doppia)",
             "frequency": "3.58 MHz",
-            "capabilities": "Mode 7, 32.768 colori (256 simultanei), 128 sprite",
+            "capabilities": "Modalità 7, 32.768 colori (256 simultanei), 128 sprite",
             "tflops": "N/A",
             "units": "2 chip PPU"
         },
@@ -1753,7 +1753,7 @@
             "bandwidth": "N/A"
         },
         "technologies": {
-            "other": "Green Book, CD-RTOS, Video CD prin DVC (MPEG-1), CD-Online/Web-i, TeleCD-i",
+            "other": "Green Book, CD-RTOS, Video CD tramite DVC (MPEG-1), CD-Online/Web-i, TeleCD-i",
             "vrr": false,
             "backwards_compatibility": "N/A",
             "ray_tracing": false
@@ -1946,7 +1946,7 @@
     {
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni '90, il mercato delle console era dominato da SNES e Genesis. Sony, produttore di elettronica di consumo senza esperienza nei videogiochi, stava lavorando a una periferica CD-ROM per Super Famicom insieme a Nintendo — una partnership che crollò clamorosamente nel 1991 quando Nintendo scelse Philips come alternativa. Il presidente di Sony, Norio Ohga, decise che l'umiliazione pubblica giustificava l'ingresso diretto nel mercato delle console, non come partner, ma come concorrente.<br><br><strong>Sviluppo della Console</strong><br><br>Ken Kutaragi guidò lo sviluppo di PlayStation, fondando Sony Computer Entertainment Inc. nel novembre 1993. Il processore RISC R3000A a 32 bit a 33,86 MHz, 2 MB di RAM e 1 MB di VRAM formavano il nucleo della piattaforma. La GPU elaborava 360.000 poligoni al secondo e supportava 16,7 milioni di colori. L'audio offriva 16 bit su 24 canali. Il design del controller passò attraverso oltre 200 prototipi, arrivando alla forma con impugnature ispirate ai joystick degli aerei e simboli geometrici — triangolo, quadrato, cerchio, X — invece di lettere. La scelta del CD-ROM come supporto di archiviazione offriva 650 MB contro 12 MB sulle cartucce e costi di produzione radicalmente inferiori.<br><br><strong>Lancio</strong><br><br>PlayStation debuttò in Giappone il 3 dicembre 1994. All'E3 1995, Steve Race salì sul palco e pronunciò una sola parola: “299” — il prezzo in dollari americani, 100 USD in meno della Sega Saturn, innescando un vantaggio competitivo istantaneo. Il lancio nordamericano seguì nel settembre 1995, e in Europa nel settembre 1995. Ridge Racer e Battle Arena Toshinden dimostrarono immediatamente le capacità 3D della piattaforma.<br><br><strong>Impatto sul Mercato</strong><br><br>PlayStation vendette oltre 102 milioni di unità — la prima console a superare il traguardo dei 100 milioni. La libreria di oltre 3.000 giochi includeva Gran Turismo (il più venduto con 10,85 milioni di unità), Final Fantasy VII (che spostò la serie da Nintendo a Sony) e Crash Bandicoot. Il controller DualShock (1997), con due stick analogici e motori di vibrazione, divenne lo standard del settore. Square ed Enix, attratti dalle capacità del CD-ROM, migrarono da Nintendo a Sony — uno spostamento che ridefinì il panorama degli RPG.<br><br><strong>Eredità</strong><br><br>PlayStation ridefinì il settore attraverso il CD-ROM come supporto standard, attraverso il posizionamento della piattaforma videoludica come prodotto per adulti e attraverso il modello di controller che persiste ancora oggi. La produzione continuò per 12 anni (1994–2006), e PSone (2000) portò una versione riprogettata e più compatta. Nel 2006, la NASA scelse il processore PS1 per la sonda New Horizons per via della sua comprovata affidabilità.",
         "technologies": {
-            "other": "Audio a 16 bit con 24 canali, DualShock (1997), simboli geometrici sui pulsanti",
+            "other": "Audio a 16 bit e 24 canali, DualShock (1997), simboli geometrici sui pulsanti",
             "vrr": false,
             "backwards_compatibility": "N/A",
             "ray_tracing": false
@@ -1970,7 +1970,7 @@
             "frequency": "33.8 MHz",
             "units": "360.000 poligoni/s",
             "tflops": "N/A",
-            "capabilities": "2 MB RAM, 1 MB VRAM"
+            "capabilities": "16,7 milioni di colori (True Color), texture mapping"
         },
         "image": "assets/images/consoles/ps1.webp",
         "advantages": [
@@ -2158,7 +2158,7 @@
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Levetta analogica standard, 4 porte giocatore, audio a 16 bit 44,1 kHz, Dolby Pro Logic, formato 16:9"
+            "other": "Levetta analogica standard, 4 porte controller, audio 16-bit 44,1 kHz, Dolby Pro Logic, formato 16:9"
         },
         "storage": {
             "interface": "ROM (fino a 64 MB)",
@@ -2281,7 +2281,7 @@
         },
         "name": "Neo Geo Pocket",
         "technologies": {
-            "other": "Joystick cliccabile",
+            "other": "Joystick a microinterruttori",
             "vrr": false,
             "backwards_compatibility": "N/A",
             "ray_tracing": false
@@ -2402,7 +2402,7 @@
             "ray_tracing": false,
             "backwards_compatibility": "NGP",
             "vrr": false,
-            "other": "Link Dreamcast"
+            "other": "Collegamento Dreamcast"
         },
         "gpu": {
             "tflops": "N/A",
@@ -2581,7 +2581,7 @@
         "name": "PlayStation 2",
         "technologies": {
             "vrr": false,
-            "other": "Riproduzione DVD, Adattatore di rete, EyeToy",
+            "other": "Riproduzione DVD, adattatore di rete, EyeToy",
             "backwards_compatibility": "PS1",
             "ray_tracing": false
         },
@@ -2637,7 +2637,7 @@
         "technologies": {
             "ray_tracing": false,
             "backwards_compatibility": "Game Boy/Color",
-            "other": "GC Link",
+            "other": "Collegamento GameCube",
             "vrr": false
         },
         "name": "Game Boy Advance",
@@ -2713,7 +2713,7 @@
         },
         "name": "Nintendo GameCube",
         "gpu": {
-            "capabilities": "T\\u0026L",
+            "capabilities": "T&L",
             "tflops": "N/A",
             "units": "6-12M poly/s",
             "frequency": "162 MHz",
@@ -2771,7 +2771,7 @@
     },
     {
         "gpu": {
-            "capabilities": "64 MB",
+            "capabilities": "T&L, PS",
             "tflops": "~0.02 TFLOPS",
             "units": "4 pipeline",
             "frequency": "233 MHz",
@@ -2787,7 +2787,7 @@
         },
         "technologies": {
             "vrr": false,
-            "other": "pioniere di Xbox Live",
+            "other": "Pioniere di Xbox Live",
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
         },
@@ -2985,7 +2985,7 @@
         ],
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni 2000, Nintendo dominava il mercato portatile attraverso il Game Boy Advance, senza un concorrente serio per molti anni. Sony, dopo il massiccio successo di PlayStation 2, voleva estendere il marchio PlayStation al segmento portatile. L'obiettivo non era solo una console di gioco, ma un dispositivo multimediale completo — un “Walkman del 21° secolo” — che combinasse giochi, musica, foto e internet in un singolo dispositivo elegante.<br><br><strong>Sviluppo della Console</strong><br><br>La PSP fu progettata come dispositivo ad alte prestazioni: processore MIPS R4000 a 333 MHz, 32 MB di RAM (64 MB dalla versione PSP-2000) e una GPU Graphics Core a 166 MHz con capacità grafiche vicine a PlayStation 2. Il display LCD TFT widescreen da 4,3 pollici a 480×272 pixel in formato 16:9 era notevole per un dispositivo portatile nel 2004. Sony introdusse l'Universal Media Disc (UMD) — un formato ottico proprietario da 1,8 GB — come supporto di archiviazione principale. Wi-Fi, browser web NetFront e la funzione Remote Play completavano il pacchetto multimediale.<br><br><strong>Lancio</strong><br><br>La PSP fu lanciata in Giappone nel dicembre 2004 e in Nord America nel marzo 2005 al prezzo di 249,99 USD. I titoli di lancio includevano Ridge Racer, Spider-Man 2 e Metal Gear Acid. La piattaforma si evolse attraverso cinque modelli: PSP-1000 (originale), PSP-2000 Slim (19% più sottile, 33% più leggero), PSP-3000 (schermo migliorato), PSP Go (senza UMD, 16 GB di storage interno) e PSP-E1000 Street (economico, senza Wi-Fi).<br><br><strong>Impatto sul Mercato</strong><br><br>La PSP vendette oltre 80 milioni di unità — un considerevole successo commerciale, ma inferiore ai 154+ milioni del Nintendo DS. La libreria includeva titoli AAA: God of War: Chains of Olympus, Grand Theft Auto: Liberty City Stories, Metal Gear Solid: Peace Walker e Gran Turismo. La pirateria attraverso Custom Firmware colpì drasticamente i ricavi degli sviluppatori. La comparsa dell'iPhone (2007) cambiò fondamentalmente la percezione pubblica del gaming portatile, eliminando la necessità di un dispositivo dedicato per molti consumatori.<br><br><strong>Eredità</strong><br><br>La PSP ha dimostrato che l'esperienza della console domestica era possibile su un dispositivo portatile. Introdusse la convergenza multimediale su hardware dedicato al gaming e fu pioniera del Remote Play — lo streaming di giochi da PS3 a PSP. Le lezioni della PSP influenzarono direttamente PlayStation Vita (2011), che tentò di correggere gli errori strategici del predecessore.",
         "gpu": {
-            "capabilities": "grafica in stile PS2",
+            "capabilities": "Grafica in stile PS2",
             "units": "N/A",
             "tflops": "N/A",
             "frequency": "166 MHz",
@@ -3009,7 +3009,7 @@
             "ray_tracing": false,
             "backwards_compatibility": "N/A",
             "vrr": false,
-            "other": "Wi-Fi, Riproduzione remota, Interfaccia XMB, Browser Web"
+            "other": "Wi-Fi, Remote Play, interfaccia XMB, browser Web"
         },
         "dimensions": {
             "width_mm": 170,
@@ -3108,6 +3108,12 @@
                     "width_mm": 269,
                     "height_mm": 76,
                     "depth_mm": 220
+                },
+                {
+                    "label": "Xbox 360 E (2013)",
+                    "depth_mm": 254,
+                    "width_mm": 264,
+                    "height_mm": 67
                 }
             ],
             "weight_g": {
@@ -3170,7 +3176,7 @@
         "name": "Nintendo Wii",
         "storage": {
             "speed": "N/A",
-            "type": "512 MB di flash interna",
+            "type": "Memoria flash interna da 512 MB",
             "interface": "NAND + scheda SD"
         },
         "output_video": {
@@ -3383,20 +3389,47 @@
                 {
                     "width_mm": 134,
                     "height_mm": 74,
-                    "depth_mm": 21.2
+                    "depth_mm": 21.2,
+                    "label": "3DS (2011)"
+                },
+                {
+                    "label": "3DS XL (2012)",
+                    "width_mm": 156,
+                    "height_mm": 93,
+                    "depth_mm": 22
+                },
+                {
+                    "label": "2DS (2013)",
+                    "depth_mm": 20.3,
+                    "width_mm": 144,
+                    "height_mm": 127
+                },
+                {
+                    "label": "New 3DS (2014)",
+                    "depth_mm": 21.6,
+                    "width_mm": 142,
+                    "height_mm": 80.6
                 },
                 {
                     "label": "New 3DS XL (2014)",
+                    "depth_mm": 21.5,
                     "width_mm": 160,
-                    "height_mm": 93.5,
-                    "depth_mm": 21.5
+                    "height_mm": 93.5
+                },
+                {
+                    "label": "New 2DS XL (2017)",
+                    "depth_mm": 20.8,
+                    "width_mm": 159.36,
+                    "height_mm": 86.36
                 }
             ],
             "weight_g": {
                 "original": 235,
                 "xl": 336,
                 "new_3ds": 253,
-                "new_3ds_xl": 329
+                "new_3ds_xl": 329,
+                "2ds": 260,
+                "new_2ds_xl": 260
             }
         }
     },
@@ -3404,7 +3437,7 @@
         "gpu": {
             "tflops": "N/A",
             "units": "128 core",
-            "capabilities": "grafica simile a quella della PS3",
+            "capabilities": "Grafica simile a PS3",
             "architecture": "PowerVR SGX543MP4+",
             "frequency": "200 MHz"
         },
@@ -3426,7 +3459,7 @@
             "backwards_compatibility": "PSP (digital), PS1",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Schermo tattile frontale + touchpad, Sixaxis, Remote Play PS4/PS3"
+            "other": "Touchscreen anteriore + touchpad posteriore, Sixaxis, Remote Play PS4/PS3"
         },
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni 2010, Nintendo DS aveva dominato il mercato portatile e PSP si era venduta bene ma aveva perso la battaglia contro DS. Sony voleva creare il successore della PSP che fornisse davvero l'esperienza della console domestica in formato portatile — un'ambizione che PSP aveva avvicinato ma non pienamente realizzato. Gli smartphone iPhone e Android stavano rapidamente guadagnando quote nel mercato del gaming mobile, creando pressione aggiuntiva.<br><br><strong>Sviluppo della Console</strong><br><br>PlayStation Vita fu progettata come il portatile più potente mai creato: processore ARM Cortex-A9 quad-core a 2 GHz, GPU PowerVR SGX543MP4+ con 512 MB di RAM e uno schermo OLED da 5 pollici a 960×544 pixel (220 ppi) sul modello originale PCH-1000. Doppi stick analogici, touchscreen resistivo frontale, touchpad posteriore, sensori Sixaxis completi (giroscopio e accelerometro) e connettività Wi-Fi/Bluetooth/3G completavano un pacchetto tecnico senza precedenti per un handheld. Remote Play consentiva lo streaming da PS3 e in seguito da PS4.<br><br><strong>Lancio</strong><br><br>La Vita fu lanciata in Giappone nel dicembre 2011 e a livello globale nel febbraio 2012 al prezzo di 249,99 USD. Uncharted: Golden Abyss dimostrò immediatamente la qualità grafica. Le schede di memoria proprietarie — necessarie per i salvataggi e i contenuti digitali — divennero immediatamente il principale punto di critica: 32 GB costavano 120 USD, quasi la metà del prezzo della console.<br><br><strong>Impatto sul Mercato</strong><br><br>La Vita vendette 15–16 milioni di unità — un fallimento commerciale rispetto agli 80+ milioni della PSP. Sony dichiarò ufficialmente nel 2015 che non avrebbe più sviluppato giochi AAA per Vita. Le costose schede di memoria proprietarie, la mancanza di supporto first-party coerente e la concorrenza degli smartphone erosero l'adozione della piattaforma. L'adattatore SD2Vita, sviluppato dalla comunità di modding, risolse in seguito il problema della scheda proprietaria attraverso l'uso di microSD standard.<br><br><strong>Eredità</strong><br><br>PlayStation Vita rimane un paradosso: il portatile più potente della sua generazione, ma un fallimento commerciale causato da decisioni strategiche sbagliate. La piattaforma ha costruito una comunità devota di indie e JRPG che continua ad essere attiva nel 2026. Nelle parole degli analisti: “PS Vita non ha deluso Sony; è stata Sony a deludere PS Vita.”",
         "id": "ps-vita",
@@ -3545,7 +3578,7 @@
         "technologies": {
             "backwards_compatibility": "Wii",
             "ray_tracing": false,
-            "other": "GamePad 6,2 pollici (480p), Gioco Off-TV, gameplay asimmetrico",
+            "other": "GamePad da 6,2 pollici (480p), Off-TV Play, gameplay asimmetrico",
             "vrr": false
         },
         "name": "Nintendo Wii U",
@@ -3764,12 +3797,19 @@
                     "width_mm": 300,
                     "height_mm": 60,
                     "depth_mm": 230
+                },
+                {
+                    "label": "Xbox One S All-Digital Edition (2019, same chassis as Xbox One S)",
+                    "depth_mm": 220,
+                    "width_mm": 295,
+                    "height_mm": 64
                 }
             ],
             "weight_g": {
                 "original": 3560,
                 "s": 2900,
-                "x": 3810
+                "x": 3810,
+                "s_all_digital": 2450
             }
         }
     },
@@ -3827,7 +3867,7 @@
         },
         "storage": {
             "speed": "~100 MB/s",
-            "type": "Flash interna da 32 GB / 64 GB (OLED)",
+            "type": "Memoria flash interna da 32 GB / 64 GB (OLED)",
             "interface": "eMMC"
         },
         "name": "Nintendo Switch",
@@ -3857,6 +3897,12 @@
                     "width_mm": 208,
                     "height_mm": 91.1,
                     "depth_mm": 13.9
+                },
+                {
+                    "label": "Nintendo Switch OLED (handheld mode, 2021)",
+                    "depth_mm": 14,
+                    "width_mm": 242,
+                    "height_mm": 102
                 }
             ],
             "weight_g": {
@@ -3868,7 +3914,7 @@
     },
     {
         "output_video": {
-            "upscaling": "PSSR (PS5 Pro), metodi classici su PS5",
+            "upscaling": "PSSR (PS5 Pro), metodi tradizionali su PS5",
             "hdr": "HDR10",
             "refresh": "120 Hz",
             "resolution": "4K (obiettivo 60-120 FPS), 8K in casi selezionati"
@@ -3876,14 +3922,14 @@
         "storage": {
             "type": "SSD NVMe personalizzato 825 GB/1 TB (PS5), 2 TB (PS5 Pro)",
             "interface": "PCIe 4.0",
-            "speed": "5,5 GB/s (grezzi), 8-9 GB/s effettivi (compressione)"
+            "speed": "5,5 GB/s (grezzo), 8-9 GB/s effettivi (compressione)"
         },
         "name": "PlayStation 5",
         "technologies": {
             "ray_tracing": true,
             "backwards_compatibility": "PS4 (oltre il 99% del catalogo)",
             "vrr": true,
-            "other": "Tempest 3D AudioTech, trigger aptici/adattivi DualSense, Wi-Fi 6/7"
+            "other": "Tempest 3D AudioTech, grilletti aptici/adattivi DualSense, Wi-Fi 6/7"
         },
         "gpu": {
             "units": "36 CU (PS5), +45% di prestazioni su PS5 Pro",
@@ -3954,6 +4000,12 @@
                     "width_mm": 96,
                     "height_mm": 358,
                     "depth_mm": 216
+                },
+                {
+                    "label": "PS5 Pro (CFI-7000, 2024)",
+                    "depth_mm": 216,
+                    "width_mm": 89,
+                    "height_mm": 388
                 }
             ],
             "weight_g": {
@@ -4113,7 +4165,7 @@
         "gpu": {
             "frequency": "N/A",
             "architecture": "NVIDIA Ampere",
-            "units": "1.536 core CUDA",
+            "units": "1.536 CUDA core",
             "tflops": "N/A",
             "capabilities": "Ray Tracing, DLSS, VRR"
         },
