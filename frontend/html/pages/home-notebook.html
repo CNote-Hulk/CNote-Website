@@ -37,7 +37,7 @@
     <link rel="stylesheet" href="../../css/pages/articles.css">
     <link rel="stylesheet" href="../../css/components/levels.css">
     <link rel="stylesheet" href="../../css/components/quick-start-guide.css">
-    <link rel="stylesheet" href="../../css/pages/stats-v2.css?v=20261214e">
+    <link rel="stylesheet" href="../../css/pages/stats-v2.css?v=20261214g">
     <link rel="stylesheet" href="../../css/themes/notebook.css?v=20261125e">
     <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
     <script defer src="../../assets/vendor/katex/katex.min.js"></script>
@@ -444,6 +444,12 @@
                                     <div class="statsd-card__num" id="ps-total-num">—</div>
                                     <div class="statsd-card__sub" id="ps-total-sub"></div>
                                     <div class="progress-bar"><div class="progress-bar__fill" id="ps-total-fill" style="width:0%"></div></div>
+                                    <div class="ps-chips">
+                                        <span class="ps-chip"><strong id="ps-week">—</strong><span id="ps-week-label">This Week</span></span>
+                                        <span class="ps-chip"><strong id="ps-quiz">—</strong><span id="ps-quiz-label">Avg Quiz Score</span></span>
+                                        <span class="ps-chip"><strong id="ps-inprog">—</strong><span id="ps-inprog-label">Courses In Progress</span></span>
+                                        <span class="ps-chip"><strong id="ps-done">—</strong><span id="ps-done-label">Courses Completed</span></span>
+                                    </div>
                                 </div>
                             </div>
                             <div class="ps-courses" id="ps-courses"></div>
@@ -452,26 +458,30 @@
                                 <div class="ps-certs" id="ps-certs"></div>
                             </div>
                         </article>
-                        <div class="sd-mini">
-                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">📝</span><span class="statsd-card__label" id="ps-quiz-label">Avg Quiz Score</span><div class="statsd-card__num" id="ps-quiz">—</div></article>
-                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">⭐</span><span class="statsd-card__label" id="ps-week-label">This Week</span><div class="statsd-card__num" id="ps-week">—</div></article>
-                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">📚</span><span class="statsd-card__label" id="ps-inprog-label">Courses In Progress</span><div class="statsd-card__num" id="ps-inprog">—</div></article>
-                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">🎓</span><span class="statsd-card__label" id="ps-done-label">Courses Completed</span><div class="statsd-card__num" id="ps-done">—</div></article>
-                        </div>
                     </section>
 
                     <section class="dashboard-section sd-sec">
                         <h2 class="sd-sec__title"><span>Nº 3 — <span data-sd-sec="numbers">In numbers</span></span></h2>
-                        <div class="sd-numbers">
-                            <article class="statsd-card statsd-card--accent"><span class="statsd-card__icon" aria-hidden="true">🏆</span><span class="statsd-card__label" data-i18n="stats_achievements_unlocked">Achievements</span><div class="statsd-card__num" id="ps-ach">0</div><div class="statsd-card__sub" id="ps-ach-sub">of 0 badges</div></article>
-                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">🕹️</span><span class="statsd-card__label" data-i18n="stats_consoles_visited">Consoles Visited</span><div class="statsd-card__num" id="ps-visited">—</div><div class="statsd-card__sub" data-i18n="stats_consoles_sub">unique pages explored</div></article>
-                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">👥</span><span class="statsd-card__label" data-i18n="stats_friends">Friends</span><div class="statsd-card__num" id="ps-friends">—</div><div class="statsd-card__sub" data-i18n="stats_friends_sub">on the platform</div></article>
-                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">❤️</span><span class="statsd-card__label" data-i18n="stats_favorites">Favorite Consoles</span><div class="statsd-card__num" id="ps-fav">—</div><div class="statsd-card__sub" data-i18n="stats_favorites_sub">consoles you love</div></article>
-                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">🎮</span><span class="statsd-card__label" data-i18n="stats_owned">Owned Consoles</span><div class="statsd-card__num" id="ps-owned">—</div><div class="statsd-card__sub" data-i18n="stats_owned_sub">in your collection</div></article>
-                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">📅</span><span class="statsd-card__label" data-i18n="stats_days">Days on Platform</span><div class="statsd-card__num" id="ps-days">—</div><div class="statsd-card__sub" data-i18n="stats_days_sub">since account creation</div></article>
-                        </div>
+                        <article class="statsd-card ps-numbers">
+                            <div class="ps-mini4">
+                                <div class="ps-mini"><span class="ps-mini__icon" aria-hidden="true">🕹️</span><strong id="ps-visited">—</strong><small data-ps-t="stats_consoles_visited">Consoles Visited</small></div>
+                                <div class="ps-mini"><span class="ps-mini__icon" aria-hidden="true">👥</span><strong id="ps-friends">—</strong><small data-ps-t="stats_friends">Friends</small></div>
+                                <div class="ps-mini"><span class="ps-mini__icon" aria-hidden="true">❤️</span><strong id="ps-fav">—</strong><small data-ps-t="stats_favorites">Favorite Consoles</small></div>
+                                <div class="ps-mini"><span class="ps-mini__icon" aria-hidden="true">🎮</span><strong id="ps-owned">—</strong><small data-ps-t="stats_owned">Owned Consoles</small></div>
+                            </div>
+                            <div class="ps-row">
+                                <span class="ps-row__icon" aria-hidden="true">🏆</span>
+                                <div class="ps-row__body">
+                                    <div class="ps-row__line"><strong id="ps-ach">0</strong><span data-ps-t="stats_achievements_unlocked">Achievements</span></div>
+                                    <div class="progress-bar"><div class="progress-bar__fill" id="ps-ach-fill" style="width:0%"></div></div>
+                                </div>
+                            </div>
+                            <div class="ps-row">
+                                <span class="ps-row__icon" aria-hidden="true">📅</span>
+                                <div class="ps-row__body"><div class="ps-row__line"><strong id="ps-days">—</strong><span><span data-ps-t="stats_days">Days on Platform</span> · <span data-ps-t="stats_days_sub">since account creation</span></span></div></div>
+                            </div>
+                        </article>
                     </section>
-
                     <section class="dashboard-section sd-sec sd-sec--goals">
                         <h2 class="sd-sec__title"><span>Nº 4 — <span data-sd-sec="goals">Next goals</span></span></h2>
                         <div class="next-goals" id="ps-goals"></div>
@@ -647,7 +657,7 @@
     <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
     <script type="module" src="../../js/main.js?v=20261127u"></script>
     <script type="module" src="../../js/modules/home.js?v=20261214"></script>
-    <script type="module" src="../../js/modules/progress-stats.js?v=20261214"></script>
+    <script type="module" src="../../js/modules/progress-stats.js?v=20261214b"></script>
 
     <!-- Fallback Scripts -->
     <script src="../../js/fallback/search-profile.js"></script>

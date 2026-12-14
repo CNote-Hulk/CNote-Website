@@ -44,6 +44,10 @@ function applyTexts() {
     const L = lang();
     const T = CARD_TEXT[L] || CARD_TEXT.en;
     document.querySelectorAll('[data-sd-sec]').forEach((el) => { el.textContent = certT('sec_' + el.dataset.sdSec, L); });
+    // Labels shared with the site's other pages carry a leading emoji; the cards here have their own icon
+    document.querySelectorAll('[data-ps-t]').forEach((el) => {
+        el.textContent = String(I18nModule.t(el.dataset.psT) || el.textContent).replace(/^[\p{Extended_Pictographic}\uFE0F\u200D\s]+/u, '');
+    });
     setText('ps-quiz-label', T.quiz);
     setText('ps-inprog-label', T.inProgress);
     setText('ps-week-label', T.week);
@@ -197,8 +201,9 @@ async function run(user) {
     const ach = await getJson('/api/achievements');
     const badges = ach ? AchievementsModule.getAllBadges(ach.achievements) : [];
     const earned = badges.filter((b) => b.earned).length;
-    setText('ps-ach', String(earned));
-    setText('ps-ach-sub', `of ${badges.length} badges (${badges.length ? Math.round((earned / badges.length) * 100) : 0}%)`);
+    setText('ps-ach', badges.length ? `${earned}/${badges.length}` : String(earned));
+    const achFill = $('ps-ach-fill');
+    if (achFill) setTimeout(() => { achFill.style.width = (badges.length ? Math.round((earned / badges.length) * 100) : 0) + '%'; }, 80);
     renderGoals(badges, state.certificates);
     const lvlRes = await getJson('/api/me/level');
     if (lvlRes && lvlRes.success) wireShare(user, AchievementsModule.computeLevel(lvlRes));

@@ -119,3 +119,63 @@
 .home-panel .sd-sec { margin-top: 34px; }
 .home-panel .dashboard-header + #ps-root > .sd-sec:first-child { margin-top: 22px; }
 .home-panel #home-levels-panel { margin-top: 14px; }
+
+/* ══ Progress panel, v3 — same look as the app's Progress page ══ */
+
+/* Nº 1 · level: one hero card. home.js fills it with emoji / name / bar / next level / hint. */
+.sd-sec .prog-level-card {
+    position: relative; display: grid; grid-template-columns: 76px 1fr; column-gap: 20px; row-gap: 6px; align-items: center;
+    padding: 24px 26px; border-radius: 20px;
+}
+.sd-sec .prog-level-emoji {
+    grid-row: 1 / span 3; width: 76px; height: 76px; display: grid; place-items: center; font-size: 2.3rem; line-height: 1;
+    border-radius: 22px; background: rgba(var(--accent-rgb), 0.16);
+}
+.sd-sec .prog-level-name {
+    margin: 0; font-family: 'Playfair Display', serif; font-style: italic; font-weight: 700; font-size: 2.2rem; line-height: 1.1;
+}
+.sd-sec .prog-level-score-bar { margin: 4px 0 0; }
+.sd-sec .prog-level-next { margin: 0; font-size: 0.82rem; color: var(--text-gray); }
+.sd-sec .prog-level-hint {
+    grid-column: 1 / -1; margin-top: 8px; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--accent-color); opacity: 1;
+}
+@media (max-width: 560px) {
+    .sd-sec .prog-level-card { grid-template-columns: 56px 1fr; column-gap: 14px; padding: 18px; }
+    .sd-sec .prog-level-emoji { width: 56px; height: 56px; font-size: 1.7rem; border-radius: 16px; }
+    .sd-sec .prog-level-name { font-size: 1.7rem; }
+}
+
+/* Nº 2 · lessons: chips under the ring */
+.ps-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.ps-chip {
+    display: inline-flex; align-items: baseline; gap: 6px; padding: 5px 12px; border-radius: 999px;
+    background: rgba(var(--accent-rgb), 0.1); font-size: 0.75rem; color: var(--text-gray);
+}
+.ps-chip strong { color: var(--text-light); font-size: 0.85rem; }
+.ps-chip span { text-transform: lowercase; }
+.sd-sec--learn .statsd-card--ring { padding: 22px 24px; }
+.sd-sec--learn .statsd-ring__info .statsd-card__num { font-family: 'Playfair Display', serif; font-size: 2.8rem; }
+
+/* Nº 3 · in numbers: one card — four columns, then achievements with a bar, then days */
+.ps-numbers { padding: 0; gap: 0; overflow: hidden; }
+.ps-mini4 { display: grid; grid-template-columns: repeat(4, 1fr); }
+.ps-mini { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 20px 8px; text-align: center; }
+.ps-mini + .ps-mini { border-left: 1px solid var(--border-color); }
+.ps-mini__icon { font-size: 1.15rem; }
+.ps-mini strong { font-family: 'Playfair Display', serif; font-size: 1.9rem; line-height: 1.1; color: var(--text-light); }
+.ps-mini small { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-gray); line-height: 1.3; }
+.ps-row { display: flex; align-items: center; gap: 14px; padding: 16px 22px; border-top: 1px solid var(--border-color); }
+.ps-row__icon { flex: none; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; font-size: 1.2rem; background: rgba(var(--accent-rgb), 0.14); }
+.ps-row__body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.ps-row__line { display: flex; align-items: baseline; gap: 10px; font-size: 0.85rem; color: var(--text-gray); }
+.ps-row__line strong { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--text-light); }
+@media (max-width: 560px) {
+    .ps-mini4 { grid-template-columns: repeat(2, 1fr); }
+    .ps-mini:nth-child(3) { border-left: 0; }
+    .ps-mini:nth-child(n+3) { border-top: 1px solid var(--border-color); }
+}
+
+/* Keep the section titles small on every screen (the home panels' h2 rules are bigger on mobile) */
+.home-panel .sd-sec .sd-sec__title { font-size: 0.68rem; line-height: 1.2; font-family: inherit; }
+.sd-share { white-space: nowrap; }
