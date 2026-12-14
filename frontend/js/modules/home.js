@@ -4,6 +4,23 @@ import { AchievementsModule } from './achievements.js';
 import { API_BASE_URL } from '../config.js';
 import { NO_IMAGE_PLACEHOLDER } from '../utils/no-image-placeholder.js';
 
+/** One course's progress, from GET /api/courses/:slug/progress (missing/failed response = an empty course). */
+function courseInfo(res, slug, fallbackTitle) {
+    const r = res && res.success !== false ? res : null;
+    return {
+        slug,
+        title: (r && r.course_title) || fallbackTitle,
+        total: r && r.total_lessons > 0 ? r.total_lessons : 0,
+        done: r && Array.isArray(r.completed_lesson_ids) ? r.completed_lesson_ids.length : 0,
+        lastId: r && r.last_lesson_id,
+        complete: !!(r && r.course_completed)
+    };
+}
+function courseHref(c) {
+    if (c.complete || !c.lastId) return `course.html?slug=${c.slug}`;
+    return `lesson.html?id=${c.lastId}&slug=${c.slug}`;
+}
+
 function normalizeAvatarUrl(avatarUrl, preferredSize = 1024) {
     const raw = typeof avatarUrl === 'string' ? avatarUrl.trim() : '';
     if (!raw || raw.startsWith('data:')) return raw;
@@ -256,32 +273,48 @@ document.addEventListener('DOMContentLoaded', async () => {
                 apiFetch('/api/marketplace/listings?limit=4').catch(() => null),
                 apiFetch('/api/orders/mine').catch(() => null),
             ])).map(r => r ?? sf);
+            // Console Engineering sits next to the Starter Guide wherever course progress is shown (2026-12-14)
+            const engProgressRes = (await apiFetch('/api/courses/console-engineering/progress').catch(() => null)) ?? sf;
 
             // =========================
             // PROGRESS — real course data
             // =========================
             {
-                const sp = starterProgressRes;
-                const totalLessons = sp && sp.total_lessons > 0 ? sp.total_lessons : 0;
-                const completedIds = sp && Array.isArray(sp.completed_lesson_ids) ? sp.completed_lesson_ids : [];
-                const doneCount = completedIds.length;
-                const lastId = sp && sp.last_lesson_id;
-                const courseComplete = sp && sp.course_completed;
+                const starter = courseInfo(starterProgressRes, 'starter-guide', 'Console Starter Guide');
+                const eng = courseInfo(engProgressRes, 'console-engineering', 'Console Engineering');
+                // The hero card and the progress panel show ONE course: the Starter Guide first, Engineering once the
+                // Starter Guide is finished (or the learner went straight to Engineering). The other one gets a small link row.
+                const preferEng = eng.total > 0 && (starter.complete || (starter.done === 0 && (eng.done > 0 || !!eng.lastId)));
+                const cur = preferEng ? eng : starter;
+                const other = preferEng ? starter : eng;
+                const totalLessons = cur.total;
+                const doneCount = cur.done;
+                const lastId = cur.lastId;
+                const courseComplete = cur.complete;
+                const allDone = starter.done + eng.done;
                 const pct = totalLessons > 0 ? Math.round((doneCount / totalLessons) * 100) : 0;
                 const CIRC = 2 * Math.PI * 42;
 
-                const continueHref = courseComplete
-                    ? 'course.html?slug=starter-guide'
-                    : lastId
-                        ? `lesson.html?id=${lastId}&slug=starter-guide`
-                        : 'course.html?slug=starter-guide';
+                const continueHref = courseHref(cur);
+                const otherRow = (el) => {
+                    if (!el) return;
+                    if (other.total > 0) {
+                        el.hidden = false;
+                        el.href = courseHref(other);
+                        el.textContent = `${other.title} · ${other.done}/${other.total} →`;
+                    } else {
+                        el.hidden = true;
+                    }
+                };
+                otherRow(document.getElementById('home-continue-other'));
+                otherRow(document.getElementById('progress-panel-other'));
 
                 // Hero continue-card
                 const continueProgress = document.getElementById('continue-progress');
                 const activeProgress = document.getElementById('active-progress');
                 const continueTitle = document.getElementById('home-continue-title');
                 const homeContinueBtn = document.getElementById('home-continue-btn');
-                if (continueTitle) continueTitle.textContent = sp && sp.course_title ? sp.course_title : 'Console Starter Guide';
+                if (continueTitle) continueTitle.textContent = cur.title;
                 if (continueProgress) continueProgress.textContent = totalLessons > 0 ? `${doneCount}/${totalLessons}` : '—';
                 if (activeProgress) setTimeout(() => { activeProgress.style.width = pct + '%'; }, 80);
                 if (homeContinueBtn) {
@@ -296,7 +329,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 const progressBarFill = document.getElementById('progress-bar-fill');
                 const progressPanelBtn = document.getElementById('progress-panel-continue-btn');
                 const progressPanelTitle = document.getElementById('progress-panel-title');
-                if (progressPanelTitle) progressPanelTitle.textContent = sp && sp.course_title ? sp.course_title : 'Console Starter Guide';
+                if (progressPanelTitle) progressPanelTitle.textContent = cur.title;
                 if (progressRingArc) {
                     progressRingArc.style.strokeDasharray = CIRC;
                     setTimeout(() => { progressRingArc.style.strokeDashoffset = CIRC * (1 - pct / 100); }, 80);
@@ -320,10 +353,10 @@ document.addEventListener('DOMContentLoaded', async () => {
                         </div>`;
                     milestonesEl.innerHTML =
                         m(true,            'Created your account') +
-                        m(doneCount > 0,   'Started first lesson') +
-                        m(doneCount >= 10, 'Completed 10 lessons') +
-                        m(doneCount >= 20, 'Completed 20 lessons') +
-                        m(courseComplete,  'Finished your first course');
+                        m(allDone > 0,   'Started first lesson') +
+                        m(allDone >= 10, 'Completed 10 lessons') +
+                        m(allDone >= 20, 'Completed 20 lessons') +
+                        m(starter.complete || eng.complete, 'Finished your first course');
                 }
             }
 
@@ -1038,66 +1071,65 @@ document.addEventListener('DOMContentLoaded', async () => {
             // =========================
             const coursesContent = document.getElementById('home-courses-content');
             if (coursesContent) {
-                const sp = starterProgressRes;
-                const totalLessons = sp && sp.total_lessons > 0 ? sp.total_lessons : 19;
-                const completedIds = sp && Array.isArray(sp.completed_lesson_ids) ? sp.completed_lesson_ids : [];
-                const doneCount = completedIds.length;
-                const lastId = sp && sp.last_lesson_id;
-                const courseComplete = sp && sp.course_completed;
-
-                if (courseComplete) {
-                    coursesContent.innerHTML = `
+                const starter = courseInfo(starterProgressRes, 'starter-guide', 'Console Starter Guide');
+                const eng = courseInfo(engProgressRes, 'console-engineering', 'Console Engineering');
+                const engParts = Array.isArray(engProgressRes.parts) ? engProgressRes.parts : [];
+                const partName = { basics: 'The Basics', 'deep-dive': 'Deep Dive' };
+                const card = (c, icon, blurb, extra = '') => {
+                    const pct = c.total > 0 ? Math.round((c.done / c.total) * 100) : 0;
+                    if (c.complete) {
+                        return `
                         <div class="dash-course-card dash-course-card--complete">
                             <div class="dash-course-card__icon">🏆</div>
                             <div class="dash-course-card__body">
-                                <div class="dash-course-card__title">Console Starter Guide</div>
-                                <div class="dash-course-card__sub">Course complete — ${totalLessons}/${totalLessons} lessons</div>
+                                <div class="dash-course-card__title">${escapeHtml(c.title)}</div>
+                                <div class="dash-course-card__sub">Course complete — ${c.total}/${c.total} lessons</div>
                             </div>
-                            <a href="course.html?slug=starter-guide" class="dash-course-card__btn">Review →</a>
-                        </div>
-                        <p class="dash-empty" style="margin-top:18px;text-align:center;">More courses coming soon.</p>`;
-                } else if (doneCount > 0) {
-                    const pct = Math.round((doneCount / totalLessons) * 100);
-                    const continueHref = lastId
-                        ? `lesson.html?id=${lastId}&slug=starter-guide`
-                        : `course.html?slug=starter-guide`;
-                    coursesContent.innerHTML = `
+                            <a href="course.html?slug=${c.slug}" class="dash-course-card__btn">Review →</a>
+                        </div>`;
+                    }
+                    if (c.done > 0) {
+                        return `
                         <div class="dash-course-card">
-                            <div class="dash-course-card__icon">🎮</div>
+                            <div class="dash-course-card__icon">${icon}</div>
                             <div class="dash-course-card__body">
-                                <div class="dash-course-card__title">Console Starter Guide</div>
+                                <div class="dash-course-card__title">${escapeHtml(c.title)}</div>
                                 <div class="dash-course-card__progress-bar"><div class="dash-course-card__progress-fill" style="width:${pct}%"></div></div>
-                                <div class="dash-course-card__sub">${doneCount} / ${totalLessons} lessons · ${pct}%</div>
+                                <div class="dash-course-card__sub">${c.done} / ${c.total} lessons · ${pct}%${extra}</div>
                             </div>
-                            <a href="${continueHref}" class="dash-course-card__btn">Continue →</a>
+                            <a href="${courseHref(c)}" class="dash-course-card__btn">Continue →</a>
                         </div>`;
-                } else {
-                    coursesContent.innerHTML = `
+                    }
+                    return `
                         <div class="dash-course-card">
-                            <div class="dash-course-card__icon">🎮</div>
+                            <div class="dash-course-card__icon">${icon}</div>
                             <div class="dash-course-card__body">
-                                <div class="dash-course-card__title">Console Starter Guide</div>
-                                <div class="dash-course-card__sub">Everything you need to know about gaming consoles</div>
+                                <div class="dash-course-card__title">${escapeHtml(c.title)}</div>
+                                <div class="dash-course-card__sub">${blurb}</div>
                             </div>
-                            <a href="course.html?slug=starter-guide" class="dash-course-card__btn">Start →</a>
+                            <a href="course.html?slug=${c.slug}" class="dash-course-card__btn">Start →</a>
                         </div>`;
+                };
+                const partsText = engParts.length
+                    ? ' · ' + engParts.map(p => `${partName[p.part] || p.part} ${p.done}/${p.total}`).join(' · ')
+                    : '';
+                coursesContent.innerHTML =
+                    card(starter, '🎮', 'Everything you need to know about gaming consoles') +
+                    (eng.total > 0 ? card(eng, '🔧', 'Electronics and repair, from the first volt to the power supply of a console', partsText) : '');
+            }
+
+            // Overview + progress panel course stat: lessons done across both courses
+            {
+                const a = courseInfo(starterProgressRes, 'starter-guide', '');
+                const b = courseInfo(engProgressRes, 'console-engineering', '');
+                const total = a.total + b.total;
+                if (total > 0) {
+                    const txt = `${a.done + b.done}/${total}`;
+                    const e1 = document.getElementById('home-overview-course-stat');
+                    const e2 = document.getElementById('progress-panel-course-stat');
+                    if (e1) e1.textContent = txt;
+                    if (e2) e2.textContent = txt;
                 }
-            }
-
-            // Overview course stat
-            const overviewCourseStat = document.getElementById('home-overview-course-stat');
-            if (overviewCourseStat && starterProgressRes && starterProgressRes.total_lessons > 0) {
-                const done = (starterProgressRes.completed_lesson_ids || []).length;
-                const total = starterProgressRes.total_lessons;
-                overviewCourseStat.textContent = `${done}/${total}`;
-            }
-
-            // Progress panel course stat
-            const progressPanelCourseStat = document.getElementById('progress-panel-course-stat');
-            if (progressPanelCourseStat && starterProgressRes && starterProgressRes.total_lessons > 0) {
-                const done = (starterProgressRes.completed_lesson_ids || []).length;
-                const total = starterProgressRes.total_lessons;
-                progressPanelCourseStat.textContent = `${done}/${total}`;
             }
 
             // =========================

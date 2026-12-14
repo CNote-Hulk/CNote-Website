@@ -153,7 +153,7 @@ router.get('/courses/:slug/progress', authRequired, async (req, res) => {
         const userId = req.user.id;
 
         const courseResult = await pool.query(
-            'SELECT id FROM courses WHERE slug = $1',
+            'SELECT id, title FROM courses WHERE slug = $1',
             [slug]
         );
         if (!courseResult.rows.length) {
@@ -227,6 +227,8 @@ router.get('/courses/:slug/progress', authRequired, async (req, res) => {
             course_completed: !!progress.completed_at,
             course_completed_at: progress.completed_at || null,
             total_lessons: total,
+            course_slug: slug,
+            course_title: courseResult.rows[0].title,
             parts
         });
     } catch (err) {
