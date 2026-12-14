@@ -44,9 +44,36 @@ const { awardXP } = require('../utils/gamification');
     }
 })();
 
-// GET /api/courses — all published courses with counts
-router.get('/courses', async (req, res) => {
+/* ── Private courses (2026-12-14) ──
+   courses.owner_user_id marks a course that only that user may open (the "Facultate" category: Andrei's own
+   university courses). Everyone else gets the same 404 as for a course that does not exist, on every
+   /courses/:slug/... and /lessons/:id/... route (progress, quiz, complete, reactions, comments included). */
+async function privateCourseGate(req, res, next, sql, param) {
     try {
+        const r = await pool.query(sql, [param]);
+        const owner = r.rows[0] && r.rows[0].owner_user_id;
+        if (owner && (!req.user || req.user.id !== owner)) {
+            return res.status(404).json({ success: false, error: 'Not found' });
+        }
+        next();
+    } catch (err) {
+        console.error('privateCourseGate error:', err.message);
+        res.status(500).json({ success: false, error: 'Internal server error' });
+    }
+}
+router.use('/courses/:slug', authOptional, (req, res, next) =>
+    privateCourseGate(req, res, next, 'SELECT owner_user_id FROM courses WHERE slug = $1', req.params.slug));
+router.use('/lessons/:id', authOptional, (req, res, next) => {
+    const id = parseInt(req.params.id, 10);
+    if (isNaN(id)) return next();
+    privateCourseGate(req, res, next,
+        'SELECT c.owner_user_id FROM lessons l JOIN modules m ON m.id = l.module_id JOIN courses c ON c.id = m.course_id WHERE l.id = $1', id);
+});
+
+// GET /api/courses — all published courses with counts
+router.get('/courses', authOptional, async (req, res) => {
+    try {
+        // Private courses (owner_user_id set, e.g. the "Facultate" category) are listed for their owner only.
         const result = await pool.query(`
             SELECT c.*,
                 COUNT(DISTINCT m.id)::int AS module_count,
@@ -54,10 +81,10 @@ router.get('/courses', async (req, res) => {
             FROM courses c
             LEFT JOIN modules m ON m.course_id = c.id
             LEFT JOIN lessons l ON l.module_id = m.id
-            WHERE c.is_published = true
+            WHERE (c.is_published = true AND c.owner_user_id IS NULL) OR c.owner_user_id = $1
             GROUP BY c.id
             ORDER BY c.id
-        `);
+        `, [req.user ? req.user.id : null]);
         res.json({ success: true, courses: result.rows });
     } catch (err) {
         console.error('GET /courses error:', err);
@@ -153,13 +180,14 @@ router.get('/courses/:slug/progress', authRequired, async (req, res) => {
         const userId = req.user.id;
 
         const courseResult = await pool.query(
-            'SELECT id, title FROM courses WHERE slug = $1',
+            'SELECT id, title, no_completion FROM courses WHERE slug = $1',
             [slug]
         );
         if (!courseResult.rows.length) {
             return res.status(404).json({ success: false, error: 'Course not found' });
         }
         const courseId = courseResult.rows[0].id;
+        const noCompletion = !!courseResult.rows[0].no_completion;
 
         const [completedResult, progressResult, totalResult] = await Promise.all([
             pool.query(`
@@ -224,8 +252,9 @@ router.get('/courses/:slug/progress', authRequired, async (req, res) => {
             completed_lesson_ids: completedIds,
             quiz_scores: quizScores,
             last_lesson_id: progress.last_lesson_id || null,
-            course_completed: !!progress.completed_at,
-            course_completed_at: progress.completed_at || null,
+            // no_completion courses (still running, e.g. a university year) never report as finished
+            course_completed: !noCompletion && !!progress.completed_at,
+            course_completed_at: noCompletion ? null : (progress.completed_at || null),
             total_lessons: total,
             course_slug: slug,
             course_title: courseResult.rows[0].title,
@@ -419,13 +448,13 @@ router.post('/lessons/:id/complete', authRequired, async (req, res) => {
         }
 
         const lessonResult = await pool.query(
-            'SELECT l.id, m.course_id FROM lessons l JOIN modules m ON m.id = l.module_id WHERE l.id = $1',
+            'SELECT l.id, m.course_id, c.no_completion FROM lessons l JOIN modules m ON m.id = l.module_id JOIN courses c ON c.id = m.course_id WHERE l.id = $1',
             [lessonId]
         );
         if (!lessonResult.rows.length) {
             return res.status(404).json({ success: false, error: 'Lesson not found' });
         }
-        const { course_id } = lessonResult.rows[0];
+        const { course_id, no_completion } = lessonResult.rows[0];
 
         // Upsert user_lessons
         await pool.query(`
@@ -465,7 +494,8 @@ router.post('/lessons/:id/complete', authRequired, async (req, res) => {
 
         const total = totalResult.rows[0].total;
         const done = doneResult.rows[0].done;
-        const allDone = total > 0 && done >= total;
+        // A no_completion course (the year is not over) is never marked finished: no certificate, no course XP.
+        const allDone = !no_completion && total > 0 && done >= total;
         // Store the NEXT lesson so "Continue" resumes at the right place
         const nextLessonId = nextLessonResult.rows[0]?.id ?? lessonId;
 

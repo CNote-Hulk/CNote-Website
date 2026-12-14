@@ -855,6 +855,12 @@ async function initializeSchema() {
 			completed_at TIMESTAMP DEFAULT NOW(),
 			PRIMARY KEY (user_id, course_id, part)
 		)`,
+		// Course categories + private courses (2026-12-14). category groups cards on the Learn page ('facultate' = university
+		// courses); owner_user_id makes a course visible to that user only (routes/courses.js privateCourseGate);
+		// no_completion = the course never counts as finished (no certificate, no course XP) because it is still running.
+		`ALTER TABLE courses ADD COLUMN IF NOT EXISTS category TEXT`,
+		`ALTER TABLE courses ADD COLUMN IF NOT EXISTS owner_user_id INTEGER REFERENCES users(id) ON DELETE SET NULL`,
+		`ALTER TABLE courses ADD COLUMN IF NOT EXISTS no_completion BOOLEAN DEFAULT FALSE`,
 		`CREATE TABLE IF NOT EXISTS quiz_question_translations (
 			id          SERIAL PRIMARY KEY,
 			question_id INTEGER NOT NULL REFERENCES quiz_questions(id) ON DELETE CASCADE,

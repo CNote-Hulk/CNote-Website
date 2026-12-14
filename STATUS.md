@@ -354,3 +354,7 @@ Nothing breaks if the app stays as it is (Gson ignores unknown JSON fields; ever
   removal) plus CI wiring, not a substitute for manual testing of the rest.
 - **eBay compliance webhook removal is an accepted, not resolved, risk** — no fallback plan exists if
   eBay does revoke API credentials for the developer app.
+
+## 2026-12-14 — Private "Facultate" course (in progress)
+- Backend done: `courses.category` / `owner_user_id` / `no_completion` (migrations in `db.js`, also applied in Supabase), `privateCourseGate` in `routes/courses.js` (404 for non-owners on `/courses/:slug/*` and `/lessons/:id/*`), `/courses` lists private courses for their owner only, `no_completion` courses never report completed / award course XP. Course row `algad-algebra-liniara` (id 5, owner = user 3, unpublished) exists with NO modules yet.
+- Lesson content drafts (modules 1–3, 10 lessons, numbers verified with sympy) live in `/root/Projects/CNote-Website/facultate/algebra/build/` (`m1.js`–`m3.js`, `lib.js`). Still to write: m4 (spații vectoriale, 4 lessons), m5 (aplicații liniare + valori proprii, 2 lessons); then a loader script that inserts modules/lessons/quiz into course 5, Learn-page "Facultate" grouping on the site, the app side, INDEX.md, vault note + journal.
