@@ -109,7 +109,7 @@ export const SearchModule = {
             { cat: 'page', name: 'Evolution',  desc: 'Console encyclopedia',        keywords: 'evolution evolutie enciclopedie encyclopedia timeline istorie history',                     href: 'evolutie.html' },
             { cat: 'page', name: 'Compare',    desc: 'Compare consoles side by side', keywords: 'compare comparatie consoles versus vs side',                                             href: 'comparatie.html' },
             { cat: 'page', name: 'Help',       desc: 'FAQ & contact',               keywords: 'help ajutor faq intrebari contact support',                                                href: 'help.html' },
-            { cat: 'page', name: 'Statistics', desc: 'Platform statistics',         keywords: 'statistics statistici stats analytics',                                                    href: 'statistici.html' },
+            { cat: 'page', name: 'Progress', desc: 'Your level, lessons and statistics',         keywords: 'progress statistics statistici stats level certificates',                                                    href: 'home.html#progress' },
 
             // ── Settings tabs ──
             { cat: 'settings', name: 'Account settings',   desc: 'Username, bio, email',              keywords: 'account cont username email bio setari settings',                                  href: 'profil.html#account' },

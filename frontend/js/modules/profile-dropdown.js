@@ -191,10 +191,6 @@ export const ProfileDropdownModule = {
                 <span class="profile-dropdown__emoji">⚙️</span>
                 <span data-i18n="profile_settings">Settings</span>
             </a>
-            <a href="${this._resolvePagePath('statistici.html')}" class="profile-dropdown__item">
-                <span class="profile-dropdown__emoji">📊</span>
-                <span data-i18n="profile_stats">Statistics</span>
-            </a>
             ${this._langSelectorHTML()}
             ${this._themePickerHTML()}
             <div class="profile-dropdown__divider"></div>

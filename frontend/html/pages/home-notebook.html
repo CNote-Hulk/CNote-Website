@@ -37,6 +37,7 @@
     <link rel="stylesheet" href="../../css/pages/articles.css">
     <link rel="stylesheet" href="../../css/components/levels.css">
     <link rel="stylesheet" href="../../css/components/quick-start-guide.css">
+    <link rel="stylesheet" href="../../css/pages/stats-v2.css?v=20261214e">
     <link rel="stylesheet" href="../../css/themes/notebook.css?v=20261125e">
     <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
     <script defer src="../../assets/vendor/katex/katex.min.js"></script>
@@ -282,7 +283,7 @@
                                 <h2 class="panel-section-title">
                                     <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" data-px="22" data-px="22"><path d="M4 2h16v2H4zm0 18h16v2H4zM2 4h2v16H2zm18 0h2v16h-2zm-9 8h2v6h-2zm-4 2h2v4H7zm8-8h2v12h-2z"/></svg>
                                     <span data-i18n="home_activity_title">Recent Activity</span>
-                                    <a href="statistici.html" class="panel-section-title__link" data-i18n="home_see_all">See all →</a>
+                                    <a href="#progress" class="panel-section-title__link" data-i18n="home_see_all">See all →</a>
                                 </h2>
                                 <ul class="activity-list" id="activity-list">
                                     <li class="activity-loading">Loading...</li>
@@ -408,42 +409,74 @@
                         <p data-i18n="home_progress_subtitle">Track your learning journey</p>
                     </header>
 
-                    <!-- 2-col: level + course -->
-                    <section class="dashboard-section">
-                        <div class="progress-top-grid">
-                            <div class="card prog-level-card" id="progress-level-card" role="button" tabindex="0" aria-expanded="false" style="cursor:pointer">
-                                <p class="dash-empty">Loading...</p>
-                            </div>
-                            <div class="card progress-overview-card">
-                                <div class="progress-ring-wrap">
-                                    <svg class="progress-ring" viewBox="0 0 100 100">
-                                        <circle class="progress-ring__bg" cx="50" cy="50" r="42"/>
-                                        <circle class="progress-ring__fill" cx="50" cy="50" r="42" id="progress-ring-arc"/>
-                                    </svg>
-                                    <div class="progress-ring__center">
-                                        <span class="progress-ring__pct" id="progress-ring-pct">—</span>
-                                    </div>
-                                </div>
-                                <div class="progress-overview-info">
-                                    <span class="prog-course-label">Current course</span>
-                                    <h2 id="progress-panel-title">Console Starter Guide</h2>
-                                    <p><strong id="progress-continue-text">—</strong></p>
-                                    <div class="progress-bar"><div id="progress-bar-fill" style="width: 0%;"></div></div>
-                                    <a id="progress-panel-continue-btn" href="course.html?slug=starter-guide" class="progress-overview-btn">▶ Start course</a>
-                                    <p style="margin:8px 0 0"><a id="progress-panel-other" href="#" hidden style="font-size:0.8rem;color:var(--muted)"></a></p>
-                                </div>
-                            </div>
+                    <!-- Progress: four numbered sections (level, lessons, in numbers, next goals). Filled by home.js (level card)
+                         and modules/progress-stats.js (everything else, loaded when this panel opens). -->
+                    <div id="ps-root">
+                    <section class="dashboard-section sd-sec">
+                        <h2 class="sd-sec__title"><span>Nº 1 — <span data-sd-sec="level">Overall level</span></span>
+                            <button type="button" class="sd-share" id="ps-share-level" hidden data-i18n="share_level_btn">🔗 Share</button></h2>
+                        <div class="card prog-level-card" id="progress-level-card" role="button" tabindex="0" aria-expanded="false" style="cursor:pointer">
+                            <p class="dash-empty">Loading...</p>
                         </div>
                     </section>
 
                     <!-- All Levels expandable panel -->
                     <section class="dashboard-section" id="home-levels-panel" hidden>
                         <h2 class="panel-section-title">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" data-px="18" data-px="18"><path d="M5 20H8V22H3V16H5V20ZM21 22H16V20H19V16H21V22ZM10 20H8V18H10V20ZM16 20H14V18H16V20ZM14 18H10V16H14V18ZM7 16H5V13H7V16ZM19 16H17V13H19V16ZM5 13H3V11H5V13ZM21 13H19V11H21V13ZM9 9H3V11H1V7H9V9ZM23 11H21V9H15V7H23V11ZM11 7H9V3H11V7ZM15 7H13V3H15V7ZM13 3H11V1H13V3Z"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" shape-rendering="crispEdges" data-px="18"><path d="M5 20H8V22H3V16H5V20ZM21 22H16V20H19V16H21V22ZM10 20H8V18H10V20ZM16 20H14V18H16V20ZM14 18H10V16H14V18ZM7 16H5V13H7V16ZM19 16H17V13H19V16ZM5 13H3V11H5V13ZM21 13H19V11H21V13ZM9 9H3V11H1V7H9V9ZM23 11H21V9H15V7H23V11ZM11 7H9V3H11V7ZM15 7H13V3H15V7ZM13 3H11V1H13V3Z"/></svg>
                             <span data-i18n="stats_all_levels">All Levels</span>
                         </h2>
                         <div class="levels-list" id="home-levels-list" role="list"></div>
                     </section>
+
+                    <section class="dashboard-section sd-sec sd-sec--learn">
+                        <h2 class="sd-sec__title"><span>Nº 2 — <span data-sd-sec="lessons">Lessons completed</span></span></h2>
+                        <article class="statsd-card statsd-card--ring">
+                            <div class="statsd-ring-layout">
+                                <div class="statsd-ring">
+                                    <svg class="statsd-ring__svg" viewBox="0 0 100 100">
+                                        <circle class="statsd-ring__bg" cx="50" cy="50" r="42"/>
+                                        <circle class="statsd-ring__fill" cx="50" cy="50" r="42" id="ps-total-arc"/>
+                                    </svg>
+                                    <div class="statsd-ring__center"><span class="statsd-ring__pct" id="ps-total-pct">—</span></div>
+                                </div>
+                                <div class="statsd-ring__info">
+                                    <div class="statsd-card__num" id="ps-total-num">—</div>
+                                    <div class="statsd-card__sub" id="ps-total-sub"></div>
+                                    <div class="progress-bar"><div class="progress-bar__fill" id="ps-total-fill" style="width:0%"></div></div>
+                                </div>
+                            </div>
+                            <div class="ps-courses" id="ps-courses"></div>
+                            <div class="ps-certs-wrap" id="ps-certs-wrap" hidden>
+                                <p class="ps-certs-title"><span id="ps-certs-title">Certificates</span> · <span id="ps-certs-sub"></span></p>
+                                <div class="ps-certs" id="ps-certs"></div>
+                            </div>
+                        </article>
+                        <div class="sd-mini">
+                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">📝</span><span class="statsd-card__label" id="ps-quiz-label">Avg Quiz Score</span><div class="statsd-card__num" id="ps-quiz">—</div></article>
+                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">⭐</span><span class="statsd-card__label" id="ps-week-label">This Week</span><div class="statsd-card__num" id="ps-week">—</div></article>
+                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">📚</span><span class="statsd-card__label" id="ps-inprog-label">Courses In Progress</span><div class="statsd-card__num" id="ps-inprog">—</div></article>
+                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">🎓</span><span class="statsd-card__label" id="ps-done-label">Courses Completed</span><div class="statsd-card__num" id="ps-done">—</div></article>
+                        </div>
+                    </section>
+
+                    <section class="dashboard-section sd-sec">
+                        <h2 class="sd-sec__title"><span>Nº 3 — <span data-sd-sec="numbers">In numbers</span></span></h2>
+                        <div class="sd-numbers">
+                            <article class="statsd-card statsd-card--accent"><span class="statsd-card__icon" aria-hidden="true">🏆</span><span class="statsd-card__label" data-i18n="stats_achievements_unlocked">Achievements</span><div class="statsd-card__num" id="ps-ach">0</div><div class="statsd-card__sub" id="ps-ach-sub">of 0 badges</div></article>
+                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">🕹️</span><span class="statsd-card__label" data-i18n="stats_consoles_visited">Consoles Visited</span><div class="statsd-card__num" id="ps-visited">—</div><div class="statsd-card__sub" data-i18n="stats_consoles_sub">unique pages explored</div></article>
+                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">👥</span><span class="statsd-card__label" data-i18n="stats_friends">Friends</span><div class="statsd-card__num" id="ps-friends">—</div><div class="statsd-card__sub" data-i18n="stats_friends_sub">on the platform</div></article>
+                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">❤️</span><span class="statsd-card__label" data-i18n="stats_favorites">Favorite Consoles</span><div class="statsd-card__num" id="ps-fav">—</div><div class="statsd-card__sub" data-i18n="stats_favorites_sub">consoles you love</div></article>
+                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">🎮</span><span class="statsd-card__label" data-i18n="stats_owned">Owned Consoles</span><div class="statsd-card__num" id="ps-owned">—</div><div class="statsd-card__sub" data-i18n="stats_owned_sub">in your collection</div></article>
+                            <article class="statsd-card"><span class="statsd-card__icon" aria-hidden="true">📅</span><span class="statsd-card__label" data-i18n="stats_days">Days on Platform</span><div class="statsd-card__num" id="ps-days">—</div><div class="statsd-card__sub" data-i18n="stats_days_sub">since account creation</div></article>
+                        </div>
+                    </section>
+
+                    <section class="dashboard-section sd-sec sd-sec--goals">
+                        <h2 class="sd-sec__title"><span>Nº 4 — <span data-sd-sec="goals">Next goals</span></span></h2>
+                        <div class="next-goals" id="ps-goals"></div>
+                    </section>
+                    </div>
 
                     <!-- Top Contributors (leaderboard preview) -->
                     <section class="dashboard-section">
@@ -614,6 +647,7 @@
     <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
     <script type="module" src="../../js/main.js?v=20261127u"></script>
     <script type="module" src="../../js/modules/home.js?v=20261214"></script>
+    <script type="module" src="../../js/modules/progress-stats.js?v=20261214"></script>
 
     <!-- Fallback Scripts -->
     <script src="../../js/fallback/search-profile.js"></script>

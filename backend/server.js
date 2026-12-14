@@ -554,6 +554,8 @@ const LEGACY_REDIRECTS = {
 	'/html/pages/cookies.html': '/html/pages/legal%20files/cookies.html',
 	'/html/pages/marketplace.html': '/html/pages/community.html#marketplace',
 	'/html/pages/repair.html': '/html/pages/community.html#repair',
+	// The statistics page was folded into the Progress panel of the home page (2026-12-14).
+	'/html/pages/statistici.html': '/html/pages/home.html#progress',
 };
 app.get(Object.keys(LEGACY_REDIRECTS), (req, res) => {
 	res.redirect(301, LEGACY_REDIRECTS[req.path]);

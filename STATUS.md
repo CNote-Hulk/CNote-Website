@@ -7,6 +7,9 @@ own notes.
 
 ## Gata (Done)
 
+### Statistics folded into Progress, on the site too (2026-12-14, night)
+- Andrei: "the statistics page doesn't exist any more, everything goes into Progress — same on the app and the site". `statistici.html` / `pages/statistici.js` deleted; the old URL 301-redirects to `home.html#progress`; the "Statistics" entries of the profile dropdown, the mobile "More" menus (45 pages), search and sitemap are gone. The Progress panel of `home.html` (and `home-notebook.html`) now has Nº 1 level (home.js) · Nº 2 lessons (total ring, both courses with buttons, certificates) · Nº 3 in numbers · Nº 4 next goals, filled by the new `modules/progress-stats.js`; styles in `css/pages/stats-v2.css`. Backend tests 84/84. Checked in a real browser with simulated API data (not with Andrei's account).
+
 ### Statistics page redesigned (2026-12-14, night)
 - Andrei: the cards looked "thrown in". `statistici.html` now has four numbered sections (level hero, lessons, in numbers, next goals as a swipeable row); same ids, so `statistici.js` is untouched apart from the section titles. New `css/pages/stats-v2.css`; titles in `cert-i18n.js`. The app's Progress page got the same structure (and also holds everything this page has). **Not looked at in a browser yet** — check light/dark theme and 390 px.
 

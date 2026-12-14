@@ -83,3 +83,39 @@
 
 /* The label text carries its own emoji (shared i18n string); the card already has an icon tile */
 .sd-numbers .statsd-card__label svg, .sd-mini .statsd-card__label svg { display: none; }
+
+/* ── Progress panel (home.html): extras that live inside the lessons card ── */
+.sd-share {
+    margin-left: auto; font: inherit; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: none; cursor: pointer;
+    color: var(--text-light); background: none; border: 1px solid var(--border-color); border-radius: 999px; padding: 6px 14px;
+}
+.sd-share:hover { border-color: var(--accent-color); }
+.sd-sec--learn .statsd-card--ring { gap: 0; }
+.ps-courses { display: flex; flex-direction: column; margin-top: 18px; border-top: 1px solid var(--border-color); }
+.ps-course { display: flex; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border-color); }
+.ps-course__body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.ps-course__title { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--text-light); }
+.ps-course__meta { font-size: 0.75rem; color: var(--text-gray); }
+.ps-course__btn {
+    flex: none; font-size: 0.78rem; font-weight: 700; text-decoration: none; padding: 8px 16px; border-radius: 999px;
+    background: var(--accent-color); color: var(--on-accent, #0a0907);
+}
+.ps-course__btn--ghost { background: rgba(var(--accent-rgb), 0.14); color: var(--text-light); }
+.ps-certs-wrap { padding-top: 14px; }
+.ps-certs-title { margin: 0 0 10px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-gray); }
+.ps-certs {
+    display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px;
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent 100%);
+            mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent 100%);
+}
+.ps-cert {
+    flex: none; display: flex; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 14px;
+    border: 1px solid var(--border-color); background: rgba(var(--accent-rgb), 0.05); font-size: 0.8rem;
+}
+.ps-cert small { display: block; color: var(--text-gray); font-size: 0.7rem; }
+.ps-cert--done { border-color: rgba(var(--accent-rgb), 0.6); background: rgba(var(--accent-rgb), 0.14); }
+
+/* In the home page's Progress panel the sections sit in the normal page flow: give them room */
+.home-panel .sd-sec { margin-top: 34px; }
+.home-panel .dashboard-header + #ps-root > .sd-sec:first-child { margin-top: 22px; }
+.home-panel #home-levels-panel { margin-top: 14px; }
