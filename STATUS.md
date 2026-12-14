@@ -11,6 +11,10 @@ own notes.
 - Live data comes from `consoles_translations` (not the JSON seeds). In the DB only `ro` was behind: ~160 English values, 5 `N/A` and 27 missing pros/cons were translated/added with compare-and-set `UPDATE`s (only rows still holding the old text). `en/de/es/fr/it` in the DB were already clean.
 - Seeds `frontend/js/data/consoles-{lang}.json` + `consoles-data.js` synced (the seeds still had Romanian text in en/de/es/fr/it). `i18n.js` ro: `spec_label_bandwidth`/`spec_label_refresh` translated; `i18n.js?v=` bumped to `20261214` on all 31 importers.
 
+### Console data: `models` + technical values in all languages (2026-12-14, second pass)
+- DB `consoles_translations`: `models` (variant names/years) copied from `en` into ro/de/es/fr/it (they had none, so the app's variant row was empty outside English); ~125 technical values still in English in de/es/fr/it translated with exact-string replacement (en untouched). Seeds `frontend/js/data/consoles-{lang}.json` synced.
+- `PUT /api/consoles/:id` now also copies the saved `models` onto the other language rows (language-neutral), so admin edits no longer leave them stale.
+
 ### Last game played: covers that 404 upstream are skipped (2026-12-11)
 - `lastGameCover` (`routes/users.js`) takes the 5 closest catalogue rows (similarity ≥ 0.45) and uses the first whose cover
   actually loads (`HEAD` on the libretro/IGDB/TGDB URL; mirrored R2 keys trusted). Title shown = closest row's. Cause: Crash

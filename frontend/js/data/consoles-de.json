@@ -2,6 +2,7 @@
     {
         "id": "magnavox-odyssey",
         "release": 1972,
+        "models": [],
         "manufacturer": "Magnavox",
         "advantages": [
             "Die erste Heimvideospielkonsole der Welt",
@@ -10,7 +11,7 @@
         ],
         "history": "<strong>Historischer Kontext</strong><br><br>Zu Beginn der 1970er Jahre gab es keine Heimvideospielkonsolen. Die Heimunterhaltung beschränkte sich auf Fernsehen und Brettspiele. In Spielhallen waren bereits erste einfache elektronische Geräte erschienen, aber der Zugang für die breite Öffentlichkeit war begrenzt. Die Idee, dass Menschen interaktive Spiele auf ihrem eigenen Fernseher spielen könnten, war völlig neu und kommerziell unerschlossen.<br><br><strong>Entwicklung der Konsole</strong><br><br>Das Konzept entstand im August 1966, als Ralph H. Baer, Ingenieur bei Sanders Associates, die Idee eines interaktiven Geräts entwickelte, das an einen Fernseher angeschlossen werden sollte. Zusammen mit seinen Kollegen Bill Harrison und Bill Rusch baute Baer zwischen 1966 und 1969 sieben aufeinanderfolgende Prototypen. Der siebte, genannt „Brown Box“, enthielt Spielmechaniken und eine Lichtpistole. Nach Verhandlungen mit mehreren Herstellern, die ablehnten, unterzeichnete Magnavox im Januar 1971 den Produktionsvertrag. George Kent und das Magnavox-Team verfeinerten das Design und verzichteten auf die Farbanzeige, um Kosten zu senken und behördliche Genehmigungen zu vereinfachen. Die Konsole arbeitete nach analogen Prinzipien mit Dioden-Transistor-Logik und wurde durch Batterien oder ein Netzteil betrieben.<br><br><strong>Markteinführung</strong><br><br>Die Magnavox Odyssey wurde im September 1972 zu einem Preis von 99,95 USD eingeführt, was heute etwa 750 USD entspricht. Der Vertrieb erfolgte ausschließlich über das Magnavox-Händlernetz, was bei Verbrauchern zu Verwirrung führte — viele glaubten fälschlicherweise, sie funktioniere nur mit Magnavox-Fernsehern. Der Katalog umfasste 28 Titel, verteilt auf 11 Schaltkreiskarten. Table Tennis war im Lieferumfang enthalten, und Shooting Gallery wurde mit einer von Nintendo hergestellten Lichtpistole geliefert. Die Konsole enthielt außerdem physisches Zubehör: Würfel, Spielgeld und Jetons, was das Erlebnis zu einem Hybrid aus Videospiel und Brettspiel machte.<br><br><strong>Marktauswirkungen</strong><br><br>Im ersten Kalenderjahr wurden 69.000 Einheiten verkauft. Als die Produktion 1975 eingestellt wurde, lag die Gesamtzahl zwischen 350.000 und 367.000 Einheiten. Die internationale Expansion war bedeutend: 1973 erreichte die Konsole das Vereinigte Königreich, und 1974 weitere zehn Länder, darunter Venezuela und Mexiko. Nolan Bushnell von Atari sah im Mai 1972 eine Vorführung von Table Tennis auf der Odyssey und ließ sich davon zur Entwicklung von Pong inspirieren, was anschließend einen bedeutenden Rechtsstreit auslöste. Magnavox verklagte Atari 1974 und erzielte 1,5 Millionen USD. Ein US-Gericht erklärte 1977, dass Baers Patent „das Pionierpatent der Kunst der Videospiele“ sei.<br><br><strong>Vermächtnis</strong><br><br>Die Magnavox Odyssey bleibt die weltweit erste Heimvideospielkonsole. Ihre rechtliche Wirkung übertraf bei weitem ihre kommerzielle: Magnavox und Sanders Associates erzielten über 100 Millionen USD aus Klagen und Vergleichen mit Atari, Coleco, Mattel, Activision und Nintendo. Ralph Baer, anerkannt als „Vater der Videospiele“, erhielt 2004 die National Medal of Technology. Die Originalprototypen werden in der Smithsonian Institution aufbewahrt, und die Konsole ist Teil der ständigen Sammlung des Museum of Modern Art in New York.",
         "storage": {
-            "type": "Game cards (circuit boards with jumpers)",
+            "type": "Spielkarten (Platinen mit Jumpern)",
             "speed": "N/A",
             "interface": "Jumper"
         },
@@ -70,6 +71,7 @@
             "Durch den rasanten Wettbewerb sinken die Gewinnmargen"
         ],
         "release": 1975,
+        "models": [],
         "cpu": {
             "frequency": "N/A",
             "proces_nm": "N/A",
@@ -136,8 +138,8 @@
         },
         "storage": {
             "speed": "N/A",
-            "interface": "Proprietary (Arcade)",
-            "type": "Cartridges (Arcade model only)"
+            "interface": "Proprietär (Arcade)",
+            "type": "Module (nur Arcade-Modell)"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Mitte der 1970er Jahre wurde der Heimkonsolenmarkt von Atari Home Pong und seinen zahlreichen Imitationen dominiert. Die Produktionskosten für dedizierte Konsolen blieben hoch, und die meisten Unternehmen waren auf schwer erhältliche Sonderchips angewiesen. Coleco, ein Spielzeughersteller mit Erfahrung in der Massenproduktion, suchte nach einem Weg, schnell in diesen aufstrebenden Markt mit einem erschwinglicheren Produkt einzusteigen.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die Entstehung der Telstar-Serie ist mit einer Innovation von General Instrument in Schottland verbunden: dem AY-3-8500-Chip, auch bekannt als Ball & Paddle, der die vollständige Logik elektronischer Tennisspiele in einem einzigen Siliziumchip integrierte. Ralph Baer, der Erfinder der Magnavox Odyssey, vermittelte ein entscheidendes Treffen zwischen Coleco-Präsident Arnold Greenberg und dem Management von General Instrument. Coleco wurde schnell zum bevorzugten Kunden von GI und sicherte sich konstanten Zugang zu Chips in Zeiten, in denen andere Hersteller mit Engpässen konfrontiert waren. Eine originelle Produktionsstrategie war die Teilmontage durch den Benutzer — die Konsolen wurden elektronisch fast fertig geliefert, aber die Käufer mussten die Tasten befestigen und Dekoraufkleber anbringen, was die Herstellungskosten senkte.<br><br><strong>Markteinführung</strong><br><br>Der ursprüngliche Telstar wurde 1976 zu einem Preis von 50 USD eingeführt — halb so viel wie ein Atari Home Pong-System. Sein unmittelbarer Erfolg trieb den Absatz auf über eine Million Einheiten. Innerhalb von zwei Jahren veröffentlichte Coleco mindestens 14 Varianten der Serie: Telstar Classic mit einem Luxusgehäuse, Telstar Ranger mit Lichtpistole, Telstar Alpha mit automatischem Aufschlag und drei Schwierigkeitsgraden, Telstar Combat! mit Panzerspielen und Telstar Colortron mit Farbgrafik. Das Modell Telstar Arcade (1977) hatte eine einzigartige dreieckige geometrische Form, mit Lenkrad, Lichtpistole und Drehknöpfen auf verschiedenen Seiten sowie Cartridges mit proprietären MOS Technology MPS-7600-Chips. Ein bemerkenswertes Detail: Die in mehreren Modellen verwendete Lichtpistole war eine Nintendo-Innovation, die von Coleco erworben und integriert wurde.<br><br><strong>Marktauswirkungen</strong><br><br>Die Telstar-Serie zeigte, dass ein erschwinglicher Preis massive Verkaufsvolumina generieren kann. Die Markteinführung von 14–15 Modellen in nur zwei Jahren überschwemmte den Markt jedoch mit zu vielen Varianten, und das öffentliche Interesse an Pong-ähnlichen Spielen ging rasch zurück. Die Arcade-Modelle wiesen auch dokumentierte Designfehler auf: In Road Race konnte der Spieler das Auto in der oberen Bildschirmzone parken, um Kollisionen zu vermeiden und unbegrenzt Punkte zu sammeln, und in Speedball geriet das System manchmal in eine Endlosschleife. Bis 1980 stand Coleco aufgrund massiver unverkaufter Lagerbestände vor einer schweren Bestandskrise.<br><br><strong>Vermächtnis</strong><br><br>Die Coleco Telstar-Serie bleibt eine Fallstudie über die Risiken der Marktsättigung. Das Unternehmen überlebte die Krise durch eine radikale Neuausrichtung: die Einführung des ColecoVision im Jahr 1982 mit einer völlig anderen Architektur. Das Arcade-Modell ist mit seiner markanten Form und den austauschbaren Cartridges heute ein seltenes Sammlerstück, wobei Exemplare in gutem Zustand zwischen 120 und über 200 USD bewertet werden. Die frühe Partnerschaft mit Nintendo für optische Komponenten unterstreicht die globale Präsenz des japanischen Unternehmens lange vor dem Famicom oder dem NES.",
         "advantages": [
@@ -168,11 +170,37 @@
         "cpu": {
             "architecture": "GI AY-3-8500 (Telstar), AY-3-8700 (Combat), MOS Technology MPS-7600 (Arcade)",
             "tdp": "~5W",
-            "cores": "Single integrated chip",
+            "cores": "Einzelner integrierter Chip",
             "proces_nm": "N/A",
             "frequency": "N/A"
         },
         "release": 1976,
+        "models": [
+            {
+                "name": "Telstar",
+                "year": 1976
+            },
+            {
+                "name": "Telstar Regent",
+                "year": 1977
+            },
+            {
+                "name": "Telstar Alpha",
+                "year": 1977
+            },
+            {
+                "name": "Telstar Ranger",
+                "year": 1977
+            },
+            {
+                "name": "Telstar Colormatic",
+                "year": 1978
+            },
+            {
+                "name": "Telstar Arcade",
+                "year": 1977
+            }
+        ],
         "id": "coleco-telstar",
         "technologies": {
             "backwards_compatibility": "N/A",
@@ -197,6 +225,28 @@
     {
         "id": "atari-2600",
         "release": 1977,
+        "models": [
+            {
+                "name": "Heavy Sixer",
+                "year": 1977
+            },
+            {
+                "name": "Light Sixer",
+                "year": 1978
+            },
+            {
+                "name": "4-Switch",
+                "year": 1980
+            },
+            {
+                "name": "2-Switch",
+                "year": 1982
+            },
+            {
+                "name": "2600 Jr.",
+                "year": 1986
+            }
+        ],
         "manufacturer": "Atari",
         "advantages": [
             "Erster, der austauschbare Patronen in großem Umfang populär gemacht hat",
@@ -209,7 +259,7 @@
         ],
         "history": "<strong>Historischer Kontext</strong><br><br>Mitte der 1970er Jahre wurde der Heimkonsolenmarkt von Einzelspiel-Geräten dominiert. Magnavox Odyssey und Atari Home Pong hatten bewiesen, dass eine Nachfrage nach Heimspielen bestand, aber das dedizierte Hardware-Modell war einschränkend — der Käufer erwarb ein Gerät für ein einziges Spiel. Die Arcade-Spielindustrie entwickelte sich rasant, mit ständig neuen Titeln, aber Heimkonsumenten hatten keinen Zugang zu dieser Vielfalt. Atari wollte eine vielseitige Software-Plattform schaffen, kein statisches Gerät.<br><br><strong>Entwicklung der Konsole</strong><br><br>Atari 2600, ursprünglich Video Computer System (VCS) genannt, wurde rund um das Konzept austauschbarer Cartridges entwickelt — eine einfache, aber revolutionäre Idee: Die Hardware bleibt gleich, die Spiele wechseln. Der MOS 6507-Prozessor mit 1,19 MHz und der TIA-Grafikchip boten bescheidene, aber ausreichende Fähigkeiten für Arcade-Ports. Mit nur 128 Byte RAM mussten Programmierer ständig innovieren: River Raid von Carol Shaw führte prozedurale Level-Generierung ein, und Enduro fügte Wettereffekte und Tag-Nacht-Zyklen hinzu. Die Cartridges wuchsen von anfänglich 2 KB auf 32 KB am Ende des Lebenszyklus.<br><br><strong>Markteinführung</strong><br><br>Der Atari 2600 wurde im Oktober 1977 zum Preis von 199,99 USD eingeführt — entspricht heute etwa 1.064 USD — und als Premium-Produkt positioniert. Das mitgelieferte Spiel war Combat. Der eigentliche kommerzielle Katalysator kam 1980 mit dem Port von Space Invaders, dem ersten Killer-App des Systems: Die Konsolenverkäufe verdreifachten sich in diesem Jahr. Im November 1982 wurde die Konsole offiziell in Atari 2600 umbenannt, um sie vom geplanten Nachfolger, dem Atari 5200, zu unterscheiden.<br><br><strong>Marktauswirkungen</strong><br><br>Mit geschätzten Verkäufen von über 30 Millionen Einheiten über einen 15-jährigen Lebenszyklus (1977–1992) definierte der Atari 2600 die zweite Konsolengeneration. Die Bibliothek mit 523 offiziellen Titeln bot bemerkenswerte Vielfalt. Pac-Man verkaufte sich 7–8 Millionen Mal, trotz Kritik an seiner im Vergleich zur Arcade-Version minderwertigen Qualität. 1982 wurde Activision zum ersten großen unabhängigen Entwickler und setzte einen Präzedenzfall, der die Branche veränderte. Carol Shaw wurde mit River Raid als erste bedeutende Spieledesignerin anerkannt. Der nordamerikanische Videospiel-Crash von 1983 — teilweise ausgelöst durch die schlechten Adaptionen von Pac-Man und E.T. — erschütterte das Verbrauchervertrauen in der Region vorübergehend, aber die Konsole überlebte bis 1992.<br><br><strong>Vermächtnis</strong><br><br>Der Atari 2600 etablierte grundlegende Branchenparadigmen: Software-Plattformen, Ökosysteme von Drittentwicklern und verlängerte Lebenszyklen. Seine Standard-Joysticks waren mit MSX-, Commodore 64-, Amiga- und Sega Master System-Computern kompatibel — eine bemerkenswert frühe Standardisierung. Der Atari 2600+ (2023), ein modernes Replikat des aktuellen Atari Inc., demonstriert die anhaltende Relevanz der Plattform durch seine Fähigkeit, originale 2600- und 7800-Cartridges auszuführen.",
         "storage": {
-            "type": "Cartridge",
+            "type": "Modul",
             "speed": "N/A",
             "interface": "ROM"
         },
@@ -243,7 +293,7 @@
         },
         "gpu": {
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "frequency": "1.19 MHz",
             "capabilities": "Sprite/Spielfeld",
             "architecture": "TIA"
@@ -254,7 +304,7 @@
             "type": "RAM",
             "bus": "8-bit",
             "bandwidth": "N/A",
-            "capacity": "128 bytes"
+            "capacity": "128 Bytes"
         },
         "dimensions": {
             "width_mm": 346.1,
@@ -271,9 +321,9 @@
     {
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1970er Jahre dominierte der Atari 2600 den Heimkonsolenmarkt dank seines austauschbaren Cartridge-Systems und einer stetig wachsenden Bibliothek. Magnavox, der absolute Pionier der Heimkonsolen mit der originalen Odyssey von 1972, hatte gegenüber Atari erheblich an Boden verloren. Die Muttergesellschaft Philips suchte nach einem Weg, mit einem differenzierten Produkt in den Markt zurückzukehren, das mehr als Atari bieten würde — eine Fusion zwischen einer Spielkonsole und einem Personal Computer.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die Odyssey 2 wurde rund um zwei distinctive Ideen konzipiert: eine alphanumerische QWERTY-Folientastatur, die direkt in die Konsole integriert war, und ein umfangreiches Zubehörset. Der Intel 8048-Prozessor mit 5,37 MHz und der Intel 8244-Videochip boten 160×200 Pixel, 16 Farben und 4 monochrome Sprites. Die Tastatur ermöglichte die Eingabe von Namen für Punktestände und einfaches Programmieren über die Computer Intro!-Cartridge. Das Voice-Sprachsynthesemodul fügte kompatiblen Spielen Sprache und Musik hinzu, ohne obligatorisch zu sein. In Europa enthielt das Schachmodul C7010 einen eigenen sekundären NSC800-Prozessor — ein innovativer, aber kostspieliger Ansatz.<br><br><strong>Markteinführung</strong><br><br>Die Odyssey 2 wurde im September 1978 in Nordamerika zum Preis von 179 USD eingeführt. In Europa erschien die Konsole im Dezember 1978 unter dem Namen Philips Videopac G7000. Japan erhielt die Konsole im September 1982 zum hohen Preis von 49.800 Yen, was sie zu einer Rarität für Sammler machte. Brasilien und Peru erhielten lokalisierte Versionen auf Portugiesisch. Magnavox war dafür bekannt, am Ende von Titeln ein Ausrufezeichen hinzuzufügen — K.C. Munchkin!, Killer Bees!, Pick-axe Pete! — eine Marketingstrategie, die ikonisch wurde.<br><br><strong>Marktauswirkungen</strong><br><br>Mit rund 2 Millionen verkauften Einheiten belegte die Odyssey 2 den dritten Platz bei den Verkäufen vor 1983, hinter dem Atari 2600 und dem Intellivision. Etwa 50 Spiele wurden in Nordamerika veröffentlicht, und Ed Averett programmierte allein 24 davon. K.C. Munchkin! — das Pac-Man-Äquivalent für die Odyssey 2 — wurde nach einem von Atari in der Berufung gewonnenen Rechtsstreit vom Markt genommen. Der Erfolg der Konsole variierte je nach Region erheblich: In Brasilien und Europa, wo sie konsistenteren Support erhielt, schnitt sie deutlich besser ab als in Nordamerika. Die Produktion wurde offiziell am 20. März 1984 eingestellt.<br><br><strong>Vermächtnis</strong><br><br>Die Magnavox Odyssey 2 bleibt eine visionäre Konsole, die die Konvergenz zwischen Konsole und Computer um mindestens ein Jahrzehnt vorwegnahm. Die integrierte Tastatur, die Sprachsynthese und die hybriden Master Strategy-Spiele — die das physische Brett mit der digitalen Erfahrung kombinierten — waren Ideen ihrer Zeit voraus. Ihre Bibliothek strahlt eine unverwechselbare visuelle Identität aus. Die grafischen Einschränkungen, die auf vordefinierten Zeichen im BIOS basierten, verhinderten eine visuelle Konkurrenz mit Atari, aber die Innovationen in der Sprachsynthese bleiben Referenzpunkte in der Entwicklung von Videohardware.",
         "storage": {
-            "interface": "Cartridge",
+            "interface": "Modul",
             "speed": "N/A",
-            "type": "Cartridge ROM"
+            "type": "ROM-Modul"
         },
         "manufacturer": "Magnavox",
         "advantages": [
@@ -285,10 +335,24 @@
             "50 Titel mit unverwechselbarer visueller Identität"
         ],
         "release": 1978,
+        "models": [
+            {
+                "name": "Odyssey²",
+                "year": 1978
+            },
+            {
+                "name": "Videopac G7000",
+                "year": 1978
+            },
+            {
+                "name": "Videopac G7400",
+                "year": 1983
+            }
+        ],
         "id": "magnavox-odyssey-2",
         "generation": 2,
         "memory": {
-            "capacity": "128 bytes",
+            "capacity": "128 Bytes",
             "bandwidth": "N/A",
             "bus": "8-bit",
             "type": "RAM"
@@ -297,7 +361,7 @@
         "gpu": {
             "frequency": "N/A",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "architecture": "Intel 8244/8245",
             "capabilities": "4 Sprites 8x8, 16 Farben, Bitmap-Zeichen"
         },
@@ -367,21 +431,35 @@
         },
         "gpu": {
             "capabilities": "Kachelbasiertes Spielfeld, 16 Farben",
-            "architecture": "STIC (Standard Television Interface Chip)",
+            "architecture": "STIC (Standard-Fernseh-Schnittstellenchip)",
             "tflops": "N/A",
-            "units": "8 sprites hardware",
+            "units": "8 Hardware-Sprites",
             "frequency": "N/A"
         },
         "name": "Intellivision",
         "generation": 2,
         "memory": {
-            "capacity": "1456 bytes",
+            "capacity": "1456 Bytes",
             "type": "RAM",
             "bus": "16-bit",
             "bandwidth": "N/A"
         },
         "id": "intellivision",
         "release": 1979,
+        "models": [
+            {
+                "name": "Intellivision",
+                "year": 1979
+            },
+            {
+                "name": "Intellivision II",
+                "year": 1982
+            },
+            {
+                "name": "INTV System III",
+                "year": 1985
+            }
+        ],
         "manufacturer": "Mattel",
         "advantages": [
             "Erste 16-Bit-Konsole mit CP1610",
@@ -393,9 +471,9 @@
         ],
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1970er Jahre dominierte der Atari 2600 den Heimkonsolenmarkt fast vollständig. Die pixeligen Grafiken und der extrem begrenzte Speicher der Atari-Konsole ließen jedoch im Vergleich zu den Arcade-Spielen der Ära vieles zu wünschen übrig. Mattel Electronics, die Elektronikabteilung des Spielzeugherstellers, erkannte eine Gelegenheit, eine technisch überlegene Konsole zu lancieren, die den ersten „Konsolenkrieg“ in der Geschichte der Branche auslösen könnte.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der Intellivision wurde rund um den 16-Bit-Mikroprozessor General Instrument CP1610 mit 2 MHz entwickelt — eine mutige Wahl im Vergleich zu den 8-Bit-Alternativen der Ära. Der STIC-Grafikchip (Standard Television Interface Chip) verwendete einen kachelbasierten Ansatz, bei dem Szenen aus kleinen Zellen aufgebaut wurden, anstatt jeden einzelnen Pixel zu speichern, was die extrem begrenzte RAM von 1.456 Bytes schonte. Die Konsole unterstützte 8 Hardware-Sprites und eine Palette von 16 Farben. Der Controller erfand die Interaktion neu: eine Richtungsscheibe mit 16 Richtungen, kontextbezogene Kunststoffüberlagerungen für jedes Spiel und eine 12-Tasten-Zifferntastatur für komplexe Eingaben.<br><br><strong>Markteinführung</strong><br><br>Der Intellivision wurde 1979 zunächst als Test in Fresno, Kalifornien, zum Preis von 299 USD eingeführt. Der landesweite Launch in den USA folgte 1980. Die Werbekampagne enthielt direkte Vergleiche mit dem Atari 2600 und behauptete grafische Überlegenheit — eine aggressive Taktik ohne Präzedenzfall in der Branche. Las Vegas Poker & Blackjack wurde mit ca. 1,939 Millionen Einheiten zum meistverkauften Spiel auf der Konsole. Major League Baseball revolutionierte das Sportgenre durch mehrere Perspektiven und echte Statistiken.<br><br><strong>Marktauswirkungen</strong><br><br>Zwischen 1980 und 1983 verkaufte der Intellivision über 3,75 Millionen Einheiten und gewann einen bedeutenden Marktanteil gegenüber Atari. Die Konsole dominierte das Sportsimulationssegment und zeigte, dass das Publikum mehr forderte, als die vorhandenen Konsolen boten. PlayCable (1981), das das Herunterladen von Spielen über Kabelfernsehen ermöglichte, nahm das moderne digitale Vertriebsmodell um Jahrzehnte vorweg. Die Keyboard Component (aufgrund ihrer Größe „Blauer Wal“ genannt), als Computerzubehör versprochen, litt unter massiven Verzögerungen und führte zu einer Untersuchung durch die US Federal Trade Commission (FTC) wegen irreführender Werbung — nur 4.000 Einheiten wurden vor der Stornierung produziert. Der nordamerikanische Videospiel-Crash von 1983 brachte Verluste von über 280 Millionen USD mit sich und zwang Mattel, seine Vermögenswerte zu verkaufen.<br><br><strong>Vermächtnis</strong><br><br>Der Intellivision initiierte den ersten Konsolenkrieg in der Geschichte der Branche und zeigte, dass das Publikum komplexere Erlebnisse wollte, als die vorhandene Hardware bot. Die Richtungsscheibe beeinflusste das Controller-Design für ganze Generationen, und PlayCable bleibt der erste digitale Spielevertriebsdienst über Kabelfernsehen. INTV Corporation setzte die Produktion bis 1990 fort. Die Marke wurde im Mai 2024 von Atari übernommen, und der Intellivision Sprint — eine moderne Konsole mit Scheiben-Controller und HDMI-Ausgang — war für 2025 geplant. IGN platzierte den Intellivision auf Platz 14 in seinem Konsolen-Ranking aller Zeiten.",
         "storage": {
-            "type": "Cartridge ROM",
+            "type": "ROM-Modul",
             "speed": "N/A",
-            "interface": "Cartridge"
+            "interface": "Modul"
         },
         "dimensions": {
             "width_mm": 292,
@@ -410,7 +488,7 @@
             "bus": "8-bit",
             "type": "RAM",
             "bandwidth": "N/A",
-            "capacity": "64 bytes"
+            "capacity": "64 Bytes"
         },
         "generation": 2,
         "advantages": [
@@ -428,7 +506,7 @@
             "frequency": "N/A"
         },
         "storage": {
-            "type": "ROM Cartridge",
+            "type": "ROM-Modul",
             "speed": "N/A",
             "interface": "ROM"
         },
@@ -457,11 +535,12 @@
         "cpu": {
             "proces_nm": "N/A",
             "cores": "1C",
-            "architecture": "Intel 8021 / TI TMS1100 (on cartridge)",
+            "architecture": "Intel 8021 / TI TMS1100 (auf dem Modul)",
             "tdp": "1 W / 110 mW",
             "frequency": "100 kHz"
         },
         "release": 1979,
+        "models": [],
         "dimensions": {
             "width_mm": 157,
             "height_mm": 79,
@@ -471,12 +550,22 @@
     },
     {
         "release": 1982,
+        "models": [
+            {
+                "name": "4-Port",
+                "year": 1982
+            },
+            {
+                "name": "2-Port",
+                "year": 1983
+            }
+        ],
         "id": "atari-5200",
         "history": "<strong>Historischer Kontext</strong><br><br>Zu Beginn der 1980er Jahre dominierte der Atari 2600 den Heimkonsolenmarkt, aber es wurde zunehmend deutlich, dass seine 1977 eingeführte Hardware nicht mit den neuen Arcade-Titeln der Ära mithalten konnte. Die ColecoVision war 1982 erschienen und hatte gezeigt, dass das Publikum getreuere Arcade-Umsetzungen wollte. Atari brauchte dringend einen Nachfolger, um den Konkurrenten Intellivision und ColecoVision zu begegnen, ohne seine Nutzerbasis aufzugeben.<br><br><strong>Entwicklung der Konsole</strong><br><br>Das Atari 5200 SuperSystem wurde auf Basis der Architektur der Atari 8-Bit-Computer (400/800) entwickelt, was die Entwicklung beschleunigte, aber auch die Kosten erhöhte. Der MOS 6502C-Prozessor, 16 KB RAM und die ANTIC/GTIA-Videochipsets boten Auflösungen bis zu 320×192 und Unterstützung für Paletten mit 128 oder 256 Farben — eine merkliche Verbesserung gegenüber dem 2600. Der 360-Grad-Analogjoystick war konzeptionell innovativ, aber der fehlerhafte Selbstzentrierungsmechanismus — ein Gummibalg statt Metallfedern — machte die Steuerung ungenau und unzuverlässig und verwandelte den Controller in die Hauptschwäche des Systems.<br><br><strong>Markteinführung</strong><br><br>Der Atari 5200 wurde im Oktober 1982 zum Preis von 269 USD eingeführt — teurer als die ColecoVision und deutlich teurer als der 2600. Der mitgelieferte Titel Super Breakout konnte die grafische Leistung des Systems nicht unter Beweis stellen, anders als Donkey Kong bei der ColecoVision. Der Launch verlief langsam und war zunächst auf große Einzelhändler beschränkt, bevor er sich erst im Januar 1983 landesweit ausweitete. Die Konsole war anfänglich inkompatibel mit der umfangreichen 2600-Spielbibliothek — eine fragwürdige strategische Entscheidung.<br><br><strong>Marktauswirkungen</strong><br><br>Als der nordamerikanische Videospiel-Crash von 1983 die Branche traf, war der Atari 5200 bereits anfällig. Viele Dritthersteller zogen ihre Unterstützung zurück, die Bibliothek blieb im Vergleich zum 2600 begrenzt, und der Atari 400-Computer — günstiger und mit denselben Fähigkeiten plus Tastatur — unterhöhlte intern die Position der Konsole. Die flexiblen Innenschaltkreise der Controller waren anfällig für Fehlfunktionen, was das Finden eines funktionierenden Controllers selbst für heutige Sammler zur Herausforderung macht. Atari gab am 21. Mai 1984 offiziell die Einstellung der Produktion bekannt, nach nur 19 Monaten auf dem Markt.<br><br><strong>Vermächtnis</strong><br><br>Der Atari 5200 bleibt in der Branchengeschichte als Fallstudie für leistungsstarke Hardware, die durch schlechte Ergonomie und eine fehlerhafte Einführungsstrategie untergraben wurde. Ein späterer Adapter fügte Kompatibilität mit Atari 2600-Spielen hinzu — Beweis dafür, dass die anfängliche Inkompatibilitätsentscheidung ein Fehler gewesen war. Die Homebrew-Community und moderne Sammler haben kreative Lösungen durch Controller-Adapter und Multi-Cartridges wie die Multicard Ultimate SD gefunden und halten das System für neue Generationen von Enthusiasten am Leben.",
         "storage": {
             "interface": "ROM",
             "speed": "N/A",
-            "type": "Cartridge"
+            "type": "Modul"
         },
         "manufacturer": "Atari",
         "advantages": [
@@ -518,7 +607,7 @@
         },
         "name": "Atari 5200",
         "gpu": {
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "tflops": "N/A",
             "frequency": "1.79 MHz",
             "capabilities": "Spieler/Rakete",
@@ -534,6 +623,7 @@
     {
         "id": "colecovision",
         "release": 1982,
+        "models": [],
         "cpu": {
             "frequency": "3.58 MHz",
             "architecture": "Zilog Z80",
@@ -557,7 +647,7 @@
             "ray_tracing": false,
             "vrr": false,
             "other": "Arcade-Ports",
-            "backwards_compatibility": "Atari 2600 (adapter)"
+            "backwards_compatibility": "Atari 2600 (Adapter)"
         },
         "manufacturer": "Coleco",
         "advantages": [
@@ -568,7 +658,7 @@
         ],
         "history": "<strong>Historischer Kontext</strong><br><br>Zu Beginn der 1980er Jahre wurde der Konsolenmarkt vom Atari 2600 dominiert, aber die Verbraucher verlangten zunehmend getreuere Arcade-Umsetzungen. Arcade-Spiele hatten sich seit 1977, als der Atari 2600 eingeführt worden war, stark weiterentwickelt, und die Hardware der Konsole konnte Titel wie Donkey Kong oder Zaxxon nicht mehr korrekt darstellen. Die ColecoVision erschien als direkte Antwort auf diese Nachfrage mit dem ausdrücklichen Ziel, das Arcade-Erlebnis nach Hause zu bringen.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die ColecoVision wurde mit Hochleistungskomponenten gebaut: dem Zilog Z80-Prozessor mit 3,58 MHz und dem TI TMS9918A-Grafikchipset — demselben, der in MSX-Computern verwendet wurde — das 32 Sprites und eine Auflösung von 256×192 ermöglichte. Die strategische Partnerschaft mit Nintendo ermöglichte die Aufnahme von Donkey Kong als Pack-in-Titel, ein Deal, der die Konsole zum Symbol der Arcade-Treue im Heimbereich machte. Die auf Standardkomponenten basierende Architektur erleichterte schnelle Arcade-Ports und Kompatibilität mit MSX-Spielen.<br><br><strong>Markteinführung</strong><br><br>Die ColecoVision wurde im August 1982 zum Preis von 175 USD eingeführt — teurer als der Atari 2600, aber durch die überlegene Grafikqualität gerechtfertigt. Donkey Kong als Pack-in-Titel war ein entscheidendes Verkaufsargument. Titel wie Zaxxon, Smurf: Rescue in Gargamel's Castle, Lady Bug, Venture und Mousetrap demonstrierten die Leistung des Systems. Erweiterungsmodul #1 ermöglichte die Ausführung der gesamten Atari 2600-Bibliothek — eine seltene Abwärtskompatibilitätsfunktion.<br><br><strong>Marktauswirkungen</strong><br><br>Die ColecoVision verkaufte sich vor dem nordamerikanischen Videospiel-Crash von 1983 rund 6 Millionen Mal und gewann einen bedeutenden Anteil gegenüber dem Atari 2600. Die Konsole zeigte, dass das Publikum bereit war, mehr für authentische Arcade-Qualität zu zahlen. Das Scheitern des Adam-Computers — der unter schwerwiegenden technischen Defekten litt, darunter das Löschen von Kassettendaten beim Start — verbrauchte die Ressourcen des Unternehmens und beschädigte Colecos Ruf erheblich. Der nordamerikanische Videospiel-Crash von 1983 traf alle Konsolen gleichermaßen, und Coleco konnte nicht überleben.<br><br><strong>Vermächtnis</strong><br><br>Nintendo-Ingenieure nannten die ColecoVision als Referenzpunkt für die Famicom-Architektur, insbesondere für die Beseitigung von Grafikflimmern. Die Konsole zeigte, dass die Spielbibliothek und die Qualität der Arcade-Ports wichtiger sind als der Einführungspreis. Heute wird die ColecoVision von Sammlern und der Homebrew-Community geschätzt, die auf einer technisch bemerkenswerten bewährten Plattform weiterhin neue Spiele produzieren.",
         "storage": {
-            "type": "Cartridge",
+            "type": "Modul",
             "interface": "ROM",
             "speed": "N/A"
         },
@@ -576,7 +666,7 @@
             "capabilities": "32 Sprites",
             "architecture": "TMS9918A",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "frequency": "10.74 MHz"
         },
         "name": "ColecoVision",
@@ -598,7 +688,7 @@
         "output_video": {
             "hdr": "N/A",
             "refresh": "Analog",
-            "resolution": "Vector (no pixels)",
+            "resolution": "Vektor (keine Pixel)",
             "upscaling": "N/A"
         },
         "image": "assets/images/consoles/vectrex.webp",
@@ -616,6 +706,7 @@
             "Ungünstiger Zeitpunkt im Zusammenhang mit dem Crash von 1983"
         ],
         "release": 1982,
+        "models": [],
         "cpu": {
             "frequency": "1.5 MHz",
             "architecture": "Motorola 68A09",
@@ -640,15 +731,15 @@
         "manufacturer": "GCE",
         "gpu": {
             "tflops": "N/A",
-            "units": "CRT vector",
+            "units": "Vektor-CRT",
             "frequency": "N/A",
             "capabilities": "Vektorgrafiken",
-            "architecture": "Vector display"
+            "architecture": "Vektoranzeige"
         },
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Modul"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Zu Beginn der 1980er Jahre verwendeten alle Heimkonsolen Raster-Displays — Bilder, die aus Pixeln auf dem Fernsehbildschirm aufgebaut wurden. Vektor-Arcade-Spiele — Asteroids, Battlezone, Tempest — erzeugten glatte und klare Grafiken, die auf den Raster-Fernsehern der Ära nicht originalgetreu wiedergegeben werden konnten. Smith Engineering erkannte die Möglichkeit, genau diese Vektortechnologie nach Hause zu bringen, mit einer Konsole, die ihren eigenen Monitor enthielt.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der Vectrex wurde von Smith Engineering, einem Unternehmen aus Santa Monica, das Kreativität und Innovation priorisierte, entwickelt. Der Motorola 68A09-Prozessor mit 1,5 MHz, 1 KB RAM und 8 KB ROM trieb einen 9-Zoll-Vektor-CRT-Monitor an, der direkt in die Konsole integriert war — und damit die Abhängigkeit von einem Fernseher eliminierte. Die Vektorgrafiken erzeugten außergewöhnlich klare und pixelierungsfreie Bilder. Um den Mangel an nativer Farbe zu kompensieren, enthielt jedes Spiel eine farbige Kunststofffolie, die auf den Bildschirm aufgelegt wurde — eine ingeniöse Lösung, die die Illusion von Farbe ohne Verbrauch von Prozessorressourcen bot. Die Konsole wurde zunächst von General Consumer Electronics und später von Milton Bradley vermarktet.<br><br><strong>Markteinführung</strong><br><br>Der Vectrex wurde im Oktober 1982 zum Preis von 199 USD eingeführt. Das Spiel Mine Storm war in der ROM der Konsole enthalten — ein Asteroids-Klon. Die offizielle Bibliothek umfasste etwa 28 Titel, darunter getreue Ports von Cinematronics und Konami. Ein bemerkenswertes Zubehör war der 3-D Imager — das erste 3D-Peripheriegerät für eine Konsole, das über eine rotierende Scheibe mit Filtern funktionierte, die Bilder für jedes Auge synchronisierte. Der Light Pen ermöglichte das direkte Zeichnen auf dem Bildschirm.<br><br><strong>Marktauswirkungen</strong><br><br>Der Vectrex kam gleichzeitig mit dem nordamerikanischen Videospiel-Crash von 1983 auf den Markt. Die Presse hatte den Mangel an nativer Farbe scharf kritisiert, und die Preise für Computer wie den Commodore 64 waren drastisch gesunken und boten zu ähnlichen Preisen weitaus mehr Funktionalität. Mine Storm wurde für einen Bug auf Level 13 berühmt, der das System einfror — Benutzer, die das Problem meldeten, erhielten die korrigierte Version Mine Storm II kostenlos, heute ein äußerst seltenes Stück. Im Februar 1984 stellte Milton Bradley die Konsole ein und verursachte Verluste von 31,6 Millionen USD.<br><br><strong>Vermächtnis</strong><br><br>Der Vectrex bleibt die einzige Heimspielkonsole, die jemals Vektor-Display-Technologie verwendet hat — eine einzigartige Auszeichnung in der Geschichte der Branche. Die leidenschaftliche Homebrew-Community erstellt weiterhin neue Spiele für die Plattform. Das Vectrex Mini-Projekt auf Kickstarter sammelte über 1,3 Millionen USD für eine verkleinerte Version mit AMOLED-Bildschirm und bewies damit, dass Vektorinnovation auch heute noch relevant ist.",
         "dimensions": {
@@ -669,7 +760,7 @@
         },
         "gpu": {
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "frequency": "5.37 MHz",
             "capabilities": "64 Sprites",
             "architecture": "PPU"
@@ -712,10 +803,20 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Modul"
         },
         "id": "famicom",
         "release": 1983,
+        "models": [
+            {
+                "name": "HVC-001",
+                "year": 1983
+            },
+            {
+                "name": "AV Famicom",
+                "year": 1993
+            }
+        ],
         "dimensions": {
             "width_mm": 150,
             "height_mm": 60,
@@ -734,16 +835,30 @@
         "storage": {
             "interface": "ROM",
             "speed": "N/A",
-            "type": "Cartridge + Sega My Card"
+            "type": "Modul + Sega My Card"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Zu Beginn der 1980er Jahre war Sega ein anerkanntes Unternehmen in der Arcade-Industrie mit erfolgreichen Titeln in Spielhallen. Der Arcade-Markt befand sich jedoch in einem sichtbaren Rückgang, und Unternehmen suchten nach neuen Richtungen. Unter der Führung von Hayao Nakayama beschloss Sega, sein Arcade-Hardware-Know-how auf eine Heimkonsole zu übertragen und damit in ein neues Segment einzusteigen — Heimkonsolen — gegen Nintendo, das bereits den Famicom vorbereitete.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die SG-1000 wurde mit Standardkomponenten entwickelt, eine klare Entscheidung für Kostenkontrolle und schnelle Produktion. Die Konfiguration umfasste den Zilog Z80A-Prozessor mit 3,58 MHz, den Texas Instruments TMS9918A VDP, 1 KB System-RAM und 16 KB VRAM. Die Konsole lieferte eine Auflösung von 256×192, 16 Farben und bis zu 32 Sprites. Der Sound wurde vom SN76489AN-Chip verwaltet. Die Plattform unterstützte zwei Speicherformate: ROM-Cartridges und Sega My Card, letztere erforderte das Card Catcher-Zubehör. Die Bibliothek umfasste adaptierte Arcade-Titel, darunter das erste Spiel von Yuji Naka.<br><br><strong>Markteinführung</strong><br><br>Die SG-1000 kam am 15. Juli 1983 auf den Markt — am selben Tag wie Nintendos Famicom — zum Preis von 15.000 Yen. Segas interne Schätzungen waren vorsichtig, aber das anfängliche Ergebnis übertraf die Erwartungen: rund 160.000 im ersten Jahr verkaufte Einheiten gegenüber einer Prognose von 50.000. Der gleichzeitige Launch mit dem Famicom verwandelte das Debüt der SG-1000 von Anfang an in eine direkte Konfrontation, eine Auseinandersetzung, die Sega nicht gewonnen hatte.<br><br><strong>Marktauswirkungen</strong><br><br>Obwohl der technische Vorteil auf Nintendos Seite lag, bewies die SG-1000, dass Sega ein relevantes Produkt für das Heimpublikum entwickeln konnte. Die offizielle Präsenz blieb auf Japan konzentriert, mit begrenzter Distribution auf einigen externen Märkten und dem Auftreten kompatibler Klone. Kommerziell konnte das System die Stärke des Famicom nicht erreichen, und Kritiken richteten sich gegen die eingeschränkteren Grafikfähigkeiten und die weniger sichtbare Bibliothek. Dennoch gaben die Ergebnisse dem Unternehmen das nötige Vertrauen, weiterhin in Consumer-Hardware zu investieren.<br><br><strong>Vermächtnis</strong><br><br>Die SG-1000 eröffnete Segas Weg in den Heimkonsolenmarkt und legte die direkten technologischen Grundlagen für das Master System. Die Hardware-Progression — SC-3000, SG-1000 II, Mark III — verwandelte die SG-1000 in einen echten Ausgangspunkt für die folgenden Sega-Generationen, die mit dem Erfolg der Mega Drive-Ära gipfelten. Für die Unternehmensgeschichte bleibt die SG-1000 der Debüt-Moment, der die Phase der Hardware-Reife in den folgenden Jahren ermöglichte.",
         "id": "sega-sg-1000",
         "release": 1983,
+        "models": [
+            {
+                "name": "SG-1000",
+                "year": 1983
+            },
+            {
+                "name": "SG-1000 II",
+                "year": 1984
+            },
+            {
+                "name": "Mark III",
+                "year": 1985
+            }
+        ],
         "gpu": {
             "capabilities": "256×192, 16 Farben, 32 Sprites",
             "architecture": "Texas Instruments TMS9918A",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "frequency": "10.74 MHz"
         },
         "name": "Sega SG-1000",
@@ -803,6 +918,16 @@
         },
         "id": "nes",
         "release": 1985,
+        "models": [
+            {
+                "name": "NES (Front Loader)",
+                "year": 1985
+            },
+            {
+                "name": "NES-101 (Top Loader)",
+                "year": 1993
+            }
+        ],
         "cpu": {
             "cores": "1C",
             "proces_nm": "2.0 µm",
@@ -821,7 +946,7 @@
             "bandwidth": "N/A",
             "type": "RAM + VRAM + sprite RAM",
             "bus": "8-bit",
-            "capacity": "2 KB RAM + 2 KB VRAM + 256 bytes sprite RAM"
+            "capacity": "2 KB RAM + 2 KB VRAM + 256 Bytes Sprite-RAM"
         },
         "manufacturer": "Nintendo",
         "advantages": [
@@ -832,13 +957,13 @@
         ],
         "history": "<strong>Historischer Kontext</strong><br><br>Der nordamerikanische Videospiel-Crash von 1983 hatte den nordamerikanischen Markt verwüstet: massive Lagerbestände unverkaufter Spiele, zögerliche Einzelhändler und eine Industrie, die ihre Glaubwürdigkeit bei den Verbrauchern verloren hatte. In Europa hatten Konsolen nie eine solide Präsenz erlangt. Atari, der unbestrittene Marktführer der Vorgängergeneration, war kommerziell zusammengebrochen. Nintendo, das den japanischen Markt seit 1983 mit dem Famicom dominiert hatte, sah eine große Chance auf diesem desorientierten Markt — musste aber den Westen mit einer radikal anderen Strategie angehen.<br><br><strong>Entwicklung der Konsole</strong><br><br>Für den amerikanischen Markt gestaltete Nintendo den Famicom sowohl visuell als auch strategisch neu. Das Front-Loading-ZIF-Design und die Consumer-Electronics-Ästhetik sollten das Produkt von der negativen Wahrnehmung von „Videospielen“ distanzieren. Der 10NES-Chip wurde als Schutzsystem gegen nicht autorisierte Spiele hinzugefügt. Der D-Pad-Controller, der Zapper und R.O.B. (Robotic Operating Buddy) vervollständigten das Paket mit unverwechselbarem Zubehör. Nintendo legte einen strengen Lizenzrahmen für Drittentwickler fest, mit klaren Genehmigungsregeln und jährlichen Veröffentlichungslimits — eine direkte Lektion aus dem Chaos, das zum nordamerikanischen Videospiel-Crash von 1983 geführt hatte.<br><br><strong>Markteinführung</strong><br><br>Das NES wurde zunächst 1985 in New York eingeführt, gefolgt vom landesweiten Launch in den USA 1986, der Expansion nach Europa und Australien 1987 und weiteren Regionen später. Diese sorgfältige schrittweise Sequenzierung festigte nach und nach das kommerzielle Vertrauen in die Plattform. Der 72-Pin-Stecker und die Interaktion mit dem 10NES-Chip trugen zum bekannten blinkenden roten Lichtproblem bei, verhinderten aber nicht den massiven Erfolg der Konsole.<br><br><strong>Marktauswirkungen</strong><br><br>Das NES belebte den nordamerikanischen Videospielmarkt nach dem Crash von 1983 praktisch neu. Mit über 61 Millionen weltweit verkauften Einheiten dominierte die Konsole durch Spiele und Distribution, obwohl das Sega Master System überlegene Hardware bot. Die auf dem NES entstandenen Franchises — Super Mario Bros., The Legend of Zelda, Metroid, Mega Man — definieren die Branche noch heute. Das Sega Master System gewann wichtige Regionalmärkte (Europa, Brasilien), konnte aber die globale Dominanz des NES nicht herausfordern.<br><br><strong>Vermächtnis</strong><br><br>Das NES normalisierte die Idee von Qualitätsstandards für Software und etablierte ein Geschäftsmodell — strenge Drittanbieter-Lizenzierung, redaktionelle Kontrolle, Plattform-Branding — das alle nachfolgenden Konsolengenerationen beeinflusste. Die Plattform markierte den Moment, in dem der Konsolenmarkt in eine reife und vorhersehbare Phase eintrat. Das Erbe setzt sich durch offizielle Emulation, moderne Retro-Hardware und eine aktive Homebrew-Community fort.",
         "storage": {
-            "type": "Cartridge + Famicom Disk System",
+            "type": "Modul + Famicom Disk System",
             "speed": "N/A",
-            "interface": "ROM + proprietary 3-inch floppy disk"
+            "interface": "ROM + proprietäre 3-Zoll-Diskette"
         },
         "gpu": {
             "frequency": "5.37 MHz",
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "tflops": "N/A",
             "architecture": "Ricoh 2C02",
             "capabilities": "256×240, 54 Farben, max. 25 gleichzeitig"
@@ -861,15 +986,15 @@
         "history": "<strong>Historischer Kontext</strong><br><br>Mitte der 1980er Jahre hatte Nintendos NES nach dem nordamerikanischen Videospiel-Crash von 1983 rasch die Dominanz auf dem nordamerikanischen und japanischen Markt erlangt. Sega, mit der in Japan eingeführten SG-1000 und Mark III, suchte mit einer technisch überlegenen Konsole westliche Märkte zu erobern. Nintendos exklusive Lizenzierungsrichtlinien begrenzten Drittentwickler und schufen eine Gelegenheit für Sega, unzufriedene Studios und Verbraucher anzuziehen, die Alternativen wollten.<br><br><strong>Entwicklung der Konsole</strong><br><br>Das Master System stammte aus der SG-1000-Linie, wobei der eigentliche Ausgangspunkt die Mark III war, die am 20. Oktober 1985 in Japan eingeführt wurde. Der intern entwickelte VDP, basierend auf dem TMS9918-Design und im Modus IV erweitert, bot eine Auflösung von 256×192 mit 32 gleichzeitigen Farben aus einer Palette von 64 — reicher als die NES. Das System verarbeitete bis zu 64 Sprites mit einem Limit von 8 pro Zeile. Der Standardsound stammte vom SN76489, während die japanische Variante den YM2413 FM für eine deutlich überlegene Audiosignatur hinzufügen konnte. Die Konsole unterstützte ROM-Cartridges und Sega Cards, ein erschwinglicheres kompaktes Format. Ungewöhnliche Peripheriegeräte umfassten den Light Phaser und die SegaScope 3-D-Brille.<br><br><strong>Markteinführung</strong><br><br>1986 gestaltete Sega die Plattform für den amerikanischen Markt unter dem Namen Master System neu, mit einem auf moderne Elektronik ausgerichteten visuellen Design. Die weiße Gitterverpackung war einprägsam, aber die Marketingwirkung blieb hinter den Erwartungen zurück. 1987 wurden die US-Vertriebsrechte an Tonka übertragen — ein Unternehmen ohne Erfahrung in der Elektronik — was die Lokalisierung wichtiger Titel verlangsamte und die kommerzielle Positionierung der Plattform schwächte. In Europa und Brasilien erzielte eine effiziente lokale Distribution deutlich bessere Ergebnisse.<br><br><strong>Marktauswirkungen</strong><br><br>Obwohl die Hardware des Master Systems der NES technisch überlegen war, blieben die Verkäufe in Japan und Nordamerika aufgrund von Nintendos Richtlinien, die den Support von Drittentwicklern einschränkten, schwach. Die Konsole baute in Europa und besonders in Brasilien eine starke Identität auf, wo die Beziehung mit Tectoy sie in ein dauerhaftes Phänomen mit verlängerter Langzeitproduktion verwandelte. Die Pause-Taste auf der Konsole — nicht auf dem Controller — bleibt eine im Alltag kritisierte Designentscheidung.<br><br><strong>Vermächtnis</strong><br><br>Das Master System bleibt eine wesentliche Plattform zum Verständnis von Segas Übergang von Arcade zu Heimkonsolen. Die außergewöhnliche Langlebigkeit in Brasilien — wo die Konsole jahrzehntelang produziert und verkauft wurde — zeigt, dass kommerzieller Erfolg ebenso sehr von Distribution und lokaler Anpassung abhängt wie von der Hardwarequalität. Die Konsole bereitete das technische und kommerzielle Fundament für den Erfolg der Mega Drive-Ära.",
         "gpu": {
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "frequency": "10.74 MHz",
             "capabilities": "256×192, 32 gleichzeitige Farben aus 64, 64 Sprites",
             "architecture": "VDP (basierend auf TMS9918, Modus 4)"
         },
         "storage": {
             "speed": "N/A",
-            "interface": "ROM + card",
-            "type": "Cartridge + Sega Card"
+            "interface": "ROM + Karte",
+            "type": "Modul + Sega Card"
         },
         "name": "Sega Master System",
         "generation": 3,
@@ -888,6 +1013,16 @@
             "frequency": "3.58 MHz"
         },
         "release": 1985,
+        "models": [
+            {
+                "name": "Master System",
+                "year": 1986
+            },
+            {
+                "name": "Master System II",
+                "year": 1990
+            }
+        ],
         "disadvantages": [
             "Schwache Umsätze in Japan und Nordamerika",
             "Die Richtlinien von Nintendo beschränkten die Unterstützung durch Drittanbieter.",
@@ -929,7 +1064,7 @@
             "backwards_compatibility": "Atari 2600"
         },
         "cpu": {
-            "frequency": "1.79 MHz (1.19 MHz in 2600 mode)",
+            "frequency": "1.79 MHz (1.19 MHz im 2600-Modus)",
             "architecture": "Atari SALLY (angepasster 6502)",
             "tdp": "~5W",
             "proces_nm": "N/A",
@@ -950,7 +1085,7 @@
             "bandwidth": "N/A"
         },
         "gpu": {
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "tflops": "N/A",
             "frequency": "7.16 MHz",
             "capabilities": "100 Sprites, 256 Farben, 25 Farben pro Zeile",
@@ -958,6 +1093,12 @@
         },
         "id": "atari-7800",
         "release": 1986,
+        "models": [
+            {
+                "name": "7800",
+                "year": 1986
+            }
+        ],
         "manufacturer": "Atari",
         "advantages": [
             "Native Abwärtskompatibilität mit nahezu allen 2600-Spielen",
@@ -967,8 +1108,8 @@
         ],
         "history": "<strong>Historischer Kontext</strong><br><br>Zu Beginn der 1980er Jahre alterte der Atari 2600 im Vergleich zu den neuen Konsolen der Ära sichtlich. Die ColecoVision hatte gezeigt, dass das Publikum getreuere Arcade-Umsetzungen forderte, und Nintendos NES bereitete sich darauf vor, den amerikanischen Markt zu betreten. Atari brauchte nach dem nordamerikanischen Videospiel-Crash von 1983 dringend einen leistungsstarken Nachfolger des 2600, der direkt mit den neuen Konkurrenten rivalisieren konnte.<br><br><strong>Entwicklung der Konsole</strong><br><br>Das Atari 7800 ProSystem wurde von General Computer Corporation unter der Koordination von Steve Golson entwickelt, mit dem Ziel, die Einschränkungen der Modelle 2600 und 5200 schnell zu übertreffen. Die Plattform war intern zunächst als Atari 3600 bekannt. Der MARIA-Chip mit 7,16 MHz konnte bis zu 100 Sprites verarbeiten und verwendete eine Palette von 256 Farben, mit 25 auf einer einzelnen Scanline darstellbaren. Ein wesentlicher Differenzierungspunkt: native Abwärtskompatibilität mit fast allen Atari 2600-Cartridges. Der Audio blieb aus Kosten- und Kompatibilitätsgründen auf dem TIA basiert, mit der Option, den POKEY-Chip direkt in Cartridges für Titel einzubauen, die fortschrittlicheren Sound benötigten.<br><br><strong>Markteinführung</strong><br><br>Obwohl die Konsole 1984 angekündigt worden war, blockierte der Eigentümerwechsel zwischen Warner und Atari Corporation den effektiven Launch fast zwei Jahre lang und hielt bereits produzierte Einheiten auf Lager. Als das System 1986 in großem Maßstab auf den Markt kam, hatte die NES bereits solide Positionen im Einzelhandel gewonnen. Der Einführungspreis von 140 USD war wettbewerbsfähig, und die Kompatibilität mit 2600-Spielen war ein wichtiges Argument, aber bescheidenes Marketing begrenzte die Produktpräsenz.<br><br><strong>Marktauswirkungen</strong><br><br>Der Atari 7800 konnte das gegenüber NES und Master System verlorene Terrain nicht zurückgewinnen, obwohl er aufgrund niedriger Produktionskosten ein profitables Produkt für das Unternehmen war. Der Support von Drittanbietern wurde durch Nintendos Exklusivitätsvereinbarungen eingeschränkt, die Studios daran hinderten, gleichzeitig auf konkurrierenden Plattformen zu veröffentlichen. Der offizielle Rückzug erfolgte Anfang 1992, nach etwa 6 Jahren Marktpräsenz.<br><br><strong>Vermächtnis</strong><br><br>Der Atari 7800 validierte das Konzept der Abwärtskompatibilität als echtes strategisches Argument — ein wichtiges Branchenerstmals. Die Konsole zeigte, dass eine Plattform Wert durch den Zugang zu einer älteren Bibliothek bieten kann, nicht nur durch neue Spiele. Der digitale Signaturmechanismus für Cartridges, der nicht autorisierte Software einschränkte, nahm die Schutzsysteme späterer Generationen vorweg. Im aktuellen Retro-Ökosystem bestätigt das anhaltende Interesse an der 7800, dass ihr technisches Design einen Wert hatte, der über ihre anfängliche kommerzielle Leistung hinausging.",
         "storage": {
-            "type": "Cartridge",
-            "interface": "ROM (with Atari digital signature for 7800 mode)",
+            "type": "Modul",
+            "interface": "ROM (mit digitaler Atari-Signatur für den 7800-Modus)",
             "speed": "N/A"
         },
         "dimensions": {
@@ -987,6 +1128,24 @@
             "frequency": "1.79 MHz / 7.16 MHz"
         },
         "release": 1987,
+        "models": [
+            {
+                "name": "PC Engine",
+                "year": 1987
+            },
+            {
+                "name": "PC Engine Duo",
+                "year": 1991
+            },
+            {
+                "name": "PC Engine LT",
+                "year": 1991
+            },
+            {
+                "name": "PC Engine Duo-R",
+                "year": 1994
+            }
+        ],
         "disadvantages": [
             "Verzögerter Marktstart im Westen verringerte die kommerziellen Auswirkungen.",
             "Die Fragmentierung der Hardware sorgte für Verwirrung bei den Käufern.",
@@ -996,7 +1155,7 @@
         "id": "pc-engine",
         "technologies": {
             "vrr": false,
-            "other": "CD-ROM², Super CD-ROM², Arcade Card, HuCard regional lockout",
+            "other": "CD-ROM², Super CD-ROM², Arcade Card, HuCard-Regionalsperre",
             "ray_tracing": false,
             "backwards_compatibility": "N/A"
         },
@@ -1004,7 +1163,7 @@
         "output_video": {
             "hdr": "N/A",
             "refresh": "60 Hz",
-            "resolution": "256×224 up to 512×240",
+            "resolution": "256×224 bis 512×240",
             "upscaling": "N/A"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Mitte der 1980er Jahre war der Konsolenmarkt zwischen der NES in Japan und Nordamerika und dem Master System in Europa aufgeteilt. Beide waren 8-Bit-Architekturen, und die Arcade-Spiele der Ära übertrafen zunehmend ihre grafischen Fähigkeiten. Hudson Soft, ein in Arcade-Ports erfahrener Softwareentwickler, und NEC, ein Gigant der Elektronikindustrie, sahen die Möglichkeit, eine kompakte, aber technisch leistungsfähige Konsole zu lancieren, die mit als „16-Bit“ vermarkteten Systemen konkurrieren konnte.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der PC Engine verwendet den HuC6280-Prozessor, abgeleitet von der 6502/65C02-Familie, mit zwei Frequenzmodi: 1,79 MHz und 7,16 MHz. Obwohl die CPU 8-Bit war, konfigurierte das aus HuC6270 (VDC) und HuC6260 (VCE) bestehende Grafiksubsystem eine hybride Lösung mit 16-Bit-Fähigkeiten: 64 KB VRAM, Auflösungen zwischen 256×224 und 512×240, 512 Farben mit 482 gleichzeitig darstellbaren und 64 Sprites. Der 6-Kanal-PSG mit Stereo-Panning und PCM-Wiedergabe komplettierte ein flexibles Audioprofil. Der HuC6280 integrierte auch eine MMU, die die Adressierung auf 21 Bit erweiterte und den Zugriff auf bis zu 2 MB physischen Speicher ermöglichte.<br><br><strong>Markteinführung</strong><br><br>Der PC Engine wurde im Oktober 1987 in Japan eingeführt und wurde schnell zu einem ernsthaften Konkurrenten des Famicom. Die Gehäuseabmessungen — für die damalige Zeit bemerkenswert kompakt — waren ein sichtbares Unterscheidungsmerkmal. Die Konsole führte die CD-ROM als optionales Speichermedium über die CD-ROM²-Erweiterung ein und eröffnete Möglichkeiten für aufwendigere Spiele. In Nordamerika kam der Neustart unter dem Namen TurboGrafx-16 später und mit weniger effektivem Marketing, was seine Wirkung verringerte.<br><br><strong>Marktauswirkungen</strong><br><br>In Japan gelang es dem PC Engine, den Famicom für einen Zeitraum zu übertreffen und eine wichtige Bibliothek aufzubauen, besonders im Shooter-Genre. Das Hardware-Ökosystem wuchs schnell: CoreGrafx-, SuperGrafx-, TurboExpress- und Duo-Modelle boten Flexibilität, führten aber auch eine Fragmentierung ein, die Verbraucher verwirrte. Die regionale Sperrung von HuCards schränkte den Zugang zu Importen ein. Im Westen untergruben der verzögerte Markteintritt und unklare Marketingbotschaften die Chancen der Konsole.<br><br><strong>Vermächtnis</strong><br><br>Der PC Engine war Pionier bei der Einführung der CD-ROM als Speichermedium für Konsolen — eine Innovation, die die nächste Hardware-Generation definieren sollte. Die Konsole zeigt, dass hybride Architektur die Grenzen der Standard-Klassifikationen „8-Bit“ oder „16-Bit“ überschreiten kann. Ihr Wert bleibt für Sammler relevant, unterstützt durch moderne Zugriffslösungen via Emulation, FPGA-Replikation und Flash-Carts auf Original-Hardware.",
@@ -1013,7 +1172,7 @@
             "capabilities": "64 KB VRAM, 64 Sprites (max. 16 pro Zeile), 512 Farben (482 gleichzeitig)",
             "frequency": "7.16 MHz",
             "tflops": "N/A",
-            "units": "Dual 16-bit GPU"
+            "units": "Doppelte 16-Bit-GPU"
         },
         "storage": {
             "speed": "N/A",
@@ -1032,7 +1191,7 @@
             "bandwidth": "N/A",
             "bus": "8-bit",
             "type": "RAM + MMU",
-            "capacity": "8 KB RAM; up to 2 MB addressable"
+            "capacity": "8 KB RAM; bis zu 2 MB adressierbar"
         },
         "name": "PC Engine",
         "dimensions": {
@@ -1044,7 +1203,7 @@
                     "depth_mm": 135
                 },
                 {
-                    "label": "TurboGrafx-16 (North America)",
+                    "label": "TurboGrafx-16 (Nordamerika)",
                     "width_mm": 140,
                     "height_mm": 36,
                     "depth_mm": 230
@@ -1068,14 +1227,14 @@
         "gpu": {
             "frequency": "7.6 MHz",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "architecture": "VDP (Yamaha), abgeleitet von System 16",
             "capabilities": "512-Farben-Palette; 61 simultane Farben"
         },
         "storage": {
             "speed": "N/A",
             "interface": "ROM / CD-ROM",
-            "type": "Cartridge + Sega CD (add-on)"
+            "type": "Modul + Sega CD (Erweiterung)"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1980er Jahre dominierte Nintendo den globalen Konsolenmarkt durch die NES und verwehrte Konkurrenten durch restriktive Vertragsrichtlinien praktisch den Zugang zu Drittentwicklern. Sega, mit dem Master System präsent aber ohne nennenswerten Erfolg in Nordamerika, suchte nach einem Weg, diese Dominanz zu brechen. Der Arcade-Markt entwickelte sich schnell in Richtung Titel mit primitiver 3D-Grafik und schneller Action — Erlebnisse, die die NES nicht originalgetreu reproduzieren konnte.<br><br><strong>Entwicklung der Konsole</strong><br><br>Das Mega Drive wurde von Hideki Sato und Masami Ishikawa als direkte Antwort auf Nintendos Dominanz entwickelt. Die Architektur verwendete einen Motorola 68000-Prozessor mit 7,6 MHz, unterstützt von einem Zilog Z80 mit 3,58 MHz für Sound und Master System-Kompatibilität. Die Konfiguration umfasste 64 KB Haupt-RAM, 64 KB VRAM und 8 KB Audio-RAM, mit einer Palette von 512 Farben, von denen 61 gleichzeitig auf dem Bildschirm angezeigt wurden. Das Industriedesign war von Hi-Fi-Equipment und Automobil-Ästhetik inspiriert, für ein reiferes Profil im Vergleich zur NES. Das „Blast Processing“-Konzept wurde als Marketingbotschaft eingesetzt, um die wahrgenommene Geschwindigkeit des Systems hervorzuheben.<br><br><strong>Markteinführung</strong><br><br>Das Mega Drive debütierte in Japan am 29. Oktober 1988, blieb aber hinter dem Famicom auf dem lokalen Markt zurück. Der Launch 1989 in Nordamerika unter dem Namen Genesis wurde durch eine aggressive Handelsstrategie und Partnerschaften mit großen Namen aus Sport und Entertainment unterstützt. Sonic the Hedgehog (1991) wurde zur inoffiziellen Maskottchen und zum Hauptverkaufstreiber, der Sega die benötigte Identität gab. Der Power Base Converter ermöglichte das Spielen von Master System-Spielen.<br><br><strong>Marktauswirkungen</strong><br><br>Die Genesis brach Nintendos Dominanz auf den westlichen Märkten und erreichte 1992 einen Marktanteil von 55 % in Nordamerika. Sega Channel (1994) antizipierte die moderne digitale Distribution und ermöglichte Spiele-Downloads über Kabelfernsehen. Kontroversen um Gewalt in Titeln wie Mortal Kombat führten zur Gründung des Videogame Rating Council (GA, MA-13, MA-17) in den Vereinigten Staaten — ein direkter Vorläufer moderner Bewertungssysteme weltweit. Die Sega CD- und 32X-Erweiterungen versuchten, den Lebenszyklus der Konsole zu verlängern, fragmentierten aber das Publikum und das Softwareangebot.<br><br><strong>Vermächtnis</strong><br><br>Die Sega Genesis zeigte, dass Nintendos Dominanz mit klar definierten Produkten und aggressivem Marketing herausgefordert werden konnte. Sie trug zur Regulierung der Branche bei durch die Schaffung des ersten Videospiel-Bewertungssystems in den USA, einem direkten Vorläufer der ESRB. Obwohl die offizielle Produktion 1997 endete, bleibt das Erbe der Konsole durch Hardware-Neuauflagen, neue Cartridge-Spiele und eine konstante Präsenz auf digitalen Plattformen aktiv.",
         "advantages": [
@@ -1105,6 +1264,20 @@
             "Die technischen Informationen wurden von aggressivem Marketing in den Schatten gestellt."
         ],
         "release": 1988,
+        "models": [
+            {
+                "name": "Genesis / Mega Drive",
+                "year": 1989
+            },
+            {
+                "name": "Genesis 2 / Mega Drive 2",
+                "year": 1993
+            },
+            {
+                "name": "Genesis 3",
+                "year": 1998
+            }
+        ],
         "cpu": {
             "tdp": "~10W",
             "architecture": "Motorola 68000 (16/32-bit) + Zilog Z80",
@@ -1137,10 +1310,24 @@
     },
     {
         "release": 1989,
+        "models": [
+            {
+                "name": "Game Boy",
+                "year": 1989
+            },
+            {
+                "name": "Game Boy Pocket",
+                "year": 1996
+            },
+            {
+                "name": "Game Boy Light",
+                "year": 1998
+            }
+        ],
         "id": "game-boy",
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1980er Jahre wurde der Markt für tragbare Spielgeräte von Einzel-Spielgeräten dominiert. Atari Lynx (1989) und Sega Game Gear (1990) sollten hintergrundbeleuchtete Farbbildschirme bieten — aber zu hohen Energiekosten. Nintendo hatte beobachtet, dass das tragbare Publikum nicht unbedingt maximale Grafikleistung, sondern eher Akkulaufzeit, Haltbarkeit und zugängliche Spiele forderte. Gunpei Yokoi und das R&D1-Team gingen von der Prämisse aus, dass ein einfacheres, günstigeres und langlebigeres Gerät den Markt gegen technisch überlegene Alternativen gewinnen könnte.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der Game Boy wurde rund um die Philosophie der „bewusst reduzierten Leistung“ entwickelt: der Sharp LR35902-Prozessor mit 4,19 MHz, 8 KB RAM und 8 KB VRAM, mit einem 160×144-Pixel-LCD-Bildschirm, der nur grün-graue Töne anzeigte. Diese Wahl reduzierte den Energieverbrauch und ermöglichte eine Akkulaufzeit von 15–30 Stunden mit vier AA-Batterien. Das robuste Kunststoffgehäuse widerstand Stürzen und Stößen. Das Link-Kabel ermöglichte Mehrspielverbindungen zwischen zwei Konsolen. Das Tetris-Bundle in den meisten Regionen war die entscheidende strategische Wahl: ein einfaches, aber hypnotisches Spiel, das für jeden zugänglich war.<br><br><strong>Markteinführung</strong><br><br>Der Game Boy wurde im April 1989 in Japan und im Juli 1989 in Nordamerika zum Preis von 89,99 USD inklusive Tetris eingeführt. Im Vergleich zum Atari Lynx (179,99 USD mit 4–5 Stunden Akkulaufzeit) und der kommenden Sega Game Gear (150 USD mit 3–5 Stunden Akkulaufzeit) war Nintendos Angebot klar erschwinglicher und praktischer. Tetris verkaufte sich auf dem Game Boy 30–35 Millionen Mal — das erste Mal, dass ein tragbares Spiel die demografischen Barrieren des traditionellen Gamings überwand und Eltern, Großeltern und Berufstätige anzog.<br><br><strong>Marktauswirkungen</strong><br><br>Der Game Boy verkaufte sich zusammen mit dem Game Boy Color kumulativ über 118 Millionen Mal — das meistverkaufte tragbare Gerät der Ära. Die Bibliothek mit über 1.000 Spielen umfasste wegweisende Titel: The Legend of Zelda: Link's Awakening, Pokémon Rot/Blau, Super Mario Land, Tetris. Game Boy Pocket (1996) brachte einen Bildschirm mit verbessertem Kontrast, und Game Boy Color (1998) führte Farbe mit voller Abwärtskompatibilität ein — eine seltene Entscheidung in der Branche.<br><br><strong>Vermächtnis</strong><br><br>Der Game Boy zeigte, dass im tragbaren Design Akkulaufzeit und Haltbarkeit wertvoller sind als Grafikleistung. Diese Lektion beeinflusste alle nachfolgenden Handhelds. Game Boy Advance (2001) setzte die Linie mit einem Sprung auf 32 Bit fort und behielt dabei die Abwärtskompatibilität bei. Nintendo DS (2004) erbte die Philosophie der Zugänglichkeit. Das Konzept der „bewusst reduzierten Leistung für maximale Funktionalität” bleibt im modernen Design tragbarer Geräte relevant.",
         "storage": {
-            "type": "Cartridge",
+            "type": "Modul",
             "interface": "ROM",
             "speed": "N/A"
         },
@@ -1180,7 +1367,7 @@
             "frequency": "N/A",
             "units": "N/A",
             "tflops": "N/A",
-            "architecture": "Custom LCD",
+            "architecture": "Kundenspezifisches LCD",
             "capabilities": "40 Sprites"
         },
         "generation": 4,
@@ -1207,7 +1394,7 @@
         "storage": {
             "interface": "ROM",
             "speed": "N/A",
-            "type": "Cartridge"
+            "type": "Modul"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1980er Jahre wurde der Markt für tragbare Geräte vom Game Boy dominiert — erschwinglich, aber monochrom. Es gab keine Handhelds mit hintergrundbelichtetem Farbbildschirm. Epyx, ein in Arcade-Titeln erfahrenes Spieleunternehmen, erkannte die Gelegenheit, das erste tragbare Gerät mit einem Farb-LCD-Bildschirm und fortschrittlichen Grafikfähigkeiten zu entwickeln, und antizipierte, dass das Publikum visuelle Qualität gegenüber langer Akkulaufzeit bevorzugen würde.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der Lynx begann als „Handy“-Projekt, entwickelt vom Epyx-Team bestehend aus Dave Morse, RJ Mical und Dave Needle. Die Hardware kombinierte eine VL65NC02-CPU (Mikey) mit 4 MHz und einem 16-Bit-Suzy-Grafikchip mit 16 MHz. Das System integrierte 64 KB RAM, einen 3,5-Zoll-Farb-LCD-Bildschirm mit 160×102 Pixeln und einer Palette von 4.096 Farben sowie 16 Farben pro Scanline. Die Konsole zeichnete sich durch Hardware-Skalierung, Rotation und Verzerrung von Sprites aus — grafische Fähigkeiten, die für ein tragbares Gerät beispiellos waren. Das Design war beidhändig bedienbar, mit der Möglichkeit, das Bild per Software um 180° zu drehen. Nach den finanziellen Schwierigkeiten von Epyx übernahm Atari Produktion und kommerziellen Launch.<br><br><strong>Markteinführung</strong><br><br>Der Atari Lynx wurde im September 1989 zum Preis von 179,99 USD eingeführt — genau das Doppelte des Game Boy-Preises. Der Lynx I war sperrig und benötigte sechs AA-Batterien für eine Akkulaufzeit von etwa 4–5 Stunden. Der Lynx II (1991) reduzierte die Größe, fügte Stereo-Kopfhörerton und einen Power-Save-Modus hinzu und erhöhte die Akkulaufzeit auf 5–6 Stunden. Die Plattform erhielt 73 offizielle Spiele, darunter California Games, Blue Lightning, Stunrunner und Batman Returns. Comlynx ermöglichte Kabel-Multiplayer mit theoretischer Unterstützung für bis zu 17–18 Spieler.<br><br><strong>Marktauswirkungen</strong><br><br>Die technischen Vorteile kompensierten nicht den hohen Preis, den hohen Energieverbrauch und die sperrigen Abmessungen. Der Game Boy bot 15–30 Stunden Akkulaufzeit gegenüber 4–5 Stunden beim Lynx — ein entscheidender Nachteil für das portable Publikum. Die Sega Game Gear erhöhte den Druck im Farbsegment weiter. Atari verlagerte seinen Fokus schrittweise auf den Jaguar, und der Lynx wurde ohne konsistente Unterstützung zurückgelassen.<br><br><strong>Vermächtnis</strong><br><br>Der Atari Lynx bleibt als das weltweit erste Handheld mit hintergrundbelichtetem Farb-LCD-Bildschirm anerkannt — eine klare historische Auszeichnung. Die Hardware-Skalierungs- und Rotationsfähigkeiten des Suzy-Chips antizipierten Funktionen, die erst in späteren Generationen zum Standard werden sollten. Heute behält die Konsole ihre Relevanz durch die Homebrew-Szene, Modding mit modernen Bildschirmen und historische Anerkennung als Pionier der Farb-Handhelds.",
         "advantages": [
@@ -1218,6 +1405,16 @@
         ],
         "manufacturer": "Atari",
         "release": 1989,
+        "models": [
+            {
+                "name": "Lynx I",
+                "year": 1989
+            },
+            {
+                "name": "Lynx II",
+                "year": 1991
+            }
+        ],
         "id": "atari-lynx",
         "memory": {
             "bandwidth": "N/A",
@@ -1231,7 +1428,7 @@
             "frequency": "16 MHz",
             "tflops": "N/A",
             "units": "N/A",
-            "architecture": "Custom Suzy (16-bit CMOS)",
+            "architecture": "Kundenspezifischer Suzy (16-Bit-CMOS)",
             "capabilities": "Sprite-Skalierung, -Rotation und -Verzerrung"
         },
         "technologies": {
@@ -1243,7 +1440,7 @@
         "output_video": {
             "hdr": "N/A",
             "upscaling": "N/A",
-            "resolution": "160×102 color LCD (3.5\")",
+            "resolution": "160×102 Farb-LCD (3.5\")",
             "refresh": "60 Hz"
         },
         "image": "assets/images/consoles/atari-lynx.webp",
@@ -1285,13 +1482,13 @@
     {
         "output_video": {
             "refresh": "60 Hz",
-            "resolution": "160×144 color",
+            "resolution": "160×144 Farbe",
             "upscaling": "N/A",
             "hdr": "N/A"
         },
         "image": "assets/images/consoles/sega-game-gear.webp",
         "technologies": {
-            "backwards_compatibility": "SMS (adapter)",
+            "backwards_compatibility": "SMS (Adapter)",
             "ray_tracing": false,
             "other": "Hintergrundbeleuchtete Farbe",
             "vrr": false
@@ -1317,7 +1514,7 @@
         },
         "generation": 4,
         "gpu": {
-            "units": "Custom",
+            "units": "Kundenspezifisch",
             "tflops": "N/A",
             "frequency": "10.74 MHz",
             "capabilities": "64 Sprites",
@@ -1325,6 +1522,7 @@
         },
         "id": "sega-game-gear",
         "release": 1990,
+        "models": [],
         "advantages": [
             "Farbbildschirm mit Hintergrundbeleuchtung",
             "SMS-kompatibel (Adapter)",
@@ -1334,7 +1532,7 @@
         "storage": {
             "interface": "ROM",
             "speed": "N/A",
-            "type": "Cartridge"
+            "type": "Modul"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Zu Beginn der 1990er Jahre dominierte Nintendos Game Boy den tragbaren Markt mit einem überwältigenden Anteil, trotz seines monochromen Bildschirms. Sega, auf dem Heimkonsolenmarkt mit der Genesis stark präsent, hatte noch kein tragbares Gerät. Atari Lynx hatte 1989 das erste Farb-Handheld eingeführt, hatte es aber nicht geschafft, den Game Boy zu bedrohen. Sega beschloss, in den tragbaren Markt einzusteigen mit einer Konsole, die das Master System-Erlebnis in einem tragbaren Format mit Farbbildschirm bieten würde — auf dem Papier ein starkes Argument.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der Game Gear wurde als portable Version des Master Systems konzipiert: Der Zilog Z80-Prozessor mit 3,579 MHz, 8 KB RAM und das vom SMS inspirierte VDP erzeugten 160×144 Farbpixel mit 4.096 verfügbaren Farben. Der 3,5-Zoll-LCD-Bildschirm war hintergrundbeleuchtet — ein sichtbarer Vorteil gegenüber dem nicht beleuchteten Bildschirm des Game Boy. Ein optionaler Adapter ermöglichte das Ausführen originaler Master System-Cartridges und erweiterte die verfügbare Bibliothek sofort um Hunderte bestehender Titel.<br><br><strong>Markteinführung</strong><br><br>Der Game Gear wurde im Oktober 1990 in Japan und 1991 in Nordamerika und Europa zu einem Preis von etwa 150 USD eingeführt — erschwinglicher als der Lynx, aber teurer als der Game Boy. Exklusivtitel wie Sonic Triple Trouble, Columns und Gunstar Heroes zeigten die Qualität der Plattform. Der TV-Adapter ermöglichte es, den Game Gear an einen Fernseher anzuschließen und ihn vorübergehend in eine Heimkonsole zu verwandeln.<br><br><strong>Marktauswirkungen</strong><br><br>Der Game Gear verkaufte sich über 11 Millionen Mal — eine respektable Leistung, aber unvergleichlich mit den 118+ Millionen des Game Boy. Das grundlegende Problem war der Energieverbrauch: Sechs AA-Batterien boten nur 3–5 Stunden Spielzeit gegenüber 15–30 Stunden beim Game Boy. Die großen Abmessungen und das erhebliche Gewicht behinderten die Portabilität. Sega dominierte das Heimkonsolensegment mit der Genesis, konnte seinen Erfolg aber nicht im tragbaren Segment replizieren.<br><br><strong>Vermächtnis</strong><br><br>Der Game Gear bleibt eine klassische Fallstudie im Industriedesign: Überlegene Hardware kompensiert nicht eine unzureichende Akkulaufzeit. Die Lektion ist einfach — bei tragbaren Geräten sind Energieeffizienz und Komfort wichtiger als rohe Leistung. Der Master System-Cartridge-Adapter demonstrierte auch den Wert der Abwärtskompatibilität als Verkaufsargument.",
         "dimensions": {
@@ -1349,7 +1547,7 @@
         "storage": {
             "interface": "ROM (max. 330 Mb, später über 700 Mb)",
             "speed": "N/A",
-            "type": "Cartridge"
+            "type": "Modul"
         },
         "manufacturer": "SNK",
         "advantages": [
@@ -1359,12 +1557,22 @@
             "Die SNK-Serie hat das Kampfspielgenre in den 90er Jahren geprägt."
         ],
         "release": 1990,
+        "models": [
+            {
+                "name": "NEO·GEO AES",
+                "year": 1990
+            },
+            {
+                "name": "NEO·GEO Gold",
+                "year": 1994
+            }
+        ],
         "id": "neo-geo-aes",
         "gpu": {
             "frequency": "12 MHz",
             "units": "N/A",
             "tflops": "N/A",
-            "architecture": "SNK Custom",
+            "architecture": "SNK (kundenspezifisch)",
             "capabilities": "65.536 Farben (3.840 gleichzeitig), bis zu 380 Sprites, Echtzeit-Skalierung"
         },
         "generation": 4,
@@ -1444,17 +1652,31 @@
         },
         "name": "Super Nintendo",
         "gpu": {
-            "units": "2 PPU chips",
+            "units": "2 PPU-Chips",
             "tflops": "N/A",
             "frequency": "3.58 MHz",
             "capabilities": "Mode 7, 32.768 Farben (256 gleichzeitig), 128 Sprites",
-            "architecture": "PPU (dual)"
+            "architecture": "PPU (doppelt)"
         },
         "release": 1990,
+        "models": [
+            {
+                "name": "SNES",
+                "year": 1990
+            },
+            {
+                "name": "Super Famicom Jr.",
+                "year": 1996
+            },
+            {
+                "name": "SNES Jr.",
+                "year": 1997
+            }
+        ],
         "id": "snes",
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1980er Jahre dominierte Nintendo den Konsolenmarkt mit der NES, aber PC Engine und Mega Drive hatten gezeigt, dass eine neue 16-Bit-Generation möglich und gewünscht war. Die Sega Genesis hatte in Nordamerika mit Arcade-Titeln und aggressivem Marketing an Boden gewonnen. Nintendo musste mit einer überlegenen Konsole antworten, die die Plattformdominanz aufrechterhalten und nicht die Schwachstellen der NES gegenüber neuen Konkurrenten wiederholen würde.<br><br><strong>Entwicklung der Konsole</strong><br><br>Das Super Nintendo wurde von Nintendo-Teams unter der Vision von Hiroshi Yamauchi mit einem modularen Ansatz konzipiert — ein ausgewogenes Basissystem, erweiterbar durch in Cartridges integrierte Erweiterungschips. Der Ricoh 5A22-Prozessor, abgeleitet vom WDC 65C816, lief mit variabler Frequenz zwischen 1,79 und 3,58 MHz. Das PPU-Videosubsystem verwaltete 32.768 Farben mit 256 gleichzeitig darstellbaren und bis zu 128 Sprites. Das Audiosubsystem wurde unter Beteiligung von Sony entwickelt: dedizierter Prozessor, DSP und 64 KB RAM. Super FX und Super FX2 ermöglichten Echtzeit-3D-Rendering in Titeln wie Star Fox, und Modus 7 — Rotation und Skalierung grafischer Ebenen — wurde zur visuellen Signatur der Plattform.<br><br><strong>Markteinführung</strong><br><br>Der Super Famicom wurde in Japan am 21. November 1990 eingeführt, mit dem Anfangsbestand von 300.000 Einheiten, die innerhalb weniger Stunden ausverkauft waren. Das SNES erreichte Nordamerika im August 1991 und Europa 1992. Der mitgelieferte Titel war Super Mario World, das sich etwa 20 Millionen Mal verkaufte. Street Fighter II: Turbo bewies, dass getreue Arcade-Ports möglich waren, und Donkey Kong Country beeindruckte mit unerwartet realistischer vorgerenderter Grafik.<br><br><strong>Marktauswirkungen</strong><br><br>Das SNES verkaufte sich weltweit über 49 Millionen Mal und behauptete Nintendos Dominanz über die Genesis. Der Katalog festigte Standards in Plattformspielen, RPGs und Kampfspielen: Super Mario World, Final Fantasy VI, The Legend of Zelda: A Link to the Past, Chrono Trigger, Street Fighter II. Nintendos restriktive Handelspolitik gegenüber Drittanbietern zog kartellrechtliche Untersuchungen und Spannungen mit Distributoren auf sich, untergrub aber nicht den Erfolg der Plattform.<br><br><strong>Vermächtnis</strong><br><br>Das SNES bleibt ein technologischer Maßstab der 2D-Ära, durch die Balance zwischen Basis-Hardware, Cartridge-Chip-Erweiterungen und der konsistenten Qualität der Bibliothek. Modus 7 und Super FX zeigten, dass Hardware-Grenzen durch kreatives Engineering überwunden werden konnten. Auf dem SNES erschienene Titel gelten weiterhin als Maßstäbe ihrer Genres, und die Plattform bleibt eine der beliebtesten in der Geschichte der Videospiele.",
         "storage": {
-            "type": "Cartridge",
+            "type": "Modul",
             "speed": "N/A",
             "interface": "ROM"
         },
@@ -1468,7 +1690,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "North America (SNES, SNS-001, 1991)",
+                    "label": "Nordamerika (SNES, SNS-001, 1991)",
                     "width_mm": 241,
                     "height_mm": 76,
                     "depth_mm": 190
@@ -1485,12 +1707,30 @@
     },
     {
         "release": 1991,
+        "models": [
+            {
+                "name": "CDi 210",
+                "year": 1991
+            },
+            {
+                "name": "CDi 450",
+                "year": 1994
+            },
+            {
+                "name": "CDi 550",
+                "year": 1991
+            },
+            {
+                "name": "CDi 605",
+                "year": 1991
+            }
+        ],
         "id": "philips-cd-i",
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1980er Jahre versuchten Philips und Sony, die Compact Disc über Audio hinaus zu einem interaktiven Format für Heimanwender auszubauen. Die anfängliche Vereinbarung mit Nintendo zur Entwicklung einer CD-ROM-Peripherie für den Super Famicom war 1991 spektakulär gescheitert — Nintendo wählte Philips als Partner für die Lizenzierung seiner Charaktere, aber Philips entwickelte weiterhin seine eigene unabhängige Multimedia-Plattform, definiert durch den Green Book-Standard.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der CD-i wurde als vollständiges Multimedia-Center konzipiert, nicht als klassische Spielkonsole. Der Philips SCC68070-Prozessor mit 15,5 MHz, 1 MB RAM und ein Single-Speed-CD-ROM-Laufwerk bildeten eine Konfiguration nahe an Hi-Fi-Equipment. Das Videosubsystem deckte Auflösungen zwischen 384×280 und 768×560 mit Unterstützung für 16,7 Millionen Farben ab. Das Digital Video Cartridge-Modul fügte 32-Bit-Verarbeitung und 1,5 MB zusätzlichen Speicher für MPEG-1- und Video-CD-Wiedergabe hinzu. CD-i enthielt interaktive Enzyklopädien, Kulturtouren und Bildungsprodukte.<br><br><strong>Markteinführung</strong><br><br>Der CD-i wurde 1991 zu einem hohen Preis eingeführt — 700 bis 1.000 USD je nach Modell — was die Verbreitung stark einschränkte. Die Produktidentität blieb für das Publikum mehrdeutig: Es war unklar, ob der CD-i eine Spielkonsole, ein Multimedia-Player oder ein Bildungswerkzeug war. Die aus der Nintendo-Vereinbarung resultierenden Spiele — darunter kontroverse Titel mit Link und Mario — blieben als negative Beispiele in der Branchengeschichte. CD-i experimentierte früh mit dem Online-Bereich durch CD-Online/Web-i mit Webbrowsing und E-Mail.<br><br><strong>Marktauswirkungen</strong><br><br>Der CD-i konnte weder Spielkonsumenten noch Multimedia-Enthusiasten überzeugen. Der prohibitive Preis, der für dynamische Spiele ungeeignete Controller und die unklare Identität reduzierten die Attraktivität der Plattform schnell. Die Weiterentwicklung dedizierter Konsolen und sinkende Multimedia-PC-Preise erodierten das Hauptargument des Systems. CD-i wurde 1998 eingestellt, nach erheblichen Verlusten für Philips.<br><br><strong>Vermächtnis</strong><br><br>Der CD-i bleibt historisch relevant als Vorläufer des Konzepts eines Multimedia-Hubs im Wohnzimmer — eine Idee, die zehn Jahre später von PlayStation 2 wirklich verwirklicht wurde. Er führte Video CD über das DVC-Modul ein und experimentierte seiner Zeit voraus mit Online-TV-Diensten. Die Nintendo-Charakterspiele bleiben in der Populärkultur als Beispiele dafür, was schiefgehen kann, wenn Lizenzrechte ohne kreative Vision verwaltet werden.",
         "storage": {
             "type": "CD-ROM",
             "speed": "1x",
-            "interface": "CD-ROM Single Speed"
+            "interface": "CD-ROM mit einfacher Geschwindigkeit"
         },
         "manufacturer": "Philips",
         "advantages": [
@@ -1509,7 +1749,7 @@
         "output_video": {
             "upscaling": "N/A",
             "refresh": "60 Hz",
-            "resolution": "384×280 up to 768×560",
+            "resolution": "384×280 bis 768×560",
             "hdr": "N/A"
         },
         "cpu": {
@@ -1535,7 +1775,7 @@
         "name": "Philips CD-i",
         "gpu": {
             "capabilities": "384×280 bis 768×560, 16,7 Millionen Farben (32.768 simultan)",
-            "architecture": "Custom",
+            "architecture": "Kundenspezifisch",
             "tflops": "N/A",
             "units": "N/A",
             "frequency": "N/A"
@@ -1590,9 +1830,27 @@
         "generation": 5,
         "name": "3DO Interactive",
         "release": 1993,
+        "models": [
+            {
+                "name": "Panasonic FZ-1",
+                "year": 1993
+            },
+            {
+                "name": "Panasonic FZ-10",
+                "year": 1994
+            },
+            {
+                "name": "GoldStar 3DO",
+                "year": 1994
+            },
+            {
+                "name": "Sanyo TRY 3DO",
+                "year": 1993
+            }
+        ],
         "id": "3do",
         "storage": {
-            "interface": "CD-ROM double-speed",
+            "interface": "CD-ROM mit doppelter Geschwindigkeit",
             "speed": "2x (300 KB/s)",
             "type": "CD-ROM"
         },
@@ -1614,6 +1872,16 @@
     {
         "id": "atari-jaguar",
         "release": 1993,
+        "models": [
+            {
+                "name": "Jaguar",
+                "year": 1993
+            },
+            {
+                "name": "Jaguar CD",
+                "year": 1995
+            }
+        ],
         "advantages": [
             "Wurde als erste 64-Bit-Konsole beworben.",
             "Tempest 2000 gilt nahezu allgemein als das beste Spiel.",
@@ -1622,7 +1890,7 @@
         ],
         "manufacturer": "Atari",
         "storage": {
-            "type": "Cartridge + Jaguar CD (add-on)",
+            "type": "Modul + Jaguar CD (Erweiterung)",
             "speed": "N/A",
             "interface": "ROM / CD-ROM"
         },
@@ -1678,6 +1946,16 @@
     {
         "id": "playstation-1",
         "release": 1994,
+        "models": [
+            {
+                "name": "PS1 (SCPH-1000)",
+                "year": 1994
+            },
+            {
+                "name": "PSone",
+                "year": 2000
+            }
+        ],
         "manufacturer": "Sony",
         "advantages": [
             "Erste Plattform mit über 100 Millionen verkauften Einheiten.",
@@ -1729,19 +2007,19 @@
             "frequency": "33.8 MHz",
             "tflops": "N/A",
             "units": "360.000 Polygone/s",
-            "architecture": "GPU custom",
+            "architecture": "Kundenspezifische GPU",
             "capabilities": "16,7 Millionen Farben (True Color), Texture Mapping"
         },
         "dimensions": {
             "models": [
                 {
-                    "label": "Original (SCPH-100x, Japan 1994 / SCPH-1001 NA 1995)",
+                    "label": "Original (SCPH-100x, Japan 1994 / SCPH-1001 Nordamerika 1995)",
                     "width_mm": 301,
                     "height_mm": 45,
                     "depth_mm": 189
                 },
                 {
-                    "label": "PSone (SCPH-101, slim 2000)",
+                    "label": "PSone (SCPH-101, Slim, 2000)",
                     "width_mm": 193,
                     "height_mm": 40,
                     "depth_mm": 144
@@ -1755,6 +2033,16 @@
     },
     {
         "release": 1994,
+        "models": [
+            {
+                "name": "Saturn (oval)",
+                "year": 1994
+            },
+            {
+                "name": "Saturn 2 (round)",
+                "year": 1995
+            }
+        ],
         "id": "sega-saturn",
         "storage": {
             "speed": "2x",
@@ -1807,7 +2095,7 @@
             "architecture": "VDP1 (Sprites/Polygone) + VDP2 (Hintergründe)",
             "capabilities": "Vierecke als Basiselemente, VSD-Software",
             "frequency": "28.6 MHz",
-            "units": "Dual video processors",
+            "units": "Zwei Videoprozessoren",
             "tflops": "N/A"
         },
         "dimensions": {
@@ -1823,7 +2111,7 @@
             "hdr": "N/A",
             "upscaling": "N/A",
             "refresh": "60 Hz",
-            "resolution": "256×224 up to 640×480"
+            "resolution": "256×224 bis 640×480"
         },
         "technologies": {
             "other": "Standard-Analogstick, 4 Spieleranschlüsse, 16-Bit-44,1-kHz-Audio, Dolby Pro Logic, 16:9-Format",
@@ -1862,6 +2150,16 @@
         },
         "id": "nintendo-64",
         "release": 1996,
+        "models": [
+            {
+                "name": "Nintendo 64",
+                "year": 1996
+            },
+            {
+                "name": "N64 (smoke grey)",
+                "year": 1998
+            }
+        ],
         "manufacturer": "Nintendo",
         "advantages": [
             "Als erstes Gerät mit Analogstick als Standardausstattung.",
@@ -1872,9 +2170,9 @@
         ],
         "history": "<strong>Historischer Kontext</strong><br><br>Mitte der 1990er Jahre hatte PlayStation den Markt durch die CD-ROM-Einführung und die Gewinnung großer Studios radikal verändert. Nintendo, mit dem SNES kurz vor dem Ruhestand, musste mit einer 64-Bit-Konsole antworten, die 3D-Grafikü berlegenheit demonstrieren würde. Silicon Graphics (SGI), ein Marktführer im Hochleistungsrechnen, bot die richtige Technologie, um Supercomputer-Grafik in Verbraucherprodukte zu bringen.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die Nintendo 64 begann 1993 ihre Entwicklung unter dem Codenamen „Project Reality“, durch eine Partnerschaft mit SGI. Die endgültige Architektur umfasste den NEC VR4300-Prozessor basierend auf MIPS R4300i mit 93,75 MHz und den Reality Coprocessor mit 62,5 MHz — ein einziger Chip, der sowohl Grafik als auch Audio verwaltete. Das System umfasste 4 MB RDRAM, erweiterbar auf 8 MB durch das Expansion Pak, mit vereinheitlichter Speicherarchitektur. N64 war die erste Konsole mit nativem trilinearem Filtering und Anti-Aliasing. Die kontroverse Entscheidung, bei ROM-Cartridges zu bleiben (statt CD-ROM), bot nahezu nicht vorhandene Ladezeiten und Kopierschutz, entfremdete aber große Studios aufgrund hoher Produktionskosten.<br><br><strong>Markteinführung</strong><br><br>Die N64 debütierte in Japan am 23. Juni 1996, in Nordamerika am 29. September 1996 und in Europa am 1. März 1997. Super Mario 64 als mitgelieferter Titel war Pionier bei der 3D-Kamerakontrolle und Navigation in dreidimensionalen Räumen — ein konzeptioneller Sprung gegenüber früheren 2D-Spielen. Der Controller mit Standard-Analogstick und Erweiterungsport für Rumble Pak und Controller Pak redefinierte die Interaktion mit 3D-Spielen.<br><br><strong>Marktauswirkungen</strong><br><br>Die N64 verkaufte sich weltweit 32,93 Millionen Mal und dominierte den nordamerikanischen Markt, verlor aber global gegen PlayStation. Die Bibliothek von 388 Titeln war relativ klein, aber von außergewöhnlich hoher Qualität: Super Mario 64 (11,62 Millionen), The Legend of Zelda: Ocarina of Time, GoldenEye 007 (das Console-Shooter revolutionierte), Mario Kart 64 und Perfect Dark. Square und Enix migrierten aufgrund der Cartridge-Beschränkungen zu Sony — ein erheblicher Verlust für den Katalog.<br><br><strong>Vermächtnis</strong><br><br>Die N64 war Pionier bei der Kamerakontrolle in 3D-Spielen, dem Analogstick als Standard, dem lokalen Vier-Spieler-Multiplayer und 16-Bit-Audio bei 44,1 kHz mit Dolby Pro Logic. Ocarina of Time bleibt eines der am höchsten bewerteten Spiele in der Branchengeschichte. Sein Vermächtnis setzt sich durch moderne Emulation und FPGA-Hardware wie Analogue 3D fort.",
         "storage": {
-            "interface": "ROM (up to 64 MB)",
+            "interface": "ROM (bis zu 64 MB)",
             "speed": "~5 MB/s",
-            "type": "Cartridge (Game Paks)"
+            "type": "Modul (Game Paks)"
         },
         "dimensions": {
             "width_mm": 284,
@@ -1887,7 +2185,7 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Modul"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1990er Jahre dominierte der Game Boy den tragbaren Markt mit einem überwältigenden Anteil, aber die Konkurrenz durch Game Gear und Lynx hatte gezeigt, dass das Publikum Farbe wollte. Der Erfolg von Pokémon Rot und Blau (1996) hatte eine massive Game Boy-Nutzerbasis geschaffen, die mehr verlangte. Nintendo musste mit Farbe antworten, ohne die bestehende Nutzerbasis aufzugeben — eine heikle Kompatibilitätsherausforderung.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der Game Boy Color wurde als sorgfältige Evolution des Game Boy konzipiert, nicht als neue Plattform. Der Sharp LR35902-Prozessor wurde auf 8,39 MHz verdoppelt, gegenüber 4,19 MHz beim Original. Der RAM stieg auf 32 KB, und eine Palette von 56 Farben (32 gleichzeitig) ersetzte die grün-grauen Töne. Die Bildschirmgröße blieb bei 160×144 Pixeln identisch. Die entscheidende Entscheidung war vollständige Abwärtskompatibilität: Alle originalen Game Boy-Spiele liefen auf dem GBC, viele erhielten automatische oder spezifische Farberweiterungen.<br><br><strong>Markteinführung</strong><br><br>Der Game Boy Color wurde im Oktober 1998 in Japan und im November 1998 in Nordamerika zu 79,99 USD eingeführt. Pokémon Gold und Silber wurden gleichzeitig als GBC-Exklusivtitel veröffentlicht — ein strategischer Schachzug, der sofortige Akzeptanz sicherstellte. Der Infrarotport ermöglichte den kabellosen Datenaustausch zwischen Konsolen.<br><br><strong>Marktauswirkungen</strong><br><br>Der Game Boy Color verkaufte sich über 32 Millionen Mal und brachte die Gesamtzahl der Game Boy-Linie auf über 118 Millionen kombiniert. Pokémon Gold/Silber verkaufte sich über 23 Millionen Mal. Die Abwärtskompatibilität ermöglichte es Game Boy-Nutzern, den GBC zu übernehmen, ohne ihre vorhandenen Spiele aufzugeben — eine seltene Branchenentscheidung, die die Loyalität der Nutzerbasis belohnte.<br><br><strong>Vermächtnis</strong><br><br>Der Game Boy Color zeigte, dass eine schrittweise Evolution mit Abwärtskompatibilität kommerziell effektiver ist als ein radikaler Bruch. Die Lektion wurde erneut beim Game Boy Advance (2001) angewendet, der die Kompatibilität mit GBC und Game Boy beibehielt. Pokémon Gold/Silber als exklusiver Killer-App zeigte, dass ein einzelner großer Titel eine neue Plattform nahezu sofort validieren kann.",
         "advantages": [
@@ -1898,12 +2196,13 @@
         ],
         "manufacturer": "Nintendo",
         "release": 1998,
+        "models": [],
         "id": "game-boy-color",
         "gpu": {
             "frequency": "N/A",
             "units": "N/A",
             "tflops": "N/A",
-            "architecture": "Custom LCD",
+            "architecture": "Kundenspezifisches LCD",
             "capabilities": "40 Sprites"
         },
         "memory": {
@@ -1933,7 +2232,7 @@
             "backwards_compatibility": "Game Boy"
         },
         "output_video": {
-            "resolution": "160×144 color",
+            "resolution": "160×144 Farbe",
             "refresh": "60 Hz",
             "upscaling": "N/A",
             "hdr": "N/A"
@@ -1957,7 +2256,7 @@
             "hdr": "N/A",
             "upscaling": "N/A",
             "refresh": "60 Hz",
-            "resolution": "160×152 mono"
+            "resolution": "160×152 monochrom"
         },
         "image": "assets/images/consoles/neo-geo-pocket.webp",
         "disadvantages": [
@@ -1981,18 +2280,19 @@
         "generation": 5,
         "name": "Neo Geo Pocket",
         "gpu": {
-            "architecture": "Custom",
+            "architecture": "Kundenspezifisch",
             "capabilities": "64 Sprites",
             "frequency": "N/A",
             "tflops": "N/A",
             "units": "N/A"
         },
         "release": 1998,
+        "models": [],
         "id": "neo-geo-pocket",
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Modul"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1990er Jahre wurde der tragbare Markt überwältigend vom Game Boy Color dominiert. Kein anderes Unternehmen hatte es geschafft, diesen Markt nennenswert zu durchdringen. SNK, bekannt für Arcade-Qualität und Neo Geo AES, wollte die Qualität von Kampfspielen in das tragbare Segment bringen — eine Nische, die der Game Boy nicht abgedeckt hatte, da er nie bei Kampfspielen geglänzt hatte.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der Neo Geo Pocket wurde rund um einen Microswitch-Joystick mit einem unverwechselbaren taktilen Gefühl entwickelt — eine bewusste Entscheidung gegenüber dem Standard-D-Pad des Game Boy. Der Toshiba TLCS-900H-Prozessor mit 6,144 MHz, 12 KB RAM und eine angepasste GPU erzeugten 160×152 monochrome Pixel. Eine Akkulaufzeit von über 30 Stunden mit zwei AA-Batterien war ein klarer Vorteil gegenüber dem Game Gear.<br><br><strong>Markteinführung</strong><br><br>Der Neo Geo Pocket wurde im März 1998 in Japan zu 7.800 Yen eingeführt. Exklusivtitel wie King of Fighters R-1, Fatal Fury: First Contact und Samurai Shodown! bildeten die Hauptattraktion. Die Konsole war monochrom — eine Einschränkung gegenüber dem Game Boy Color, der bereits mit einem Farbbildschirm auf dem Markt erschienen war.<br><br><strong>Marktauswirkungen</strong><br><br>Der Neo Geo Pocket verkaufte sich rund 1,2 Millionen Mal — eine bescheidene Zahl im Vergleich zu den 118+ Millionen der Game Boy-Linie. Der monochrome Bildschirm brachte die Konsole in einen unmittelbaren Nachteil gegenüber dem Game Boy Color, der einige Monate später eingeführt wurde. Das Publikum ließ sich nicht davon überzeugen, das Nintendo-Ökosystem für eine Alternative mit begrenzter Bibliothek aufzugeben.<br><br><strong>Vermächtnis</strong><br><br>Der Neo Geo Pocket blieb in der Branchengeschichte als Produkt mit exzellentem Design — der Microswitch-Joystick wird von Sammlern bis heute gelobt — aber mit schlechtem Timing und falschem Markt. SNK folgte schnell mit dem Neo Geo Pocket Color (1999), konnte aber das Gleichgewicht nicht grundlegend verändern. Der mechanische Joystick des NGP beeinflusste indirekt das Design einiger späterer Controller und bleibt eine Vorliebe von Kampfspiel-Enthusiasten.",
         "advantages": [
@@ -2066,6 +2366,16 @@
             "Legendäre Spiele: Sonic Adventure, Shenmue, PSO, Soulcalibur"
         ],
         "release": 1998,
+        "models": [
+            {
+                "name": "Dreamcast",
+                "year": 1998
+            },
+            {
+                "name": "Dreamcast Divers 2000",
+                "year": 2000
+            }
+        ],
         "id": "sega-dreamcast",
         "dimensions": {
             "width_mm": 190,
@@ -2088,10 +2398,10 @@
             "units": "N/A",
             "frequency": "N/A",
             "capabilities": "64 Sprites",
-            "architecture": "Custom"
+            "architecture": "Kundenspezifisch"
         },
         "storage": {
-            "type": "Cartridge",
+            "type": "Modul",
             "speed": "N/A",
             "interface": "ROM"
         },
@@ -2112,6 +2422,7 @@
             "frequency": "6.144 MHz"
         },
         "release": 1999,
+        "models": [],
         "disadvantages": [
             "Kleine Bibliothek",
             "Keine Hintergrundbeleuchtung",
@@ -2121,7 +2432,7 @@
         "output_video": {
             "hdr": "N/A",
             "refresh": "60 Hz",
-            "resolution": "160×152 color",
+            "resolution": "160×152 Farbe",
             "upscaling": "N/A"
         },
         "technologies": {
@@ -2165,7 +2476,7 @@
         "image": "assets/images/consoles/wonderswan.webp",
         "gpu": {
             "capabilities": "128 Sprites",
-            "architecture": "Custom",
+            "architecture": "Kundenspezifisch",
             "units": "N/A",
             "tflops": "N/A",
             "frequency": "N/A"
@@ -2179,11 +2490,25 @@
         "generation": 5,
         "name": "WonderSwan",
         "release": 1999,
+        "models": [
+            {
+                "name": "WonderSwan",
+                "year": 1999
+            },
+            {
+                "name": "WonderSwan Color",
+                "year": 2000
+            },
+            {
+                "name": "SwanCrystal",
+                "year": 2002
+            }
+        ],
         "id": "wonderswan",
         "storage": {
             "interface": "ROM",
             "speed": "N/A",
-            "type": "Cartridge"
+            "type": "Modul"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1990er Jahre wurde der japanische Handheld-Markt vom Game Boy Color dominiert. Bandai, ein großer Spielzeughersteller in Japan, wollte mit einem differenzierten Produkt in diesen Markt eintreten. Gunpei Yokoi — der Schöpfer des Game Boy, der Nintendo verlassen hatte — entwarf für Bandai einen radikalen Handheld mit doppelter Ausrichtung, ultra-flachem Formfaktor und minimalem Stromverbrauch.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die WonderSwan wurde von Gunpei Yokoi mit der Philosophie „weniger ist mehr“ entwickelt: Der NEC V30MZ-Prozessor mit 3,072 MHz, 16 KB RAM und eine angepasste GPU erzeugten 224×144 monochrome Pixel. Die ultra-schlanken Abmessungen von 10,3 cm Breite, das drehbare Orientierungsdesign (Hoch- und Querformat) und der Betrieb mit einer einzigen AA-Batterie für über 30 Stunden Akkulaufzeit definierten das Wertversprechen. Die WonderSwan konnte vertikal oder horizontal gehalten werden, mit Tasten auf beiden Seiten — eine ergonomische Innovation.<br><br><strong>Markteinführung</strong><br><br>Die WonderSwan wurde in Japan im März 1999 zu 4.800 Yen eingeführt — günstiger als der Game Boy Color. Exklusive Bandai-Titel (darunter Final Fantasy I und II-Ports, Gundam) waren die Hauptattraktion auf dem japanischen Markt. Die Konsole wurde nie offiziell außerhalb Japans eingeführt.<br><br><strong>Marktauswirkungen</strong><br><br>Die WonderSwan verkaufte sich in Japan über 3 Millionen Mal — eine bemerkenswerte Leistung für eine monochrome Konsole im Jahr 1999. Sie gewann einen bedeutenden Marktanteil auf dem japanischen Markt gegenüber dem Game Boy Color und beeindruckte mit ihrem erschwinglichen Preis und Design. Das Fehlen internationaler Lokalisierung und Nintendos globale Dominanz begrenzten die Expansion über Japans Grenzen hinaus.<br><br><strong>Vermächtnis</strong><br><br>Die WonderSwan bleibt ein Beispiel für innovatives Design, das durch eine restriktive kommerzielle Strategie eingeschränkt wird. Die doppelte Ausrichtung — vertikal und horizontal — antizipierte Konzepte, die vom Nintendo DS und Hochformat-Versionen moderner Mobilgeräte übernommen werden sollten. WonderSwan Color (2000) und SwanCrystal (2002) folgten, konnten aber das globale Gleichgewicht des Handheld-Marktes nicht grundlegend verändern.",
         "advantages": [
@@ -2215,6 +2540,16 @@
             "Außergewöhnliche Lebensdauer von 13 Jahren"
         ],
         "release": 2000,
+        "models": [
+            {
+                "name": "PS2 Fat",
+                "year": 2000
+            },
+            {
+                "name": "PS2 Slim",
+                "year": 2004
+            }
+        ],
         "id": "playstation-2",
         "gpu": {
             "frequency": "147 MHz",
@@ -2233,7 +2568,7 @@
         "name": "PlayStation 2",
         "cpu": {
             "proces_nm": "180 nm",
-            "cores": "8 units",
+            "cores": "8 Einheiten",
             "tdp": "~50W",
             "architecture": "Emotion Engine",
             "frequency": "294 MHz"
@@ -2279,7 +2614,7 @@
     },
     {
         "gpu": {
-            "architecture": "Custom 2D",
+            "architecture": "Kundenspezifisch 2D",
             "capabilities": "128 Sprites, Rotation",
             "frequency": "N/A",
             "tflops": "N/A",
@@ -2327,12 +2662,26 @@
         ],
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 1990er Jahre behauptete der Game Boy Color Nintendos Dominanz auf dem tragbaren Markt, aber die Basis-Hardware näherte sich ihren Grenzen. Die portable PlayStation auf PSone hatte gezeigt, dass das Publikum komplexere Erlebnisse wollte. Sega bereitete den Game Gear mit überlegener Hardware vor, und Nokia sowie Mobilfunkunternehmen antizipierten die Konvergenz tragbarer Geräte. Nintendo musste einen Generationssprung vollziehen, um die Dominanz zu bewahren.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der Game Boy Advance wurde rund um den 32-Bit-ARM7TDMI-Prozessor mit 16,78 MHz entwickelt — ein radikaler Sprung gegenüber dem 8-Bit-Prozessor des Game Boy Color. Die angepasste 2D-GPU unterstützte 128 Sprites, Rotation, Skalierung und grafische Effekte, die auf dem GBC unmöglich waren. Der 2,7-Zoll-LCD-Bildschirm mit 240×160 Pixeln und Unterstützung für 32.768 Farben konnte Grafiken auf SNES-Niveau anzeigen. ROM-Cartridges bis zu 32 MB ermöglichten originalgetreue Ports von Konsolenspielen. Die Abwärtskompatibilität mit Game Boy und Game Boy Color war vollständig. Der Z80-Prozessor des GBC lief parallel ausschließlich für Kompatibilitätszwecke.<br><br><strong>Markteinführung</strong><br><br>Der Game Boy Advance wurde in Japan im März 2001 und in Nordamerika im Juni 2001 zu 99,99 USD eingeführt. Zu den Launch-Titeln gehörten F-Zero: Maximum Velocity, Castlevania: Circle of the Moon und Rayman Advance. Der Super Mario Bros.-Port demonstrierte sofort SNES-Niveau-Treue. Die GBA SP-Variante (2003) mit frontseitig beleuchtetem Bildschirm und Klappdesign löste die Hauptkritik am Originalmodell: das Fehlen einer Bildschirmbeleuchtung.<br><br><strong>Marktauswirkungen</strong><br><br>Der Game Boy Advance verkaufte sich kumulativ 81,51 Millionen Mal und behauptete Nintendos Dominanz in der tragbaren Ära. Die Bibliothek mit über 1.500 Spielen umfasste Fire Emblem (das erste im Westen veröffentlichte), Metroid Fusion, Pokémon Rubin/Saphir und den legendären Port von Final Fantasy VI. Nintendo DS (2004) koexistierte mit dem GBA durch Kompatibilität — GBA-Spiele liefen im dedizierten DS-Slot ohne Adapter.<br><br><strong>Vermächtnis</strong><br><br>Der Game Boy Advance bewies, dass die Game Boy-Linie auf 32 Bit weiterentwickelt werden konnte, ohne ihre Identität oder Nutzerbasis aufzugeben. Die Entscheidung für vollständige Abwärtskompatibilität mit zwei vorherigen Generationen (GB und GBC) war eine Seltenheit in der Branche und belohnte die Nutzertreue. Der GBA bleibt bei Sammlern und der Homebrew-Community als tragbares Gerät mit einer außergewöhnlich reichen Bibliothek geschätzt.",
         "storage": {
-            "type": "Cartridge",
+            "type": "Modul",
             "speed": "N/A",
             "interface": "ROM"
         },
         "id": "game-boy-advance",
         "release": 2001,
+        "models": [
+            {
+                "name": "GBA",
+                "year": 2001
+            },
+            {
+                "name": "GBA SP",
+                "year": 2003
+            },
+            {
+                "name": "GBA Micro",
+                "year": 2005
+            }
+        ],
         "dimensions": {
             "width_mm": 144.5,
             "height_mm": 82,
@@ -2360,11 +2709,21 @@
             "frequency": "485 MHz"
         },
         "release": 2001,
+        "models": [
+            {
+                "name": "GameCube",
+                "year": 2001
+            },
+            {
+                "name": "Panasonic Q",
+                "year": 2001
+            }
+        ],
         "id": "nintendo-gamecube",
         "technologies": {
             "backwards_compatibility": "N/A",
             "ray_tracing": false,
-            "other": "WaveBird (RF), GBA link, Game Boy Player",
+            "other": "WaveBird (Funk), GBA-Link, Game Boy Player",
             "vrr": false
         },
         "output_video": {
@@ -2376,8 +2735,8 @@
         "image": "assets/images/consoles/nintendo-gamecube.webp",
         "storage": {
             "speed": "N/A",
-            "interface": "Proprietary",
-            "type": "GameCube Game Disc (8 cm, 1.5 GB)"
+            "interface": "Proprietär",
+            "type": "GameCube-Spieledisc (8 cm, 1.5 GB)"
         },
         "gpu": {
             "frequency": "162 MHz",
@@ -2413,6 +2772,16 @@
     {
         "id": "xbox",
         "release": 2001,
+        "models": [
+            {
+                "name": "Xbox",
+                "year": 2001
+            },
+            {
+                "name": "Xbox Crystal",
+                "year": 2002
+            }
+        ],
         "manufacturer": "Microsoft",
         "advantages": [
             "Leistungsstärkste Konsole zum Marktstart",
@@ -2464,7 +2833,7 @@
         },
         "gpu": {
             "frequency": "233 MHz",
-            "units": "4 pipelines",
+            "units": "4 Pipelines",
             "tflops": "~0.02 TFLOPS",
             "architecture": "NVIDIA NV2A",
             "capabilities": "T&L, PS"
@@ -2507,7 +2876,7 @@
             "tflops": "N/A",
             "frequency": "67 MHz",
             "capabilities": "Grundlegende 3D-Grafik",
-            "architecture": "Custom 3D"
+            "architecture": "Kundenspezifisch 3D"
         },
         "memory": {
             "capacity": "4 MB",
@@ -2518,9 +2887,27 @@
         "generation": 7,
         "name": "Nintendo DS",
         "release": 2004,
+        "models": [
+            {
+                "name": "DS",
+                "year": 2004
+            },
+            {
+                "name": "DS Lite",
+                "year": 2006
+            },
+            {
+                "name": "DSi",
+                "year": 2008
+            },
+            {
+                "name": "DSi XL",
+                "year": 2009
+            }
+        ],
         "id": "nintendo-ds",
         "storage": {
-            "type": "Cartridge",
+            "type": "Modul",
             "speed": "N/A",
             "interface": "ROM"
         },
@@ -2546,11 +2933,33 @@
     },
     {
         "release": 2004,
+        "models": [
+            {
+                "name": "PSP-1000",
+                "year": 2005
+            },
+            {
+                "name": "PSP-2000 Slim",
+                "year": 2007
+            },
+            {
+                "name": "PSP-3000",
+                "year": 2008
+            },
+            {
+                "name": "PSP Go",
+                "year": 2009
+            },
+            {
+                "name": "PSP Street",
+                "year": 2011
+            }
+        ],
         "id": "psp",
         "history": "<strong>Historischer Kontext</strong><br><br>Zu Beginn der 2000er Jahre dominierte Nintendo den tragbaren Markt durch den Game Boy Advance, viele Jahre ohne ernsthaften Konkurrenten. Sony wollte nach dem massiven Erfolg der PlayStation 2 die PlayStation-Marke auf das tragbare Segment ausweiten. Das Ziel war nicht nur eine Spielkonsole, sondern ein vollständiges Multimedia-Gerät — ein „Walkman des 21. Jahrhunderts“ — das Spiele, Musik, Fotos und Internet in einem einzigen eleganten Gerät vereinte.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die PSP wurde als Leistungsgerät konzipiert: MIPS R4000-Prozessor mit 333 MHz, 32 MB RAM (64 MB ab PSP-2000-Version) und eine Graphics Core-GPU mit 166 MHz und grafischen Fähigkeiten nahe an PlayStation 2. Das 4,3-Zoll-Breitbild-TFT-LCD mit 480×272 Pixeln im 16:9-Format war für ein tragbares Gerät im Jahr 2004 bemerkenswert. Sony führte die Universal Media Disc (UMD) — ein proprietäres optisches 1,8-GB-Format — als primäres Speichermedium ein. Wi-Fi, NetFront-Webbrowser und Remote Play-Funktion vervollständigten das Multimedia-Paket.<br><br><strong>Markteinführung</strong><br><br>Die PSP wurde in Japan im Dezember 2004 und in Nordamerika im März 2005 zu 249,99 USD eingeführt. Zu den Launch-Titeln gehörten Ridge Racer, Spider-Man 2 und Metal Gear Acid. Die Plattform entwickelte sich über fünf Modelle: PSP-1000 (Original), PSP-2000 Slim (19% dünner, 33% leichter), PSP-3000 (verbesserter Bildschirm), PSP Go (ohne UMD, 16 GB interner Speicher) und PSP-E1000 Street (Budget, kein Wi-Fi).<br><br><strong>Marktauswirkungen</strong><br><br>Die PSP verkaufte sich über 80 Millionen Mal — ein beachtlicher kommerzieller Erfolg, aber weniger als die 154+ Millionen des Nintendo DS. Die Bibliothek umfasste AAA-Titel: God of War: Chains of Olympus, Grand Theft Auto: Liberty City Stories, Metal Gear Solid: Peace Walker und Gran Turismo. Piraterie durch Custom Firmware beeinträchtigte die Entwicklereinnahmen drastisch. Das Erscheinen des iPhone (2007) veränderte die öffentliche Wahrnehmung des tragbaren Gamings grundlegend und beseitigte für viele Verbraucher die Notwendigkeit eines dedizierten Geräts.<br><br><strong>Vermächtnis</strong><br><br>Die PSP zeigte, dass das Heimkonsolenerlebnis auf einem tragbaren Gerät möglich war. Sie führte Multimedia-Konvergenz auf Gaming-dedizierter Hardware ein und war Pionierin des Remote Play — Spiele-Streaming von PS3 zur PSP. Die Lektionen der PSP beeinflussten direkt PlayStation Vita (2011), das versuchte, die strategischen Fehler seines Vorgängers zu korrigieren.",
         "storage": {
             "speed": "~2 MB/s",
-            "interface": "Optical + Memory Stick PRO Duo",
+            "interface": "Optisch + Memory Stick PRO Duo",
             "type": "UMD (1.8 GB)"
         },
         "manufacturer": "Sony",
@@ -2619,7 +3028,7 @@
             "vrr": false,
             "other": "Kinect",
             "ray_tracing": false,
-            "backwards_compatibility": "Xbox (select)"
+            "backwards_compatibility": "Xbox (ausgewählte Titel)"
         },
         "image": "assets/images/consoles/xbox360.webp",
         "output_video": {
@@ -2653,11 +3062,25 @@
         "gpu": {
             "frequency": "500 MHz",
             "tflops": "0.24 TFLOPS",
-            "units": "240 shaders",
+            "units": "240 Shader",
             "architecture": "ATI Xenos",
             "capabilities": "Vereinheitlichte Shader, 10 MB eDRAM"
         },
         "release": 2005,
+        "models": [
+            {
+                "name": "Xbox 360",
+                "year": 2005
+            },
+            {
+                "name": "Xbox 360 S",
+                "year": 2010
+            },
+            {
+                "name": "Xbox 360 E",
+                "year": 2013
+            }
+        ],
         "id": "xbox-360",
         "history": "<strong>Historischer Kontext</strong><br><br>Mitte der 2000er Jahre dominierte PlayStation 2 den Markt mit 160+ Millionen Einheiten. Die ursprüngliche Xbox hatte bewiesen, dass Microsoft konkurrieren konnte, hatte aber Sony im Verkaufsvolumen unterlegen. Nintendo und Sony bereiteten ihre nächsten Konsolen vor, und Microsoft entschied sich, die Xbox 360 ein Jahr vor der Konkurrenz zu lancieren — eine „First-Mover-Advantage“-Strategie, um die Nutzerbasis zu gewinnen, bevor PS3 verfügbar war.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die Xbox 360 verließ die PC-ähnliche Architektur des Originals zugunsten einer maßgeschneiderten Lösung: dem IBM „Xenon“ Triple-Core-Prozessor mit 3,2 GHz, der sechs Ausführungs-Threads verarbeiten konnte, der ATI „Xenos“-GPU mit 500 MHz, 10 MB eDRAM und 240 Shader-Einheiten. Der Speicher wurde auf Wunsch von Epic Games auf 512 MB GDDR3 verdoppelt — eine Entscheidung, die rund eine Milliarde USD kostete, aber die langfristige Lebensfähigkeit der Plattform sicherte. Die Xbox 360 unterstützte native HD-Auflösungen: 720p, 1080i und später 1080p. Das „Achievements“-System mit Gamerscore-Punkten schuf eine neue Art von Engagement, die schnell von der gesamten Branche übernommen wurde.<br><br><strong>Markteinführung</strong><br><br>Die Xbox 360 wurde am 22. November 2005 zu 299 USD (Arcade) und 399 USD (Premium) eingeführt. Halo 3 (2007) generierte am ersten Tag 170 Millionen USD. Kinect (2010), unter dem Codenamen „Project Natal“ eingeführt, wurde zum damals am schnellsten verkauften Consumer-Electronics-Gerät der Geschichte. Xbox Live Arcade revolutionierte die digitale Distribution für Indie- und Retro-Spiele.<br><br><strong>Marktauswirkungen</strong><br><br>Die Xbox 360 verkaufte sich über 84 Millionen Mal und etablierte Microsoft als wichtigen Akteur neben Sony und Nintendo. Die „Red Ring of Death“-Krise — die Fraktur der GPU-Lötverbindungen durch thermische Belastung — kostete Microsoft 1,15 Milliarden USD für erweiterte Garantien und Reparaturen, aber die schnelle und transparente Reaktion ermöglichte es der Plattform, ihren Schwung zu bewahren. Xbox Live überschritt 2011 die 30-Millionen-Abonnenten-Marke.<br><br><strong>Vermächtnis</strong><br><br>Die Xbox 360 definierte das Online-Service-Paradigma für Konsolen und etablierte moderne Standards für digitale Distribution, Community-Engagement durch Achievements und das Wohnzimmer-Multimedia-Hub. Xbox Live Arcade war Pionierin der Indie-Spieleplattform und deutete das heutige dominante digitale Vertriebsmodell an. Die Produktion endete am 20. April 2016, aber die Bibliothek bleibt über das Abwärtskompatibilitätsprogramm auf Xbox Series X/S zugänglich.",
         "storage": {
@@ -2739,6 +3162,20 @@
         },
         "id": "nintendo-wii",
         "release": 2006,
+        "models": [
+            {
+                "name": "Wii",
+                "year": 2006
+            },
+            {
+                "name": "Wii Family Edition",
+                "year": 2011
+            },
+            {
+                "name": "Wii Mini",
+                "year": 2012
+            }
+        ],
         "manufacturer": "Nintendo",
         "advantages": [
             "Die Bewegungssteuerung ist für ein allgemeines Publikum intuitiv.",
@@ -2760,6 +3197,20 @@
     },
     {
         "release": 2006,
+        "models": [
+            {
+                "name": "PS3 Fat",
+                "year": 2006
+            },
+            {
+                "name": "PS3 Slim",
+                "year": 2009
+            },
+            {
+                "name": "PS3 Super Slim",
+                "year": 2012
+            }
+        ],
         "id": "playstation-3",
         "history": "<strong>Historischer Kontext</strong><br><br>Mitte der 2000er Jahre hatte PlayStation 2 eine gesamte Generation mit 160+ Millionen Einheiten dominiert. Sony trat in die neue Generation mit außergewöhnlichem technologischem Ehrgeiz ein: ein revolutionärer Prozessor, integriertes Blu-ray-Format und eine Plattform, die digitale Unterhaltung für ein Jahrzehnt definieren würde. Microsoft hatte Xbox 360 ein Jahr zuvor eingeführt und damit Druck für einen schnellen PS3-Launch erzeugt. Der HD-Formatkrieg — Blu-ray gegen HD DVD — bot Sony eine Gelegenheit, durch weit verbreitete PS3-Adoption zu gewinnen.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die PlayStation 3 wurde rund um den Cell Broadband Engine-Prozessor gebaut — eine Investition von 400 Millionen USD, in Partnerschaft mit IBM und Toshiba entwickelt. Cell umfasste einen Power Processing Element (PPE)-Kern mit 3,2 GHz und sieben aktive Synergistic Processing Elements (SPE), die 204,8 theoretische GFLOPS erreichten. Die NVIDIA RSX „Reality Synthesizer“-GPU, 256 MB GDDR3 VRAM und 256 MB Rambus XDR DRAM vervollständigten die Konfiguration. Blu-ray (50 GB pro Disc versus 8,5 GB DVD) bot enorme Kapazität und positionierte PS3 als günstigsten Blu-ray-Player auf dem Markt beim Launch. Die Cell-Architektur erwies sich als extrem schwierig zu programmieren, was zu anfänglich schlechteren Versionen von Drittanbieter-Spielen im Vergleich zu Xbox 360 führte.<br><br><strong>Markteinführung</strong><br><br>Die PS3 wurde in Japan und Nordamerika im November 2006 zu Preisen von 499 USD (20 GB) und 599 USD (60 GB) eingeführt — die höchsten in der Geschichte der Sony-Konsolen. Sony verkaufte mit Verlust aufgrund der Cell- und Blu-ray-Kosten. Frühe Versionen enthielten PS2-Emulations-Hardware für vollständige Kompatibilität, die später aus Kostengründen entfernt wurde. Uncharted: Drake’s Fortune (2007) definierte die Identität der Plattform für cinematische Spiele.<br><br><strong>Marktauswirkungen</strong><br><br>Die PS3 verkaufte sich weltweit 87,4 Millionen Mal. Blu-ray gewann den HD-Formatkrieg gegen HD DVD, teilweise dank der PS3-Adoption. PlayStation Network bot kostenloses Online-Multiplayer im Vergleich zu Xbox Live Gold. Die Sicherheitsverletzung im April 2011 kompromittierte 77 Millionen Konten und legte PSN für mehrere Wochen lahm. The Last of Us (2013) verschob die Erzählgrenzen von Videospielen.<br><br><strong>Vermächtnis</strong><br><br>Die PS3 gewann den HD-Formatkrieg durch Blu-ray und war Pionierin des PlayStation Plus-Abonnementmodells mit monatlich kostenlosen Spielen — ein Konzept, das später von der gesamten Branche übernommen wurde. Der Cell-Prozessor ermöglichte, obwohl anfänglich schwierig zu programmieren, bemerkenswerte grafische Erlebnisse, sobald Entwickler die Architektur beherrschten. Die Exklusiv-Bibliothek — Uncharted, God of War III, The Last of Us — definiert noch heute die Standards für cinematische Spiele.",
         "storage": {
@@ -2820,7 +3271,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Original fat (CECHA/CECHB, 2006)",
+                    "label": "Original Fat (CECHA/CECHB, 2006)",
                     "width_mm": 325,
                     "height_mm": 98,
                     "depth_mm": 274
@@ -2894,13 +3345,39 @@
         ],
         "manufacturer": "Nintendo",
         "storage": {
-            "type": "Cartridge + SD",
+            "type": "Modul + SD",
             "speed": "N/A",
             "interface": "ROM"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Zu Beginn der 2010er Jahre hatte der Nintendo DS den tragbaren Markt mit 154+ Millionen Einheiten dominiert. Sony bereitete PlayStation Vita mit PS3-ähnlicher Hardware im tragbaren Format vor. Nintendo konnte ein Spezifikationsrennen gegen Vita nicht gewinnen und wollte es auch nicht — stattdessen suchte es nach einer wahrnehmungsbezogenen Innovation, die den 3DS von jedem Konkurrenten unterscheiden würde: ein brillenloses 3D-Display.<br><br><strong>Entwicklung der Konsole</strong><br><br>Der Nintendo 3DS verwendete ARM11 MPCore-Prozessoren mit 268 MHz und eine PICA200-GPU für 3D-Rendering. Die autostereoskopische 3D-Display-Technologie — eine Parallaxenbarriere, die Lichtstrahlen separat auf jedes Auge lenkt — ermöglichte dreidimensionale Effekte ohne spezielle Brillen. Die 3D-Tiefe war einstellbar oder vollständig deaktivierbar, um Augenunbehagen zu vermeiden. Kamera, Gyroskop, Beschleunigungssensor und StreetPass — passiver Datenaustausch zwischen benachbarten Konsolen — vervollständigten ein innovatives Ökosystem. Die Kompatibilität mit DS-Spielen war vollständig.<br><br><strong>Markteinführung</strong><br><br>Der Nintendo 3DS wurde in Japan im Februar 2011 und in Nordamerika im März 2011 zu 249,99 USD eingeführt. Der Preis wurde im August 2011 — nach sechs Monaten — aufgrund anfänglicher Verkäufe unter den Erwartungen drastisch auf 169,99 USD gesenkt. Super Mario 3D Land und Mario Kart 7 belebten die Plattform Ende 2011. New 3DS (2014) brachte einen schnelleren Prozessor und automatischen 3D-Stabilisator.<br><br><strong>Marktauswirkungen</strong><br><br>Der Nintendo 3DS verkaufte sich kumulativ 75,94 Millionen Mal und beendete die Generation als drittmeistverkaufte tragbare Konsole in Nintendos Geschichte. Die Bibliothek umfasste Animal Crossing: New Leaf (12+ Millionen), Pokémon X/Y, Monster Hunter (ein Phänomen in Japan), Fire Emblem: Awakening und The Legend of Zelda: A Link Between Worlds. StreetPass schuf eine einzigartige soziale Dimension — passiver Datenaustausch zwischen Spielern in öffentlichen Verkehrsmitteln oder bei Veranstaltungen.<br><br><strong>Vermächtnis</strong><br><br>Der Nintendo 3DS zeigte, dass wahrnehmungsbezogene Innovation ein Produkt differenzieren kann, selbst wenn die Spezifikationen der Konkurrenz unterlegen sind. Die Plattform erweiterte das tragbare Segment im Post-Smartphone-Zeitalter durch Erlebnisse, die auf Telefonen nicht repliziert werden konnten. Der Übergang zur Nintendo Switch (2017) markierte das Ende der dedizierten Handheld-Ära für Nintendo, aber der 3DS bleibt für seine Titelvielfalt und die soziale StreetPass-Dimension geschätzt.",
         "id": "nintendo-3ds",
         "release": 2011,
+        "models": [
+            {
+                "name": "3DS",
+                "year": 2011
+            },
+            {
+                "name": "3DS XL",
+                "year": 2012
+            },
+            {
+                "name": "2DS",
+                "year": 2013
+            },
+            {
+                "name": "New 3DS",
+                "year": 2014
+            },
+            {
+                "name": "New 3DS XL",
+                "year": 2014
+            },
+            {
+                "name": "New 2DS XL",
+                "year": 2017
+            }
+        ],
         "dimensions": {
             "models": [
                 {
@@ -2927,7 +3404,7 @@
         "gpu": {
             "capabilities": "PS3-ähnliche Grafik",
             "architecture": "PowerVR SGX543MP4+",
-            "units": "128 cores",
+            "units": "128 Kerne",
             "tflops": "N/A",
             "frequency": "200 MHz"
         },
@@ -2967,8 +3444,8 @@
         "image": "assets/images/consoles/ps-vita.webp",
         "storage": {
             "speed": "N/A",
-            "interface": "Proprietary (up to 32GB)",
-            "type": "Game Card + Memory Card"
+            "interface": "Proprietär (bis zu 32GB)",
+            "type": "Game Card + Speicherkarte"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Zu Beginn der 2010er Jahre hatte der Nintendo DS den tragbaren Markt dominiert, und die PSP hatte sich gut verkauft, aber die Auseinandersetzung gegen den DS verloren. Sony wollte den PSP-Nachfolger schaffen, der das Heimkonsolen-Erlebnis wirklich im tragbaren Format liefern würde — eine Ambition, der die PSP sich genähert, aber nicht vollständig erreicht hatte. iPhone- und Android-Smartphones gewannen schnell Marktanteile im mobilen Gaming-Bereich und erzeugten zusätzlichen Druck.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die PlayStation Vita wurde als leistungsstärkstes Handheld aller Zeiten konzipiert: ARM Cortex-A9 Quad-Core-Prozessor mit 2 GHz, PowerVR SGX543MP4+-GPU mit 512 MB RAM und ein 5-Zoll-OLED-Bildschirm mit 960×544 Pixeln (220 ppi) beim Original-Modell PCH-1000. Duale Analogsticks, vorderer resistiver Touchscreen, hinteres Touchpad, vollständige Sixaxis-Sensoren (Gyroskop und Beschleunigungssensor) sowie Wi-Fi/Bluetooth/3G-Konnektivität vervollständigten ein für ein Handheld beispielloses technisches Paket. Remote Play ermöglichte Streaming von PS3 und später PS4.<br><br><strong>Markteinführung</strong><br><br>Die Vita wurde in Japan im Dezember 2011 und weltweit im Februar 2012 zu 249,99 USD eingeführt. Uncharted: Golden Abyss demonstrierte sofort die Grafikqualität. Proprietäre Speicherkarten — für Spielstände und digitale Inhalte erforderlich — wurden sofort zum Hauptkritikpunkt: 32 GB kosteten 120 USD, fast die Hälfte des Konsolenpreises.<br><br><strong>Marktauswirkungen</strong><br><br>Die Vita verkaufte sich 15–16 Millionen Mal — ein kommerzieller Misserfolg verglichen mit den 80+ Millionen der PSP. Sony erklärte 2015 offiziell, keine AAA-Spiele mehr für die Vita zu entwickeln. Teure proprietäre Speicherkarten, fehlende konsistente First-Party-Unterstützung und Smartphone-Konkurrenz erodierten die Plattformakzeptanz. Der SD2Vita-Adapter, von der Modding-Community entwickelt, löste später das proprietäre Kartenproblem durch Standard-MicroSD-Nutzung.<br><br><strong>Vermächtnis</strong><br><br>Die PlayStation Vita bleibt ein Paradoxon: das leistungsstärkste Handheld seiner Generation, aber ein kommerzieller Misserfolg durch falsche strategische Entscheidungen. Die Plattform hat eine engagierte Indie- und JRPG-Community aufgebaut, die 2026 weiterhin aktiv ist. Mit den Worten von Analysten: „Die PS Vita hat Sony nicht im Stich gelassen; Sony hat die PS Vita im Stich gelassen.”",
         "advantages": [
@@ -2980,11 +3457,21 @@
         ],
         "manufacturer": "Sony",
         "release": 2011,
+        "models": [
+            {
+                "name": "PS Vita (PCH-1000)",
+                "year": 2011
+            },
+            {
+                "name": "PS Vita Slim (PCH-2000)",
+                "year": 2013
+            }
+        ],
         "id": "ps-vita",
         "dimensions": {
             "models": [
                 {
-                    "label": "PCH-1000 (original OLED, 2011 Japan / 2012 NA)",
+                    "label": "PCH-1000 (Original-OLED, 2011 Japan / 2012 Nordamerika)",
                     "width_mm": 183.6,
                     "height_mm": 85.1,
                     "depth_mm": 18.6
@@ -3016,6 +3503,16 @@
         ],
         "manufacturer": "Nintendo",
         "release": 2012,
+        "models": [
+            {
+                "name": "Wii U Basic",
+                "year": 2012
+            },
+            {
+                "name": "Wii U Deluxe",
+                "year": 2012
+            }
+        ],
         "id": "nintendo-wii-u",
         "memory": {
             "capacity": "2 GB",
@@ -3028,7 +3525,7 @@
         "gpu": {
             "capabilities": "Nicht zutreffend",
             "architecture": "AMD GX2",
-            "units": "320 shaders",
+            "units": "320 Shader",
             "tflops": "0.35 TFLOPS",
             "frequency": "550 MHz"
         },
@@ -3084,7 +3581,7 @@
         "cpu": {
             "frequency": "1.6 GHz",
             "tdp": "~150W",
-            "architecture": "Semi-custom AMD Jaguar (APU)",
+            "architecture": "Halb-kundenspezifischer AMD Jaguar (APU)",
             "cores": "8C/8T",
             "proces_nm": "28 nm"
         },
@@ -3095,14 +3592,14 @@
             "other": "Orbis OS, Share Play, PS VR"
         },
         "output_video": {
-            "hdr": "PS4 Pro only",
+            "hdr": "Nur PS4 Pro",
             "resolution": "1080p",
             "refresh": "60 Hz",
             "upscaling": "Checkerboard (Pro)"
         },
         "image": "assets/images/consoles/ps4.webp",
         "gpu": {
-            "architecture": "Semi-custom AMD Radeon",
+            "architecture": "Halb-kundenspezifische AMD Radeon",
             "capabilities": "Rechnen",
             "frequency": "800 MHz",
             "units": "18 CUs",
@@ -3117,6 +3614,20 @@
         "generation": 8,
         "name": "PlayStation 4",
         "release": 2013,
+        "models": [
+            {
+                "name": "PS4",
+                "year": 2013
+            },
+            {
+                "name": "PS4 Slim",
+                "year": 2016
+            },
+            {
+                "name": "PS4 Pro",
+                "year": 2016
+            }
+        ],
         "id": "playstation-4",
         "storage": {
             "interface": "SATA II",
@@ -3174,12 +3685,30 @@
             "cores": "8C/8T"
         },
         "release": 2013,
+        "models": [
+            {
+                "name": "Xbox One",
+                "year": 2013
+            },
+            {
+                "name": "Xbox One S",
+                "year": 2016
+            },
+            {
+                "name": "Xbox One X",
+                "year": 2017
+            },
+            {
+                "name": "Xbox One S All-Digital",
+                "year": 2019
+            }
+        ],
         "id": "xbox-one",
         "technologies": {
             "ray_tracing": false,
             "other": "HDMI-Eingang, Kinect 2.0, 4K UHD Blu-ray (S/X)",
             "vrr": false,
-            "backwards_compatibility": "Original Xbox + Xbox 360 (select)"
+            "backwards_compatibility": "Original-Xbox + Xbox 360 (ausgewählte Titel)"
         },
         "output_video": {
             "refresh": "60 Hz",
@@ -3219,7 +3748,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Xbox One (Day One / launch, 2013)",
+                    "label": "Xbox One (Day One / Marktstart, 2013)",
                     "width_mm": 333,
                     "height_mm": 79,
                     "depth_mm": 274
@@ -3260,6 +3789,20 @@
         },
         "id": "nintendo-switch",
         "release": 2017,
+        "models": [
+            {
+                "name": "Switch",
+                "year": 2017
+            },
+            {
+                "name": "Switch Lite",
+                "year": 2019
+            },
+            {
+                "name": "Switch OLED",
+                "year": 2021
+            }
+        ],
         "name": "Nintendo Switch",
         "generation": 8,
         "memory": {
@@ -3271,7 +3814,7 @@
         "gpu": {
             "units": "256 CUDA",
             "tflops": "0.4 TFLOPS",
-            "frequency": "768 MHz (docked)",
+            "frequency": "768 MHz (angedockt)",
             "capabilities": "Nicht zutreffend",
             "architecture": "NVIDIA Maxwell"
         },
@@ -3279,7 +3822,7 @@
         "output_video": {
             "hdr": "N/A",
             "refresh": "60 Hz",
-            "resolution": "1080p via HDMI",
+            "resolution": "1080p über HDMI",
             "upscaling": "N/A"
         },
         "technologies": {
@@ -3304,7 +3847,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "HAC-001 (original, handheld mode, 2017)",
+                    "label": "HAC-001 (Original, Handheld-Modus, 2017)",
                     "width_mm": 239,
                     "height_mm": 102,
                     "depth_mm": 13.9
@@ -3327,7 +3870,7 @@
         "output_video": {
             "hdr": "HDR10",
             "upscaling": "PSSR (PS5 Pro), klassische Verfahren auf der PS5",
-            "resolution": "4K (targeting 60-120 FPS), 8K in select cases",
+            "resolution": "4K (Ziel: 60-120 FPS), 8K in ausgewählten Fällen",
             "refresh": "120 Hz"
         },
         "image": "assets/images/consoles/ps5.webp",
@@ -3335,7 +3878,7 @@
             "ray_tracing": true,
             "vrr": true,
             "other": "Tempest 3D AudioTech, DualSense haptische/adaptive Trigger, Wi-Fi 6/7",
-            "backwards_compatibility": "PS4 (over 99% of library)"
+            "backwards_compatibility": "PS4 (über 99% der Bibliothek)"
         },
         "disadvantages": [
             "Die PS5 Pro hat im Vergleich zum Standardmodell einen hohen Preis.",
@@ -3344,7 +3887,7 @@
             "Das PlayStation Portal benötigt eine stabile WLAN-Verbindung."
         ],
         "cpu": {
-            "frequency": "up to 3.5 GHz (variable)",
+            "frequency": "bis zu 3.5 GHz (variabel)",
             "architecture": "AMD Zen 2",
             "tdp": "~200W",
             "cores": "8C/16T",
@@ -3363,10 +3906,28 @@
             "capabilities": "Fortschrittliches Raytracing (2–3x schneller auf der Pro), PSSR",
             "frequency": "2.23 GHz",
             "tflops": "10.28 TFLOPS (PS5)",
-            "units": "36 CUs (PS5), +45% performance on PS5 Pro"
+            "units": "36 CUs (PS5), +45% Leistung auf der PS5 Pro"
         },
         "id": "playstation-5",
         "release": 2020,
+        "models": [
+            {
+                "name": "PS5",
+                "year": 2020
+            },
+            {
+                "name": "PS5 Digital Edition",
+                "year": 2020
+            },
+            {
+                "name": "PS5 Slim",
+                "year": 2023
+            },
+            {
+                "name": "PS5 Pro",
+                "year": 2024
+            }
+        ],
         "advantages": [
             "weitgehend kompatibel mit der PS4-Bibliothek",
             "SSD verkürzt die Ladezeiten deutlich.",
@@ -3377,13 +3938,13 @@
         "storage": {
             "speed": "5,5 GB/s (roh), 8-9 GB/s effektiv (Kompression)",
             "interface": "PCIe 4.0",
-            "type": "Custom NVMe SSD 825 GB/1 TB (PS5), 2 TB (PS5 Pro)"
+            "type": "Kundenspezifische NVMe-SSD 825 GB/1 TB (PS5), 2 TB (PS5 Pro)"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Ende der 2010er Jahre hatte PlayStation 4 die Generation mit 117+ Millionen Einheiten dominiert, war aber durch ihre langsame mechanische HDD, unzureichende Grafikleistung für natives 4K bei 60 fps und fehlenden Hardware-Ray-Tracing eingeschränkt. Xbox Series X hatte 12 TFLOPS gegenüber 1,84 TFLOPS der PS4 Pro angekündigt. Sony musste mit einer Konsole antworten, die Ladezeiten eliminieren würde — die von Spielern am häufigsten genannte Frustration — und authentische 4K-Grafikqualität bieten.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die PS5 wurde rund um eine angepasste PCIe 4.0-SSD mit 5,5 GB/s roh (8–9 GB/s effektiv mit Komprimierung) gebaut — 100-mal schneller als die HDD der PS4. AMD Zen 2-CPU mit 8 Kernen bei variablen 3,5 GHz und RDNA 2-GPU mit 36 CU bei 2,23 GHz, die 10,28 TFLOPS liefert, mit Hardware-Ray-Tracing und Variable Rate Shading. 16 GB GDDR6 bei 448 GB/s vervollständigten eine moderne Plattform. Tempest 3D Audio bietet räumlichen Klang ohne Spezialausrüstung. DualSense führte adaptive Trigger (variablen Widerstand) und granulares haptisches Feedback ein — eine vollständige Neuerfindung des Controllers im Vergleich zu DualShock 4.<br><br><strong>Markteinführung</strong><br><br>Die PS5 wurde am 12. November 2020 in Nordamerika zu 499 USD (mit Laufwerk) und 399 USD (Digital Edition) eingeführt. Die Nachfrage überstieg das Angebot in den ersten 18 Monaten aufgrund von Halbleitermangel massiv. Spider-Man: Miles Morales und Demon's Souls Remake waren die prägenden Launch-Titel. PS5 Slim (2023) reduzierte die Abmessungen, und PS5 Pro (2024) fügte +45% GPU-Leistung und 2–3x schnelleres Ray-Tracing hinzu.<br><br><strong>Marktauswirkungen</strong><br><br>Die PS5 überschritt bis 2024 50 Millionen verkaufte Einheiten. Sony-Exklusivtitel — Returnal, Ratchet & Clank: Rift Apart, Horizon Forbidden West, God of War: Ragnarok, Spider-Man 2 — nutzten SSD und DualSense für zuvor unmögliche Erlebnisse. Abwärtskompatibilität mit über 99% der PS4-Bibliothek sicherte einen reibungslosen Übergang.<br><br><strong>Vermächtnis</strong><br><br>Die PS5 hat gezeigt, dass eine schnelle SSD genauso transformativ sein kann wie ein generationeller Sprung in roher Leistung. DualSense hat das Controller-Feedback neu definiert und das zukünftige Controller-Design beeinflusst. Tempest 3D Audio und Hardware-Ray-Tracing haben neue Immersionsstandards etabliert. PlayStation 6 wird für 2027–2028 erwartet, und die PS5 hat 2026 einen soliden Nutzungs- und kommerziellen Unterstützungszyklus.",
         "dimensions": {
             "models": [
                 {
-                    "label": "Original disc edition (CFI-1000, vertical orientation, 2020)",
+                    "label": "Original-Disc-Edition (CFI-1000, vertikale Ausrichtung, 2020)",
                     "width_mm": 104,
                     "height_mm": 390,
                     "depth_mm": 260
@@ -3406,6 +3967,12 @@
     {
         "id": "xbox-series-x",
         "release": 2020,
+        "models": [
+            {
+                "name": "Xbox Series X",
+                "year": 2020
+            }
+        ],
         "manufacturer": "Microsoft",
         "advantages": [
             "12 TFLOPS – die leistungsstärkste Leistung",
@@ -3468,6 +4035,16 @@
     },
     {
         "release": 2020,
+        "models": [
+            {
+                "name": "Xbox Series S",
+                "year": 2020
+            },
+            {
+                "name": "Xbox Series S 1TB",
+                "year": 2023
+            }
+        ],
         "id": "xbox-series-s",
         "storage": {
             "type": "NVMe SSD",
@@ -3538,6 +4115,12 @@
             "frequency": "N/A"
         },
         "release": 2025,
+        "models": [
+            {
+                "name": "Nintendo Switch 2",
+                "year": 2025
+            }
+        ],
         "disadvantages": [
             "Hoher Preis (449,99 $)",
             "Teure Premium-Spiele (bis zu 80 US-Dollar)",
@@ -3550,13 +4133,13 @@
             "other": "Magnetische Joy-Con, GameChat (Sprach-/Video-/Bildschirmfreigabe), Dateidekomprimierungs-Engine, Wi-Fi 6, Bluetooth 5.2",
             "vrr": true,
             "ray_tracing": true,
-            "backwards_compatibility": "Nintendo Switch Gen 1"
+            "backwards_compatibility": "Nintendo Switch (1. Generation)"
         },
         "image": "assets/images/consoles/nintendo-switch-2.webp",
         "output_video": {
             "hdr": "HDR10",
             "upscaling": "DLSS",
-            "resolution": "4K @ 60 fps (Docked via DLSS) / 1080p (Handheld)",
+            "resolution": "4K bei 60 fps (angedockt per DLSS) / 1080p (Handheld)",
             "refresh": "120 Hz"
         },
         "history": "<strong>Historischer Kontext</strong><br><br>Mitte der 2020er Jahre hatte Nintendo Switch — 2017 eingeführt — über 155 Millionen verkaufte Einheiten angehäuft und war zur meistverkauften Nintendo-Konsole der Geschichte geworden. Der Tegra X1-Prozessor, 2017 leistungsstark, war im Vergleich zu modernen PC-Handhelds und PS5/Xbox Series sichtlich veraltet. Wichtige Titel wie Hogwarts Legacy und viele andere waren aus technischen Gründen nicht auf die Switch portiert worden. Nintendo musste einen generationellen Sprung machen, der die hybride Philosophie, Abwärtskompatibilität bewahren und die Plattform für eine neue Kategorie von Titeln öffnen würde.<br><br><strong>Entwicklung der Konsole</strong><br><br>Die Nintendo Switch 2 (interner Code „Ounce“) wurde rund um den NVIDIA Tegra T239 (Drake)-Prozessor mit Ampere-Architektur konzipiert — ein massiver Sprung gegenüber Tegra X1. Der Octa-Core-ARM Cortex-A78C-Prozessor, 1.536 CUDA-Kerne mit Ray Tracing- und DLSS-Unterstützung, 12 GB LPDDR5X-RAM und 256 GB UFS 3.1-Speicher bildeten den technischen Kern. Der 7,9-Zoll-LCD-Bildschirm mit 120-Hz-Bildwiederholrate und HDR10-Unterstützung bot ein deutlich überlegenes visuelles Erlebnis. Eine dedizierte Hardware-Dekompressionsmaschine (FDE) verarbeitete komprimierte Dateien und reduzierte Ladezeiten. Joy-Con 2 verwendete starke Magnete statt des Schienensystems — beim Verbinden ein charakteristisches Schnappgeräusch erzeugend — und eine C-Taste für schnellen GameChat-Zugang.<br><br><strong>Markteinführung</strong><br><br>Die Nintendo Switch 2 wurde am 5. Juni 2025 weltweit zu 449,99 USD eingeführt, mit Premium-Spielen die 80 USD erreichten. Mario Kart World als Launch-Titel verkaufte sich in den ersten Monaten über 14 Millionen Mal. Die Konsole erreichte bis Ende 2025 17,37 Millionen verkaufte Einheiten — der schnellste Debüt in der Geschichte Nintendos. GameChat (Sprache, Video und Bildschirmfreigabe) war die Service-Innovation, die auf den während der Pandemiezeit identifizierten Bedarf an sozialer Kommunikation reagierte.<br><br><strong>Marktauswirkungen</strong><br><br>Die Nintendo Switch 2 hat gezeigt, dass der Markt das Switch-Modell zu einem höheren Preis, mit Premium-Spielen und deutlich verbesserter Hardware akzeptiert. DLSS ermöglicht 4K bei 60 fps im Dock-Modus — ein auf Switch 1 unmögliches Erlebnis. Abwärtskompatibilität mit den meisten Switch 1-Spielen — mit grafischen Updates für wichtige Titel — sicherte einen reibungslosen Übergang. Nintendo Classics brachte GameCube-Spiele über Nintendo Switch Online auf die Plattform.<br><br><strong>Vermächtnis</strong><br><br>Die Nintendo Switch 2 validiert Hybridität als zentrale und dauerhafte Richtung für Nintendo — kein temporäres Experiment, sondern eine Markenidentität. Magnetische Joy-Con, GameChat und DLSS stellen Entwicklungen dar, die das Produkt technologisch relevant halten, ohne grundlegende Prinzipien aufzugeben: Zugänglichkeit, Portabilität und lokaler Multiplayer. Nintendo Switch 2 tritt 2026 mit einem soliden kommerziellen Zyklus und einer sich schnell erweiternden Bibliothek ein.",
@@ -3571,7 +4154,7 @@
             "capabilities": "Ray Tracing, DLSS, VRR",
             "frequency": "N/A",
             "tflops": "N/A",
-            "units": "1.536 CUDA cores"
+            "units": "1.536 CUDA-Kerne"
         },
         "manufacturer": "Nintendo",
         "advantages": [
@@ -3584,7 +4167,7 @@
         ],
         "generation": 9,
         "memory": {
-            "bandwidth": "102 GB/s (docked), 68 GB/s (mobile)",
+            "bandwidth": "102 GB/s (angedockt), 68 GB/s (mobil)",
             "bus": "N/A",
             "type": "LPDDR5X",
             "capacity": "12 GB"

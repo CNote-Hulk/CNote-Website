@@ -8,6 +8,7 @@
             "cores": "N/A"
         },
         "release": 1972,
+        "models": [],
         "id": "magnavox-odyssey",
         "advantages": [
             "Prima consolă de jocuri video de acasă din lume",
@@ -92,6 +93,7 @@
         "history": "<strong>Context Istoric</strong><br><br>În mijlocul anilor 1970, singura consolă de jocuri disponibilă pentru uz casnic era Magnavox Odyssey, cu vânzări modeste și o piață încă nedefinită. Jocul de arcade Pong al Atari devenise un fenomen comercial: instalat în 1972, primul prototip de arcade genera venituri zilnice de 35–40 USD și își bloca mecanismul de acceptare a monedelor din cauza suprasolicitării. Peste 35.000 de unități de arcade fuseseră vândute, dar nu existase niciun efort serios de a aduce experiența în casele oamenilor.<br><br><strong>Dezvoltarea Consolei</strong><br><br>În 1974, inginerul Atari Harold Lee a propus crearea unei versiuni de acasă a PONG care să se conecteze direct la televizoarele casnice, un proiect cu numele de cod Darlene. Inovația centrală a fost utilizarea unui cip LSI (Large-Scale Integration), cel mai avansat cip dintr-un produs de consum la acea vreme. Designul oferea scor digital pe ecran și sunet real — funcții considerate anterior imposibil de atins pentru produse casnice. Cipul era mult mai greu de inginerie inversă decât versiunile de arcade, oferind Atari protecție naturală împotriva competiției.<br><br><strong>Lansare</strong><br><br>Atari a descoperit că retailerii tradiționali considerau prețul prohibitiv, ceea ce a condus la un parteneriat strategic cu Sears, principalul retailer american. Sears a vândut Home Pong sub propriul brand — Sears Tele-Games — și a plasat o comandă inițială de 150.000 de unități pentru sezonul de Crăciun 1975. Comanda a fost onorată integral, făcând din Home Pong cel mai bine vândut produs Sears din acel an. Succesul a validat viabilitatea pieței de jocuri video de acasă.<br><br><strong>Impact pe Piață</strong><br><br>Succesul comercial a atras imediat atenția juridică. În aprilie 1974, Magnavox a dat în judecată Atari, susținând că jocul încălca brevetele Sanders Associates. Registrul de vizitatori care documenta prezența lui Bushnell la demonstrația Odyssey din mai 1972 a servit drept dovadă decisivă. În iunie 1976, Atari a plătit 1,5 milioane USD în opt rate. Succesul Home Pong a generat și o vastă piață de imitații — pe care Bushnell le numea „jacali”: Nintendo, Coleco și Taito și-au lansat propriile versiuni de tenis electronic. Atari a continuat să lanseze multiple variante: PONG Original, PONG Doubles, Super PONG cu patru variante și Ultra PONG cu șaisprezece jocuri.<br><br><strong>Moștenire</strong><br><br>Home Pong a demonstrat că jocurile video de acasă pot constitui o piață viabilă și profitabilă, stabilind modelul de distribuție prin marii retaileri. Astăzi, PONG deține un loc permanent în colecția Smithsonian Institution din Washington D.C. și a fost inclus în World Video Game Hall of Fame în 2015. Relevanța sa continuă a fost demonstrată prin lansări moderne — Pong World pe iOS în 2012 și Pong Quest în 2020 — dovadă că designul original rămâne fundamental în ADN-ul industriei jocurilor video.",
         "id": "atari-home-pong",
         "release": 1975,
+        "models": [],
         "cpu": {
             "frequency": "N/A",
             "architecture": "Circuite integrate LSI",
@@ -128,6 +130,32 @@
     },
     {
         "release": 1976,
+        "models": [
+            {
+                "name": "Telstar",
+                "year": 1976
+            },
+            {
+                "name": "Telstar Regent",
+                "year": 1977
+            },
+            {
+                "name": "Telstar Alpha",
+                "year": 1977
+            },
+            {
+                "name": "Telstar Ranger",
+                "year": 1977
+            },
+            {
+                "name": "Telstar Colormatic",
+                "year": 1978
+            },
+            {
+                "name": "Telstar Arcade",
+                "year": 1977
+            }
+        ],
         "cpu": {
             "tdp": "~5W",
             "cores": "Un singur cip integrat",
@@ -197,6 +225,28 @@
     {
         "id": "atari-2600",
         "release": 1977,
+        "models": [
+            {
+                "name": "Heavy Sixer",
+                "year": 1977
+            },
+            {
+                "name": "Light Sixer",
+                "year": 1978
+            },
+            {
+                "name": "4-Switch",
+                "year": 1980
+            },
+            {
+                "name": "2-Switch",
+                "year": 1982
+            },
+            {
+                "name": "2600 Jr.",
+                "year": 1986
+            }
+        ],
         "cpu": {
             "frequency": "1.19 MHz",
             "architecture": "MOS 6507",
@@ -278,6 +328,20 @@
             "frequency": "5.37 MHz"
         },
         "release": 1978,
+        "models": [
+            {
+                "name": "Odyssey²",
+                "year": 1978
+            },
+            {
+                "name": "Videopac G7000",
+                "year": 1978
+            },
+            {
+                "name": "Videopac G7400",
+                "year": 1983
+            }
+        ],
         "disadvantages": [
             "Doar 128 octeți de RAM externă, extrem de limitată",
             "Grafică folosind caractere BIOS predefinite",
@@ -389,6 +453,20 @@
             "type": "RAM"
         },
         "release": 1979,
+        "models": [
+            {
+                "name": "Intellivision",
+                "year": 1979
+            },
+            {
+                "name": "Intellivision II",
+                "year": 1982
+            },
+            {
+                "name": "INTV System III",
+                "year": 1985
+            }
+        ],
         "cpu": {
             "proces_nm": "N/A",
             "architecture": "General Instrument CP1610",
@@ -442,6 +520,7 @@
             "architecture": "Intel 8021 / TI TMS1100 (on cartridge)"
         },
         "release": 1979,
+        "models": [],
         "memory": {
             "capacity": "64 de octeți",
             "type": "RAM",
@@ -500,6 +579,16 @@
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 1980, Atari 2600 domina piața consolelor de acasă, dar era din ce în ce mai evident că hardware-ul său, lansat în 1977, nu putea concura cu noile titluri de arcade ale epocii. ColecoVision apăruse în 1982 și demonstrase că publicul dorea conversii arcade mai fidele. Atari avea nevoie urgentă de un succesor pentru a răspunde concurenților Intellivision și ColecoVision, fără a-și abandona baza de utilizatori.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Atari 5200 SuperSystem a fost proiectat pe baza arhitecturii calculatoarelor Atari pe 8 biți (400/800), ceea ce a accelerat dezvoltarea, dar a crescut și costurile. Procesorul MOS 6502C, 16 KB de RAM și chipset-urile video ANTIC/GTIA ofereau rezoluții de până la 320×192 și suport pentru palete de 128 sau 256 de culori — o îmbunătățire vizibilă față de 2600. Joystick-ul analogic de 360 de grade era inovator conceptual, dar mecanismul defectuos de auto-centrare — un burduf de cauciuc în loc de arcuri metalice — făcea controlul imprecis și nesigur, transformând controlerul în principala slăbiciune a sistemului.<br><br><strong>Lansare</strong><br><br>Atari 5200 a fost lansat în octombrie 1982 la prețul de 269 USD — mai scump decât ColecoVision și semnificativ mai scump decât 2600. Titlul inclus în pachet, Super Breakout, nu a reușit să demonstreze puterea grafică a sistemului, spre deosebire de Donkey Kong inclus cu ColecoVision. Lansarea a fost lentă și inițial limitată doar la marii retaileri, extinzându-se la nivel național abia în ianuarie 1983. Consola era inițial incompatibilă cu vasta bibliotecă de jocuri 2600 — o decizie strategică discutabilă.<br><br><strong>Impact pe Piață</strong><br><br>Când criza nord-americană a jocurilor video din 1983 a lovit industria, Atari 5200 era deja vulnerabil. Mulți producători terți și-au retras suportul, biblioteca a rămas limitată față de 2600, iar calculatorul Atari 400 — mai ieftin și cu aceleași capacități plus o tastatură — a subminat intern poziția consolei. Circuitele interne flexibile ale controlerelor erau susceptibile la defecțiuni, făcând din găsirea unui controler funcțional o provocare chiar și pentru colecționarii de astăzi. Atari a anunțat oficial întreruperea producției pe 21 mai 1984, după doar 19 luni pe piață.<br><br><strong>Moștenire</strong><br><br>Atari 5200 rămâne în istoria industriei ca un studiu de caz despre hardware puternic subminat de ergonomie slabă și o strategie de lansare defectuoasă. Un adaptor ulterior a adăugat compatibilitate cu jocurile Atari 2600 — dovadă că decizia inițială de incompatibilitate fusese o eroare. Comunitatea homebrew și colecționarii moderni au găsit soluții creative prin adaptoare de controlere și multi-cartușe precum Multicard Ultimate SD, menținând sistemul activ pentru noi generații de entuziaști.",
         "id": "atari-5200",
         "release": 1982,
+        "models": [
+            {
+                "name": "4-Port",
+                "year": 1982
+            },
+            {
+                "name": "2-Port",
+                "year": 1983
+            }
+        ],
         "cpu": {
             "tdp": "~10W",
             "cores": "1C",
@@ -569,6 +658,7 @@
             "architecture": "Zilog Z80"
         },
         "release": 1982,
+        "models": [],
         "disadvantages": [
             "Controler ergonomic slab",
             "Eșec de fiabilitate al computerului Adam",
@@ -643,6 +733,7 @@
             "type": "RAM"
         },
         "release": 1982,
+        "models": [],
         "cpu": {
             "cores": "1C",
             "tdp": "~20W",
@@ -716,6 +807,16 @@
             "tdp": "~5W"
         },
         "release": 1983,
+        "models": [
+            {
+                "name": "HVC-001",
+                "year": 1983
+            },
+            {
+                "name": "AV Famicom",
+                "year": 1993
+            }
+        ],
         "dimensions": {
             "width_mm": 150,
             "height_mm": 60,
@@ -772,6 +873,20 @@
             "Nu există suport hardware pentru derularea în fundal"
         ],
         "release": 1983,
+        "models": [
+            {
+                "name": "SG-1000",
+                "year": 1983
+            },
+            {
+                "name": "SG-1000 II",
+                "year": 1984
+            },
+            {
+                "name": "Mark III",
+                "year": 1985
+            }
+        ],
         "cpu": {
             "frequency": "3.58 MHz",
             "proces_nm": "N/A",
@@ -818,6 +933,16 @@
         "history": "<strong>Context Istoric</strong><br><br>Criza nord-americană a jocurilor video din 1983 devastase piața nord-americană: stocuri masive de jocuri nevândute, retaileri reticenți și o industrie care își pierduse credibilitatea în fața consumatorilor. În Europa, consolele nu câștigaseră niciodată o prezență solidă. Atari, liderul incontestabil al generației anterioare, se prăbușise comercial. Nintendo, care dominase piața japoneză cu Famicom din 1983, vedea o oportunitate majoră pe această piață dezorientată — dar trebuia să abordeze Occidentul cu o strategie radical diferită.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Pentru piața americană, Nintendo a reproiectat Famicom atât vizual, cât și strategic. Designul ZIF cu încărcare frontală și estetica de electronice de consum urmăreau să distanțeze produsul de percepția negativă a „jocurilor video”. Cipul 10NES a fost adăugat ca sistem de protecție împotriva jocurilor neautorizate. Controlerul cu D-pad, Zapper și R.O.B. (Robotic Operating Buddy) completau pachetul cu accesorii distinctive. Nintendo a impus un cadru strict de licențiere pentru dezvoltatorii terți, cu reguli clare de aprobare și limite anuale de publicare — o lecție directă din haosul care dusese la criza nord-americană a jocurilor video din 1983.<br><br><strong>Lansare</strong><br><br>NES a fost lansat inițial în New York în 1985, urmat de lansarea națională în SUA în 1986, expansiunea în Europa și Australia în 1987 și alte regiuni ulterior. Această secvențiere atentă pe faze a consolidat treptat încrederea comercială în platformă. Conectorul de 72 de pini și interacțiunea cu cipul 10NES au contribuit la binecunoscuta problemă a luminii roșii intermitente, dar nu au împiedicat succesul masiv al consolei.<br><br><strong>Impact pe Piață</strong><br><br>NES a relansat practic piața nord-americană a jocurilor video după criza din 1983. Cu peste 61 de milioane de unități vândute la nivel global, consola a dominat prin jocuri și distribuție, chiar dacă Sega Master System oferea hardware superior. Francizele create pe NES — Super Mario Bros., The Legend of Zelda, Metroid, Mega Man — definesc industria și astăzi. Sega Master System a câștigat piețe regionale importante (Europa, Brazilia), dar nu a putut contesta dominanța globală a NES.<br><br><strong>Moștenire</strong><br><br>NES a normalizat ideea de standarde de calitate pentru software și a stabilit un model de afaceri — licențiere strictă pentru terți, control editorial, branding de platformă — care a influențat toate generațiile ulterioare de console. Platforma a marcat momentul în care piața consolelor a intrat într-o etapă matură și previzibilă. Moștenirea continuă prin emulare oficială, hardware retro modern și o comunitate homebrew activă.",
         "id": "nes",
         "release": 1985,
+        "models": [
+            {
+                "name": "NES (Front Loader)",
+                "year": 1985
+            },
+            {
+                "name": "NES-101 (Top Loader)",
+                "year": 1993
+            }
+        ],
         "cpu": {
             "architecture": "Ricoh 2A03 / 2A07 (bazat pe MOS 6502)",
             "proces_nm": "2.0 µm",
@@ -853,6 +978,16 @@
     },
     {
         "release": 1985,
+        "models": [
+            {
+                "name": "Master System",
+                "year": 1986
+            },
+            {
+                "name": "Master System II",
+                "year": 1990
+            }
+        ],
         "cpu": {
             "tdp": "~5W",
             "cores": "1C",
@@ -943,6 +1078,12 @@
             "cores": "1C"
         },
         "release": 1986,
+        "models": [
+            {
+                "name": "7800",
+                "year": 1986
+            }
+        ],
         "id": "atari-7800",
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 1980, Atari 2600 îmbătrânea vizibil față de noile console ale epocii. ColecoVision demonstrase că publicul cerea conversii arcade mai fidele, iar NES-ul Nintendo se pregătea să intre pe piața americană. Atari, după criza nord-americană a jocurilor video din 1983, avea nevoie urgentă de un succesor puternic al lui 2600 care să rivalizeze direct cu noii concurenți.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Atari 7800 ProSystem a fost dezvoltat de General Computer Corporation sub coordonarea lui Steve Golson, cu obiectivul de a depăși rapid limitările modelelor 2600 și 5200. Platforma era cunoscută intern inițial ca Atari 3600. Cipul MARIA la 7,16 MHz putea gestiona până la 100 de sprite-uri și folosea o paletă de 256 de culori, cu 25 afișabile pe o singură scanline. Un punct major de diferențiere: compatibilitatea inversă nativă cu aproape toate cartușele Atari 2600. Sunetul a rămas bazat pe TIA din motive de cost și compatibilitate, cu opțiunea de a adăuga cipul POKEY direct în cartușe pentru titlurile care necesitau sunet mai avansat.<br><br><strong>Lansare</strong><br><br>Deși consola fusese anunțată în 1984, schimbarea proprietarului între Warner și Atari Corporation a blocat lansarea efectivă timp de aproape doi ani, ținând unitățile deja produse în depozit. Când sistemul a ajuns pe piață la scară largă în 1986, NES câștigase deja poziții solide în retail. Prețul de lansare de 140 USD era competitiv, iar compatibilitatea cu jocurile 2600 reprezenta un argument important, dar marketingul modest a limitat expunerea produsului.<br><br><strong>Impact pe Piață</strong><br><br>Atari 7800 nu a reușit să recupereze terenul pierdut în fața NES și Master System, chiar dacă era un produs profitabil pentru companie datorită costurilor de producție scăzute. Suportul terților a fost limitat de acordurile de exclusivitate Nintendo care restricționau studiourile să publice simultan pe platforme concurente. Retragerea oficială a venit la începutul anului 1992, după aproximativ 6 ani de prezență pe piață.<br><br><strong>Moștenire</strong><br><br>Atari 7800 a validat conceptul de compatibilitate inversă ca argument strategic real — o premieră importantă pentru industrie. Consola a demonstrat că o platformă poate oferi valoare prin accesul la o bibliotecă mai veche, nu doar prin jocuri noi. Mecanismul de semnătură digitală pentru cartușe, care limita software-ul neautorizat, a anticipat sistemele de protecție ale generațiilor ulterioare. În ecosistemul retro actual, interesul persistent față de 7800 confirmă că designul său tehnic a avut valoare dincolo de performanța comercială inițială.",
         "output_video": {
@@ -1036,6 +1177,24 @@
             "tdp": "~5W"
         },
         "release": 1987,
+        "models": [
+            {
+                "name": "PC Engine",
+                "year": 1987
+            },
+            {
+                "name": "PC Engine Duo",
+                "year": 1991
+            },
+            {
+                "name": "PC Engine LT",
+                "year": 1991
+            },
+            {
+                "name": "PC Engine Duo-R",
+                "year": 1994
+            }
+        ],
         "dimensions": {
             "models": [
                 {
@@ -1095,6 +1254,20 @@
             "frequency": "7.6-7.67 MHz (68000); 3.55-3.58 MHz (Z80)"
         },
         "release": 1988,
+        "models": [
+            {
+                "name": "Genesis / Mega Drive",
+                "year": 1989
+            },
+            {
+                "name": "Genesis 2 / Mega Drive 2",
+                "year": 1993
+            },
+            {
+                "name": "Genesis 3",
+                "year": 1998
+            }
+        ],
         "memory": {
             "capacity": "64 KB RAM + 64 KB VRAM + 8 KB RAM audio",
             "type": "RAM",
@@ -1164,6 +1337,20 @@
             "frequency": "4.19 MHz"
         },
         "release": 1989,
+        "models": [
+            {
+                "name": "Game Boy",
+                "year": 1989
+            },
+            {
+                "name": "Game Boy Pocket",
+                "year": 1996
+            },
+            {
+                "name": "Game Boy Light",
+                "year": 1998
+            }
+        ],
         "history": "<strong>Context Istoric</strong><br><br>La sfârșitul anilor 1980, piața dispozitivelor portabile de gaming era dominată de dispozitive cu un singur joc. Atari Lynx (1989) și Sega Game Gear (1990) urmau să ofere ecrane color cu iluminare din spate — dar cu costuri energetice ridicate. Nintendo observase că publicul portabil nu cerea neapărat putere grafică maximă, ci durată de viață a bateriei, durabilitate și jocuri accesibile. Gunpei Yokoi și echipa R&D1 au pornit de la premisa că un dispozitiv mai simplu, mai ieftin și mai durabil putea câștiga piața împotriva alternativelor tehnic superioare.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Game Boy a fost proiectat în jurul filozofiei „putere deliberat redusă”: procesorul Sharp LR35902 la 4,19 MHz, 8 KB RAM și 8 KB VRAM, cu un ecran LCD de 160×144 pixeli care afișa doar tonuri verde-gri. Această alegere reducea consumul de energie, permițând o durată de viață a bateriei de 15–30 de ore cu patru baterii AA. Carcasa robustă din plastic rezista la căderi și șocuri. Link Cable permitea conexiuni multiplayer între două console. Bundle-ul cu Tetris în majoritatea regiunilor a fost alegerea strategică decisivă: un joc simplu, dar hipnotic, accesibil oricui.<br><br><strong>Lansare</strong><br><br>Game Boy a fost lansat în aprilie 1989 în Japonia și în iulie 1989 în America de Nord, la prețul de 89,99 USD incluzând Tetris. Față de Atari Lynx (179,99 USD cu 4–5 ore de autonomie) și viitorul Sega Game Gear (150 USD cu 3–5 ore de autonomie), propunerea Nintendo era clar mai accesibilă și mai practică. Tetris a vândut 30–35 de milioane de exemplare pe Game Boy — prima dată când un joc portabil a depășit barierele demografice ale gaming-ului tradițional, atrăgând părinți, bunici și profesioniști.<br><br><strong>Impact pe Piață</strong><br><br>Game Boy a vândut peste 118 milioane de unități cumulate împreună cu Game Boy Color — cel mai bine vândut dispozitiv portabil al epocii. Biblioteca de peste 1.000 de jocuri includea titluri definitorii: The Legend of Zelda: Link's Awakening, Pokémon Roșu/Albastru, Super Mario Land, Tetris. Game Boy Pocket (1996) a adus un ecran cu contrast îmbunătățit, iar Game Boy Color (1998) a introdus culoarea cu compatibilitate inversă completă — o decizie rară în industrie.<br><br><strong>Moștenire</strong><br><br>Game Boy a demonstrat că în designul portabil, durata de viață a bateriei și durabilitatea sunt mai valoroase decât performanța grafică. Această lecție a influențat toate dispozitivele portabile ulterioare. Game Boy Advance (2001) a continuat linia cu un salt la 32 de biți menținând compatibilitatea inversă. Nintendo DS (2004) a moștenit filozofia accesibilității. Conceptul de „putere deliberat redusă pentru funcționalitate maximă” rămâne relevant în designul modern al dispozitivelor portabile.",
         "gpu": {
             "architecture": "LCD personalizat",
@@ -1214,6 +1401,16 @@
             "frequency": "4 MHz (medie 3,6 MHz)"
         },
         "release": 1989,
+        "models": [
+            {
+                "name": "Lynx I",
+                "year": 1989
+            },
+            {
+                "name": "Lynx II",
+                "year": 1991
+            }
+        ],
         "disadvantages": [
             "Prețul de lansare a fost foarte mare",
             "Șase baterii AA au durat aproximativ 4-5 ore",
@@ -1302,6 +1499,7 @@
             "Bibliotecă mai mică decât GB"
         ],
         "release": 1990,
+        "models": [],
         "cpu": {
             "architecture": "Zilog Z80",
             "proces_nm": "N/A",
@@ -1376,6 +1574,16 @@
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 1990, consolele de acasă — inclusiv Super Nintendo și Sega Genesis — ofereau experiențe de gaming semnificativ inferioare față de cele mai bune titluri arcade ale epocii. Portările arcade implicau compromisuri grafice și de gameplay inevitabile. SNK, un producător de arcade cu titluri de succes precum Fatal Fury și Art of Fighting, a decis să elimine acest decalaj creând un sistem unic: hardware identic atât în cabina arcade (MVS), cât și în consola de acasă (AES).<br><br><strong>Dezvoltarea Consolei</strong><br><br>Neo Geo a fost proiectat în două formate complementare: MVS pentru operatorii comerciali și AES pentru utilizatorii de acasă, ambele folosind exact același hardware. Configurația tehnică combina un Motorola 68000 la 12 MHz cu un Zilog Z80 la 4 MHz pentru sunet. Sistemul opera la 320×224 cu o paletă de 65.536 de culori, afișând până la 3.840 simultan, plus până la 380 de sprite-uri și scalare în timp real. Cartușele atingeau inițial 330 Mb și ulterior peste 700 Mb — dimensiuni de neimaginat pentru alte console ale epocii. Neo Geo a fost comercializat ca „24-bit”, reflectând magistrala de date grafice.<br><br><strong>Lansare</strong><br><br>Neo Geo AES a fost lansat în Japonia în 1990, conceput inițial pentru închiriere din cauza costurilor ridicate de producție. Cererea de piață l-a transformat rapid într-o consolă premium. Lansarea în SUA la 649,99 USD, alături de jocuri la 200–300 USD, a definit clar poziționarea de lux a platformei. Succesul MVS în arcade-uri a susținut ecosistemul pe termen lung și a justificat investițiile continue în dezvoltare.<br><br><strong>Impact pe Piață</strong><br><br>Neo Geo oferea ceea ce nicio altă consolă de acasă nu putea: paritate autentică arcade-to-home. Seriile King of Fighters, Samurai Shodown, Fatal Fury și Metal Slug au definit genul fighting și acțiunea 2D de înaltă calitate timp de un deceniu. MVS a primit suport oficial până în 2004. Neo Geo CD a încercat să reducă costurile software prin CD-ROM, dar unitatea cu viteză unică producea timpi de încărcare excesivi. Hyper Neo Geo 64 nu a reușit să realizeze tranziția planificată la 3D.<br><br><strong>Moștenire</strong><br><br>Neo Geo AES rămâne simbolul consolei premium fără compromisuri. A demonstrat că un public specializat va plăti semnificativ mai mult pentru autenticitatea arcade. Piața de colecționari pentru Neo Geo a crescut constant, cu cartușe rare atingând sume considerabile. Brandul a continuat prin Neo Geo Mini și Arcade Stick Pro, iar seriile SNK — Metal Slug, King of Fighters — continuă să fie lansate pe platformele moderne.",
         "id": "neo-geo-aes",
         "release": 1990,
+        "models": [
+            {
+                "name": "NEO·GEO AES",
+                "year": 1990
+            },
+            {
+                "name": "NEO·GEO Gold",
+                "year": 1994
+            }
+        ],
         "cpu": {
             "frequency": "12 MHz (68000); 4 MHz (Z80)",
             "architecture": "Motorola 68000 (16/32-bit) + Zilog Z80",
@@ -1458,6 +1666,20 @@
             "capacity": "128 KB RAM, 64 KB VRAM, 64 KB RAM audio"
         },
         "release": 1990,
+        "models": [
+            {
+                "name": "SNES",
+                "year": 1990
+            },
+            {
+                "name": "Super Famicom Jr.",
+                "year": 1996
+            },
+            {
+                "name": "SNES Jr.",
+                "year": 1997
+            }
+        ],
         "cpu": {
             "tdp": "~10W",
             "cores": "1C",
@@ -1487,6 +1709,24 @@
     {
         "id": "philips-cd-i",
         "release": 1991,
+        "models": [
+            {
+                "name": "CDi 210",
+                "year": 1991
+            },
+            {
+                "name": "CDi 450",
+                "year": 1994
+            },
+            {
+                "name": "CDi 550",
+                "year": 1991
+            },
+            {
+                "name": "CDi 605",
+                "year": 1991
+            }
+        ],
         "cpu": {
             "frequency": "15.5 MHz",
             "proces_nm": "N/A",
@@ -1598,6 +1838,24 @@
         ],
         "id": "3do",
         "release": 1993,
+        "models": [
+            {
+                "name": "Panasonic FZ-1",
+                "year": 1993
+            },
+            {
+                "name": "Panasonic FZ-10",
+                "year": 1994
+            },
+            {
+                "name": "GoldStar 3DO",
+                "year": 1994
+            },
+            {
+                "name": "Sanyo TRY 3DO",
+                "year": 1993
+            }
+        ],
         "cpu": {
             "cores": "1C",
             "tdp": "~20W",
@@ -1615,6 +1873,16 @@
     {
         "id": "atari-jaguar",
         "release": 1993,
+        "models": [
+            {
+                "name": "Jaguar",
+                "year": 1993
+            },
+            {
+                "name": "Jaguar CD",
+                "year": 1995
+            }
+        ],
         "cpu": {
             "tdp": "~15W",
             "cores": "1 nucleu + 2 RISC",
@@ -1698,6 +1966,16 @@
         ],
         "id": "playstation-1",
         "release": 1994,
+        "models": [
+            {
+                "name": "PS1 (SCPH-1000)",
+                "year": 1994
+            },
+            {
+                "name": "PSone",
+                "year": 2000
+            }
+        ],
         "cpu": {
             "architecture": "R3000A RISC pe 32 de biți",
             "proces_nm": "0.8 µm",
@@ -1783,6 +2061,16 @@
             "cores": "2C"
         },
         "release": 1994,
+        "models": [
+            {
+                "name": "Saturn (oval)",
+                "year": 1994
+            },
+            {
+                "name": "Saturn 2 (round)",
+                "year": 1995
+            }
+        ],
         "history": "<strong>Context Istoric</strong><br><br>La începutul anilor 1990, Sega domina piața consolelor de 16 biți cu Genesis, dar era sub presiunea imediată a tranziției la o nouă generație. Sony pregătea PlayStation, iar industria arcade evolua rapid spre grafică 3D — Virtua Fighter (1993) demonstrase că publicul cerea experiențe tridimensionale autentice. Sega trebuia să răspundă cu o consolă capabilă să reproducă acasă titlurile arcade 3D din propria lineup.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Saturn a început dezvoltarea în 1992 sub coordonarea lui Hideki Sato. Proiectul s-a concentrat inițial pe un procesor Hitachi SH-1, dar arhitectura a fost extinsă prin adăugarea unui al doilea VDP pentru performanțe 2D îmbunătățite. Decizia de a folosi două procesoare RISC Hitachi SH-2 pe 32 de biți la 28,6 MHz a adăugat o complexitate semnificativă. Configurația finală includea opt procesoare distribuite pe patru subsisteme: CPU, Video, Audio și CD-ROM — o arhitectură dificil de programat, dar puternică pentru 2D. Utilizarea patrulaterelor în loc de triunghiuri ca primitive grafice de bază a creat dificultăți pentru portările de pe alte platforme.<br><br><strong>Lansare</strong><br><br>Sega of America a organizat o lansare surpriză la E3 1995, anunțând disponibilitate imediată la 399 USD — cu patru luni înaintea programului planificat. Sony a răspuns imediat: 299 USD pentru PlayStation. Decizia Sega a înstrăinat retailerii neincluși în lansarea limitată și a lăsat dezvoltatorii terți fără jocuri pregătite. Biblioteca de lansare era limitată la șase titluri Sega.<br><br><strong>Impact pe Piață</strong><br><br>Saturn a vândut 9,26 milioane de unități la nivel global — semnificativ mai puțin decât PlayStation. Cu toate acestea, consola a dominat în Japonia, unde cultura arcade era puternică, și oferea portări arcade aproape perfecte de la Capcom și SNK, susținute de cartușul de expansiune RAM de 4 MB. Titluri precum NiGHTS into Dreams, Panzer Dragoon și Virtua Fighter 2 au demonstrat capacități unice. Absența unui joc Sonic 3D (Sonic X-treme a fost anulat în 1997) a fost considerată pe scară largă o eroare strategică critică.<br><br><strong>Moștenire</strong><br><br>Saturn menține un statut de cult datorită remarcabilei sale biblioteci de jocuri 2D și experimentale. Controlerul Model 2 este considerat de mulți unul dintre cele mai bune controllere de consolă vreodată create. Introducerea stick-ului analogic prin 3D Pad a anticipat standardul care avea să devină universal. Comunitatea dedicată continuă să celebreze platforma pentru originalitatea și biblioteca de jocuri de luptă.",
         "gpu": {
             "frequency": "28.6 MHz",
@@ -1821,6 +2109,16 @@
     {
         "id": "nintendo-64",
         "release": 1996,
+        "models": [
+            {
+                "name": "Nintendo 64",
+                "year": 1996
+            },
+            {
+                "name": "N64 (smoke grey)",
+                "year": 1998
+            }
+        ],
         "cpu": {
             "tdp": "~15W",
             "cores": "1C",
@@ -1907,6 +2205,7 @@
             "Compresie agresivă pentru texturi și sunet, fără FMV."
         ],
         "release": 1998,
+        "models": [],
         "cpu": {
             "cores": "1C",
             "tdp": "~0.6W",
@@ -1977,6 +2276,7 @@
             "cores": "1C"
         },
         "release": 1998,
+        "models": [],
         "id": "neo-geo-pocket",
         "history": "<strong>Context Istoric</strong><br><br>La sfârșitul anilor 1990, piața portabilă era dominată covârșitor de Game Boy Color. Nicio altă companie nu reușise să penetreze semnificativ această piață. SNK, recunoscută pentru calitatea arcade și Neo Geo AES, dorea să aducă calitatea jocurilor de luptă în segmentul portabil — o nișă neacoperită de Game Boy, care nu excelase niciodată în jocurile de luptă.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Neo Geo Pocket a fost proiectat în jurul unui joystick cu microîntrerupător cu o senzație tactilă distinctă — o alegere deliberată față de D-pad-ul standard al Game Boy. Procesorul Toshiba TLCS-900H la 6,144 MHz, 12 KB RAM și un GPU personalizat produceau 160×152 pixeli monocromi. Autonomia de peste 30 de ore cu două baterii AA reprezenta un avantaj clar față de Game Gear.<br><br><strong>Lansare</strong><br><br>Neo Geo Pocket a fost lansat în martie 1998 în Japonia la prețul de 7.800 de yeni. Titluri exclusive precum King of Fighters R-1, Fatal Fury: First Contact și Samurai Shodown! constituiau atracția principală. Consola era monocromă — o limitare față de Game Boy Color, care apăruse deja pe piață cu ecran color.<br><br><strong>Impact pe Piață</strong><br><br>Neo Geo Pocket a vândut aproximativ 1,2 milioane de unități — o cifră modestă față de cele 118+ milioane ale liniei Game Boy. Ecranul monocrom a plasat consola într-un dezavantaj imediat față de Game Boy Color, lansat câteva luni mai târziu. Publicul nu a fost convins să abandoneze ecosistemul Nintendo pentru o alternativă cu o bibliotecă limitată.<br><br><strong>Moștenire</strong><br><br>Neo Geo Pocket a rămas în istoria industriei ca un produs cu design excelent — joystick-ul cu microîntrerupător este lăudat de colecționari și astăzi — dar cu un timing slab și o piață greșită. SNK a urmat rapid cu Neo Geo Pocket Color (1999), dar nu a putut schimba fundamental echilibrul. Joystick-ul mecanic al NGP a influențat indirect designul unor controllere ulterioare și rămâne o preferință a entuziaștilor jocurilor de luptă.",
         "output_video": {
@@ -2071,6 +2371,16 @@
             "cores": "1C"
         },
         "release": 1998,
+        "models": [
+            {
+                "name": "Dreamcast",
+                "year": 1998
+            },
+            {
+                "name": "Dreamcast Divers 2000",
+                "year": 2000
+            }
+        ],
         "id": "sega-dreamcast",
         "dimensions": {
             "width_mm": 190,
@@ -2109,6 +2419,7 @@
         },
         "history": "<strong>Context Istoric</strong><br><br>Neo Geo Pocket monocrom (1998) dovedise că SNK putea crea hardware portabil competitiv, dar ecranul monocrom plasase consola într-un dezavantaj imediat față de Game Boy Color. Piața portabilă color creștea rapid, iar SNK trebuia să răspundă cu o versiune color pentru a rămâne relevantă. Sega Dreamcast tocmai fusese lansat și oferea o oportunitate de conectivitate cross-platform.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Neo Geo Pocket Color a păstrat hardware-ul de bază al modelului monocrom — procesorul Toshiba TLCS-900H la 6,144 MHz, 12 KB RAM — adăugând un ecran LCD color de 160×152 pixeli cu 146 de culori dintr-o paletă de 4.096 de culori. Joystick-ul cu microîntrerupător cu senzație tactilă distinctă a fost păstrat, menținând avantajul de control față de D-pad-ul standard. Compatibilitatea cu cartușele Neo Geo Pocket monocrom era completă. Funcția de conectivitate Dreamcast permitea transferul de date și conținut exclusiv între console.<br><br><strong>Lansare</strong><br><br>Neo Geo Pocket Color a fost lansat în martie 1999 în Japonia și în august 1999 în America de Nord la prețul de 69,99 USD. Titluri exclusive precum SNK vs. Capcom: Match of the Millennium, The King of Fighters R-2 și Sonic the Hedgehog Pocket Adventure erau argumente puternice de vânzare.<br><br><strong>Impact pe Piață</strong><br><br>Neo Geo Pocket Color a vândut aproximativ 1,5 milioane de unități — mai mult decât modelul monocrom, dar incomparabil cu cele 32+ milioane ale Game Boy Color. Conectivitatea Dreamcast a creat o sinergie unică, dar de nișă. SNK a dat faliment în 2001, încheind suportul pentru platformă.<br><br><strong>Moștenire</strong><br><br>Neo Geo Pocket Color rămâne apreciat de colecționari pentru calitatea construcției, joystick-ul cu microîntrerupător și biblioteca de jocuri de luptă. SNK vs. Capcom: Match of the Millennium este considerat unul dintre cele mai bune jocuri de luptă pentru o consolă portabilă. Platforma demonstrează că un produs tehnic și calitativ excelent poate eșua comercial dacă apare prea târziu pe o piață deja consolidată.",
         "release": 1999,
+        "models": [],
         "cpu": {
             "frequency": "6.144 MHz",
             "architecture": "Toshiba TLCS-900H",
@@ -2147,6 +2458,20 @@
     {
         "id": "wonderswan",
         "release": 1999,
+        "models": [
+            {
+                "name": "WonderSwan",
+                "year": 1999
+            },
+            {
+                "name": "WonderSwan Color",
+                "year": 2000
+            },
+            {
+                "name": "SwanCrystal",
+                "year": 2002
+            }
+        ],
         "cpu": {
             "frequency": "3.072 MHz",
             "architecture": "NEC V30MZ",
@@ -2236,6 +2561,16 @@
             "frequency": "294 MHz"
         },
         "release": 2000,
+        "models": [
+            {
+                "name": "PS2 Fat",
+                "year": 2000
+            },
+            {
+                "name": "PS2 Slim",
+                "year": 2004
+            }
+        ],
         "history": "<strong>Context Istoric</strong><br><br>La sfârșitul anilor 1990, PlayStation 1 dominase generația cu peste 102 milioane de unități. Sega Dreamcast, lansat în 1998, intrase deja în a șasea generație. Nintendo pregătea GameCube, Microsoft anunțase Xbox, iar industria se pregătea pentru o tranziție masivă. Cheia strategică a Sony nu era doar o consolă mai puternică — ci un dispozitiv multimedia care urma să revoluționeze living room-ul: PlayStation 2 cu DVD integrat.<br><br><strong>Dezvoltarea Consolei</strong><br><br>PS2 a fost construit în jurul „Emotion Engine” — un CPU cu opt unități de procesare la 294 MHz, cu o putere declarată de 6,2 gigaflops, suficient de puternic pentru a fi clasificat temporar drept hardware de nivel militar în mai multe țări, inclusiv Statele Unite. GPU-ul Graphics Synthesizer la 147 MHz și 32 MB RDRAM pe un bus de 128 de biți la 3,2 GB/s completau un profil tehnic impresionant. Sony a integrat cipul grafic al PlayStation 1 ca procesor I/O, asigurând compatibilitate inversă cu peste 1.100 de jocuri PS1. Unitatea DVD oferea 4,7 GB per disc — un argument decisiv față de GD-ROM-ul Dreamcast și față de playerele DVD dedicate, care erau mult mai scumpe în 2000.<br><br><strong>Lansare</strong><br><br>PS2 a debutat în Japonia pe 4 martie 2000, în America de Nord pe 26 octombrie 2000 și în Europa pe 24 noiembrie 2000. Cererea a depășit masiv oferta la lansare — Sony nu putea produce suficiente unități, creând cozi și liste de așteptare. Prețul de 299 USD includea un player DVD complet funcțional, mai ieftin decât orice player DVD dedicat de pe piață la acea vreme. Gran Turismo 3, SSX și Dynasty Warriors au fost titlurile de lansare definitorii.<br><br><strong>Impact pe Piață</strong><br><br>PS2 a vândut aproximativ 160 de milioane de unități — cea mai bine vândută consolă de acasă din istoria industriei. A dominat un întreg deceniu, concurând succesiv cu Dreamcast, GameCube, Xbox și chiar Xbox 360 și PS3 în ultimii ani ai ciclului de viață (2000–2013). Grand Theft Auto: San Andreas a vândut 17,33 milioane de exemplare — cel mai bine vândut titlu al platformei. God of War, Shadow of the Colossus, Ico, Metal Gear Solid 2 și 3, Persona 3 și 4 au definit maturitatea narativă a mediului. EyeToy a introdus controlul prin cameră cu ani înainte de Kinect și Wii.<br><br><strong>Moștenire</strong><br><br>PS2 a demonstrat că un player multimedia integrat poate fi argumentul decisiv în adoptarea consolelor — un model adoptat ulterior de PS3 (Blu-ray) și Xbox One (hub multimedia). Producția a încetat oficial pe 4 ianuarie 2013 — cel mai lung ciclu de viață din istoria modernă a consolelor. Biblioteca de peste 3.800 de titluri rămâne una dintre cele mai bogate și diverse din istoria jocurilor video. PS2 este standardul față de care se măsoară dominanța pe piața industriei consolelor.",
         "gpu": {
             "tflops": "N/A",
@@ -2288,6 +2623,20 @@
     {
         "id": "game-boy-advance",
         "release": 2001,
+        "models": [
+            {
+                "name": "GBA",
+                "year": 2001
+            },
+            {
+                "name": "GBA SP",
+                "year": 2003
+            },
+            {
+                "name": "GBA Micro",
+                "year": 2005
+            }
+        ],
         "cpu": {
             "frequency": "16.78 MHz",
             "proces_nm": "N/A",
@@ -2390,6 +2739,16 @@
             "tdp": "~35W"
         },
         "release": 2001,
+        "models": [
+            {
+                "name": "GameCube",
+                "year": 2001
+            },
+            {
+                "name": "Panasonic Q",
+                "year": 2001
+            }
+        ],
         "memory": {
             "bandwidth": "2.6 GB/s",
             "type": "MoSys 1T-SRAM",
@@ -2442,6 +2801,16 @@
         ],
         "id": "xbox",
         "release": 2001,
+        "models": [
+            {
+                "name": "Xbox",
+                "year": 2001
+            },
+            {
+                "name": "Xbox Crystal",
+                "year": 2002
+            }
+        ],
         "cpu": {
             "frequency": "733 MHz",
             "proces_nm": "180 nm",
@@ -2535,6 +2904,24 @@
             "Condensator de ceas defect în unitățile timpurii"
         ],
         "release": 2004,
+        "models": [
+            {
+                "name": "DS",
+                "year": 2004
+            },
+            {
+                "name": "DS Lite",
+                "year": 2006
+            },
+            {
+                "name": "DSi",
+                "year": 2008
+            },
+            {
+                "name": "DSi XL",
+                "year": 2009
+            }
+        ],
         "cpu": {
             "cores": "2C",
             "tdp": "~1W",
@@ -2557,6 +2944,28 @@
     },
     {
         "release": 2004,
+        "models": [
+            {
+                "name": "PSP-1000",
+                "year": 2005
+            },
+            {
+                "name": "PSP-2000 Slim",
+                "year": 2007
+            },
+            {
+                "name": "PSP-3000",
+                "year": 2008
+            },
+            {
+                "name": "PSP Go",
+                "year": 2009
+            },
+            {
+                "name": "PSP Street",
+                "year": 2011
+            }
+        ],
         "cpu": {
             "frequency": "333 MHz",
             "architecture": "MIPS R4000",
@@ -2656,6 +3065,20 @@
         "history": "<strong>Context Istoric</strong><br><br>La mijlocul anilor 2000, PlayStation 2 domina piața cu 160+ milioane de unități. Xbox original demonstrase că Microsoft putea concura, dar pierduse în fața Sony la volumul vânzărilor. Nintendo și Sony își pregăteau următoarele console, iar Microsoft a ales să lanseze Xbox 360 cu un an înaintea competiției — o strategie de „prim mișcător” pentru a câștiga baza de utilizatori înainte ca PS3 să fie disponibil.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Xbox 360 a abandonat arhitectura de tip PC a originalului în favoarea unei soluții personalizate: procesorul IBM „Xenon” cu trei nuclee la 3,2 GHz capabil să ruleze șase fire de execuție, GPU ATI „Xenos” la 500 MHz cu 10 MB eDRAM și 240 de unități shader. Memoria a fost dublată la 512 MB GDDR3 la cererea Epic Games — o decizie care a costat aproximativ un miliard de dolari USD, dar a asigurat viabilitatea pe termen lung a platformei. Xbox 360 suporta rezoluții HD native: 720p, 1080i și ulterior 1080p. Sistemul „Achievements” cu puncte Gamerscore a creat un nou tip de angajament, adoptat rapid de întreaga industrie.<br><br><strong>Lansare</strong><br><br>Xbox 360 a fost lansat pe 22 noiembrie 2005, la 299 USD (Arcade) și 399 USD (Premium). Halo 3 (2007) a generat 170 de milioane USD în prima zi. Kinect (2010), lansat sub numele de cod „Project Natal”, a devenit cel mai rapid dispozitiv de electronice de consum vândut din istorie la acel moment. Xbox Live Arcade a revoluționat distribuția digitală pentru jocuri indie și retro.<br><br><strong>Impact pe Piață</strong><br><br>Xbox 360 a vândut peste 84 de milioane de unități, consolidând Microsoft ca jucător major alături de Sony și Nintendo. Criza „Red Ring of Death” — fracturarea îmbinărilor de lipit ale GPU din cauza stresului termic — a costat Microsoft 1,15 miliarde USD în garanții extinse și reparații, dar răspunsul rapid și transparent a permis platformei să mențină impulsul. Xbox Live a depășit 30 de milioane de abonați în 2011.<br><br><strong>Moștenire</strong><br><br>Xbox 360 a definit paradigma serviciilor online pentru console și a stabilit standarde moderne pentru distribuția digitală, angajamentul comunității prin Achievements și hub-ul multimedia pentru living room. Xbox Live Arcade a deschis calea platformei de jocuri indie, prefigurând modelul dominant de distribuție digitală de astăzi. Producția a încetat pe 20 aprilie 2016, dar biblioteca rămâne accesibilă prin programul de compatibilitate inversă pe Xbox Series X/S.",
         "id": "xbox-360",
         "release": 2005,
+        "models": [
+            {
+                "name": "Xbox 360",
+                "year": 2005
+            },
+            {
+                "name": "Xbox 360 S",
+                "year": 2010
+            },
+            {
+                "name": "Xbox 360 E",
+                "year": 2013
+            }
+        ],
         "cpu": {
             "tdp": "~175W",
             "cores": "3C/6T",
@@ -2744,6 +3167,20 @@
             "cores": "1C"
         },
         "release": 2006,
+        "models": [
+            {
+                "name": "Wii",
+                "year": 2006
+            },
+            {
+                "name": "Wii Family Edition",
+                "year": 2011
+            },
+            {
+                "name": "Wii Mini",
+                "year": 2012
+            }
+        ],
         "disadvantages": [
             "Inelul Roșu al Morții - rată ridicată de defecțiuni hardware",
             "Costul reparării RROD: 1,15 miliarde de dolari",
@@ -2824,6 +3261,20 @@
         ],
         "id": "playstation-3",
         "release": 2006,
+        "models": [
+            {
+                "name": "PS3 Fat",
+                "year": 2006
+            },
+            {
+                "name": "PS3 Slim",
+                "year": 2009
+            },
+            {
+                "name": "PS3 Super Slim",
+                "year": 2012
+            }
+        ],
         "cpu": {
             "cores": "1 PPE + 7 SPE",
             "tdp": "~200W",
@@ -2882,6 +3333,32 @@
             "Inițial vândut cu pierdere financiară"
         ],
         "release": 2011,
+        "models": [
+            {
+                "name": "3DS",
+                "year": 2011
+            },
+            {
+                "name": "3DS XL",
+                "year": 2012
+            },
+            {
+                "name": "2DS",
+                "year": 2013
+            },
+            {
+                "name": "New 3DS",
+                "year": 2014
+            },
+            {
+                "name": "New 3DS XL",
+                "year": 2014
+            },
+            {
+                "name": "New 2DS XL",
+                "year": 2017
+            }
+        ],
         "cpu": {
             "frequency": "268 MHz",
             "architecture": "ARM11 MPCore",
@@ -2991,6 +3468,16 @@
         "image": "assets/images/consoles/ps-vita.webp",
         "id": "ps-vita",
         "release": 2011,
+        "models": [
+            {
+                "name": "PS Vita (PCH-1000)",
+                "year": 2011
+            },
+            {
+                "name": "PS Vita Slim (PCH-2000)",
+                "year": 2013
+            }
+        ],
         "cpu": {
             "frequency": "2 GHz",
             "architecture": "ARM Cortex-A9",
@@ -3070,6 +3557,16 @@
         ],
         "id": "nintendo-wii-u",
         "release": 2012,
+        "models": [
+            {
+                "name": "Wii U Basic",
+                "year": 2012
+            },
+            {
+                "name": "Wii U Deluxe",
+                "year": 2012
+            }
+        ],
         "cpu": {
             "cores": "3C/3T",
             "tdp": "~75W",
@@ -3150,6 +3647,20 @@
             "cores": "8C/8T"
         },
         "release": 2013,
+        "models": [
+            {
+                "name": "PS4",
+                "year": 2013
+            },
+            {
+                "name": "PS4 Slim",
+                "year": 2016
+            },
+            {
+                "name": "PS4 Pro",
+                "year": 2016
+            }
+        ],
         "id": "playstation-4",
         "dimensions": {
             "models": [
@@ -3228,6 +3739,24 @@
             "Unele servere cu servicii live se vor închide în 2026"
         ],
         "release": 2013,
+        "models": [
+            {
+                "name": "Xbox One",
+                "year": 2013
+            },
+            {
+                "name": "Xbox One S",
+                "year": 2016
+            },
+            {
+                "name": "Xbox One X",
+                "year": 2017
+            },
+            {
+                "name": "Xbox One S All-Digital",
+                "year": 2019
+            }
+        ],
         "cpu": {
             "tdp": "~120W",
             "cores": "8C/8T",
@@ -3294,6 +3823,20 @@
         },
         "history": "<strong>Context Istoric</strong><br><br>La mijlocul anilor 2010, Nintendo se afla într-o poziție dificilă: Wii U eșuase comercial cu 13,56 milioane de unități, iar 3DS era în declin. Piața consolelor portabile era amenințată de smartphone-uri, iar piața consolelor de acasă era dominată de PS4 și Xbox One. Nintendo trebuia să reinventeze complet formula hardware și să găsească un concept care să funcționeze simultan în ambele segmente.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Nintendo Switch a fost proiectat ca o consolă hibridă: un dispozitiv portabil care se conecta la televizor prin intermediul unui dock. Procesorul NVIDIA Tegra X1 la 1,02 GHz (portabil) și 1,02 GHz (conectat) și GPU-ul NVIDIA Maxwell cu 256 nuclee CUDA la 768 MHz ofereau o platformă eficientă energetic. Joy-Con detașabil cu HD Rumble (feedback haptic granular), cameră IR și senzori de mișcare completau inovația de interacțiune. Nintendo Switch Online oferea acces la jocuri clasice NES, SNES și ulterior N64 și Game Boy. Problema Joy-Con drift — uzura axei stick-ului analogic — a devenit un punct sensibil persistent al platformei.<br><br><strong>Lansare</strong><br><br>Nintendo Switch a fost lansat la nivel global pe 3 martie 2017, la prețul de 299,99 USD. The Legend of Zelda: Breath of the Wild ca titlu de lansare a primit recenzii universale de 10/10 și a demonstrat imediat că Nintendo nu renunțase la ambițiile creative. Super Mario Odyssey (octombrie 2017), Mario Kart 8 Deluxe și Splatoon 2 au consolidat lansarea. Switch OLED (2021) a adus un ecran mai mare de 7 inci, iar Switch Lite (2019) o variantă portabilă exclusiv mai accesibilă.<br><br><strong>Impact pe Piață</strong><br><br>Nintendo Switch a vândut 155,37 milioane de unități până la sfârșitul anului 2025 — depășind Nintendo DS și devenind cea mai bine vândută consolă Nintendo din istorie. Animal Crossing: New Horizons (2020) a vândut 43+ milioane de exemplare, devenind un fenomen cultural global amplificat de pandemia COVID-19. Mario Kart 8 Deluxe a vândut 67+ milioane de exemplare — cel mai bine vândut joc din istoria Nintendo.<br><br><strong>Moștenire</strong><br><br>Nintendo Switch a validat definitiv conceptul de consolă hibridă ca direcție majoră a industriei. A demonstrat că experiența utilizatorului și accesibilitatea pot depăși avantajele tehnice ale concurenților. Nintendo Switch 2, lansat în iunie 2025, continuă această filozofie cu un salt tehnologic semnificativ, confirmând că hibriditatea a devenit identitatea centrală a brandului Nintendo.",
         "release": 2017,
+        "models": [
+            {
+                "name": "Switch",
+                "year": 2017
+            },
+            {
+                "name": "Switch Lite",
+                "year": 2019
+            },
+            {
+                "name": "Switch OLED",
+                "year": 2021
+            }
+        ],
         "cpu": {
             "tdp": "~40W",
             "cores": "4C/4T",
@@ -3371,6 +3914,24 @@
             "frequency": "până la 3,5 GHz (variabil)"
         },
         "release": 2020,
+        "models": [
+            {
+                "name": "PS5",
+                "year": 2020
+            },
+            {
+                "name": "PS5 Digital Edition",
+                "year": 2020
+            },
+            {
+                "name": "PS5 Slim",
+                "year": 2023
+            },
+            {
+                "name": "PS5 Pro",
+                "year": 2024
+            }
+        ],
         "id": "playstation-5",
         "history": "<strong>Context Istoric</strong><br><br>La sfârșitul anilor 2010, PlayStation 4 dominase generația cu 117+ milioane de unități, dar era limitată de HDD-ul mecanic lent, puterea grafică insuficientă pentru 4K nativ la 60 fps și lipsa ray tracing-ului hardware. Xbox Series X anunțase 12 TFLOPS față de 1,84 TFLOPS ai PS4 Pro. Sony trebuia să răspundă cu o consolă care să elimine timpii de încărcare — principala frustrare menționată de jucători — și să ofere calitate grafică 4K autentică.<br><br><strong>Dezvoltarea Consolei</strong><br><br>PS5 a fost construit în jurul unui SSD PCIe 4.0 personalizat la 5,5 GB/s brut (8–9 GB/s efectiv cu compresie) — de 100 de ori mai rapid decât HDD-ul PS4. CPU AMD Zen 2 cu 8 nuclee la 3,5 GHz variabil și GPU RDNA 2 cu 36 CU la 2,23 GHz oferind 10,28 TFLOPS, cu ray tracing hardware și Variable Rate Shading. 16 GB GDDR6 la 448 GB/s au completat o platformă modernă. Tempest 3D Audio oferă sunet spațial fără echipament special. DualSense a introdus triggere adaptive (rezistență variabilă) și feedback haptic granular — o reinventare completă a controlerului față de DualShock 4.<br><br><strong>Lansare</strong><br><br>PS5 a fost lansat pe 12 noiembrie 2020 în America de Nord la prețul de 499 USD (cu disc) și 399 USD (Digital Edition). Cererea a depășit masiv oferta în primele 18 luni din cauza penuriei de semiconductori. Spider-Man: Miles Morales și Demon's Souls Remake au fost titlurile de lansare definitorii. PS5 Slim (2023) a redus dimensiunile, iar PS5 Pro (2024) a adăugat +45% putere GPU și ray tracing de 2–3x mai rapid.<br><br><strong>Impact pe Piață</strong><br><br>PS5 a depășit 50 de milioane de unități vândute până în 2024. Exclusivele Sony — Returnal, Ratchet & Clank: Rift Apart, Horizon Forbidden West, God of War: Ragnarok, Spider-Man 2 — au exploatat SSD-ul și DualSense pentru experiențe anterior imposibile. Compatibilitatea inversă cu peste 99% din biblioteca PS4 a asigurat o tranziție fără fricțiuni.<br><br><strong>Moștenire</strong><br><br>PS5 a demonstrat că un SSD rapid poate fi la fel de transformator ca un salt generațional în putere brută. DualSense a redefinit feedback-ul controlerului și a influențat designul viitoarelor controllere. Tempest 3D Audio și ray tracing-ul hardware au stabilit noi standarde de imersiune. PlayStation 6 este anticipat pentru 2027–2028, iar PS5 are un ciclu solid de utilizare și suport comercial în 2026.",
         "output_video": {
@@ -3454,6 +4015,12 @@
         "history": "<strong>Context Istoric</strong><br><br>La sfârșitul anilor 2010, Xbox One pierduse bătălia de percepție împotriva PS4, în ciuda unor servicii excelente precum Xbox Game Pass și compatibilității inverse extinse. Microsoft dorea să revină la competiție cu cea mai puternică consolă a generației, demonstrând că puterea hardware contează și că brandul Xbox poate oferi cele mai bune specificații tehnice disponibile.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Xbox Series X a fost proiectat în jurul specificațiilor maxime posibile la bugetul țintă: CPU AMD Zen 2 cu 8 nuclee la 3,8 GHz, GPU RDNA 2 cu 52 CU la 1,825 GHz oferind 12 TFLOPS, 16 GB GDDR6 la 560 GB/s și SSD NVMe PCIe 4.0 la 2,4 GB/s. Aceasta plasa Xbox Series X deasupra PS5 în TFLOPS (12 vs 10,28), dar cu un SSD mai lent. Quick Resume — reluarea instantanee a mai multor jocuri suspendate simultan — era o inovație de experiență a utilizatorului fără echivalent. Designul în format turn de 156×151×301 mm optimiza răcirea prin flux de aer vertical.<br><br><strong>Lansare</strong><br><br>Xbox Series X a fost lansat pe 10 noiembrie 2020, la prețul de 499 USD, simultan cu Xbox Series S la 299 USD. Halo Infinite, titlul anticipat ca killer app al lansării, a fost amânat pentru decembrie 2021. Forza Horizon 5, Psychonauts 2 și jocurile Bethesda (după achiziția de 7,5 miliarde USD) au completat ulterior portofoliul.<br><br><strong>Impact pe Piață</strong><br><br>Xbox Series X/S a vândut 20–28 milioane de unități cumulate — mai puțin decât PS5 (50+ milioane). Xbox Game Pass a crescut la peste 34 de milioane de abonați, generând venituri recurente semnificative și schimbând modelul de consum al jocurilor. Achiziția Activision Blizzard (68,7 miliarde USD, finalizată în 2023) a adăugat Call of Duty, Warcraft și Diablo la portofoliul Xbox Game Pass.<br><br><strong>Moștenire</strong><br><br>Xbox Series X a demonstrat că puterea hardware brută nu garantează dominanța pe piață — serviciile, exclusivele și ecosistemul contează mai mult pentru consumatori. Game Pass a câștigat bătălia serviciilor împotriva PlayStation Plus și a redefinit modelul de distribuție a jocurilor video. Xbox continuă să construiască pe această fundație cu un catalog în expansiune rapidă.",
         "id": "xbox-series-x",
         "release": 2020,
+        "models": [
+            {
+                "name": "Xbox Series X",
+                "year": 2020
+            }
+        ],
         "cpu": {
             "tdp": "~200W",
             "cores": "8C/16T",
@@ -3514,6 +4081,16 @@
             "cores": "8C/16T"
         },
         "release": 2020,
+        "models": [
+            {
+                "name": "Xbox Series S",
+                "year": 2020
+            },
+            {
+                "name": "Xbox Series S 1TB",
+                "year": 2023
+            }
+        ],
         "id": "xbox-series-s",
         "history": "<strong>Context Istoric</strong><br><br>La lansarea celei de-a noua generații în 2020, prețul de 499 USD al consolelor next-gen era prohibitiv pentru o parte semnificativă a audienței. Microsoft identificase că un segment major al bazei Xbox juca pe console mai vechi din motive financiare. Strategia duală — Series X pentru performanță maximă, Series S pentru accesibilitate — urmărea să democratizeze accesul la next-gen fără a fragmenta ecosistemul software.<br><br><strong>Dezvoltarea Consolei</strong><br><br>Xbox Series S a fost proiectat ca o consolă exclusiv digitală — fără unitate optică — cu hardware redus față de Series X, dar cu același CPU AMD Zen 2 cu 8 nuclee (la 3,6 GHz față de 3,8 GHz). GPU RDNA 2 cu 20 CU la 1,565 GHz oferind 4 TFLOPS (față de 12 TFLOPS ale Series X), 10 GB GDDR6 la 224 GB/s și același SSD NVMe PCIe 4.0 la 2,4 GB/s. Designul minimalist alb de 151×151×275 mm era compact și silențios. SSD-ul de 512 GB față de standardul de 1 TB necesita ștergeri frecvente pentru utilizatorii cu biblioteci mari.<br><br><strong>Lansare</strong><br><br>Xbox Series S a fost lansat pe 10 noiembrie 2020, la prețul de 299,99 USD — cu 200 USD mai puțin decât Series X și PS5. Prețul agresiv a atras imediat consumatorii cu bugete limitate. Xbox Game Pass (9,99–14,99 USD/lună) completa propunerea: pentru 300 USD plus abonament, accesul la peste 300 de jocuri devenea posibil.<br><br><strong>Impact pe Piață</strong><br><br>Xbox Series S s-a vândut semnificativ mai mult decât Series X în primii ani, dovedind a fi o decizie comercială înțeleaptă. Jocurile rulau la 1440p/1080p față de 4K-ul Series X, dar diferența vizuală era acceptabilă pentru televizoarele 1080p sau gamerii casual. Dezvoltatorii trebuiau să optimizeze cu atenție pentru ambele versiuni, ceea ce adăuga costuri de dezvoltare. Microsoft a confirmat că ambele console vor rula același software pentru întreaga generație.<br><br><strong>Moștenire</strong><br><br>Xbox Series S a demonstrat că segmentarea prețurilor este esențială pentru menținerea accesibilității în gaming. PlayStation 5 Digital Edition și Nintendo Switch OLED au confirmat ulterior această tendință. Series S rămâne cel mai bun raport preț-performanță al celei de-a noua generații pentru consumatorii cu bugete limitate, redefinind așteptările privind accesibilitatea next-gen.",
         "output_video": {
@@ -3553,6 +4130,12 @@
     {
         "id": "nintendo-switch-2",
         "release": 2025,
+        "models": [
+            {
+                "name": "Nintendo Switch 2",
+                "year": 2025
+            }
+        ],
         "cpu": {
             "cores": "8 nuclee (Cortex-A78C)",
             "tdp": "~50W",

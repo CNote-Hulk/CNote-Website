@@ -3,7 +3,7 @@
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni '70, non esistevano console per videogiochi domestici. L'intrattenimento casalingo era limitato alla televisione e ai giochi da tavolo. Nelle sale giochi, le prime semplici macchine elettroniche erano già comparse, ma l'accesso al grande pubblico era limitato. L'idea che le persone potessero giocare a giochi interattivi sul proprio televisore era completamente nuova e commercialmente inesplorata.<br><br><strong>Sviluppo della Console</strong><br><br>Il concetto nacque nell'agosto 1966, quando Ralph H. Baer, ingegnere presso Sanders Associates, concepì l'idea di un dispositivo interattivo collegato a un televisore. Insieme ai colleghi Bill Harrison e Bill Rusch, Baer costruì sette prototipi successivi tra il 1966 e il 1969. Il settimo, chiamato “Brown Box”, includeva meccaniche di gioco e una pistola ottica. Dopo trattative con diversi produttori che rifiutarono, Magnavox firmò l'accordo di produzione nel gennaio 1971. George Kent e il team Magnavox perfezionarono il design, eliminando il display a colori per ridurre i costi e semplificare le approvazioni normative. La console funzionava su principi analogici, con logica diodo-transistor, ed era alimentata da batterie o da un adattatore CA.<br><br><strong>Lancio</strong><br><br>La Magnavox Odyssey fu lanciata nel settembre 1972 al prezzo di 99,95 USD, equivalente a circa 750 USD nei valori odierni. La distribuzione era gestita esclusivamente attraverso la rete di rivenditori Magnavox, il che creò confusione tra i consumatori — molti credevano erroneamente che funzionasse solo con i televisori Magnavox. Il catalogo includeva 28 titoli distribuiti su 11 schede circuito. Table Tennis era incluso con la console, mentre Shooting Gallery veniva fornito con una pistola ottica prodotta da Nintendo. La console era inoltre accompagnata da accessori fisici: dadi, denaro finto e gettoni, trasformando l'esperienza in un ibrido tra videogioco e gioco da tavolo.<br><br><strong>Impatto sul Mercato</strong><br><br>Nel primo anno solare furono vendute 69.000 unità. Quando la produzione cessò nel 1975, il totale raggiunse tra 350.000 e 367.000 unità. L'espansione internazionale fu significativa: nel 1973 la console arrivò nel Regno Unito, e nel 1974 in altri dieci paesi, tra cui Venezuela e Messico. Nolan Bushnell di Atari assistette a una dimostrazione di Table Tennis sull'Odyssey nel maggio 1972 e si ispirò per creare Pong, scatenando in seguito una grande causa legale. Magnavox citò in giudizio Atari nel 1974, ottenendo 1,5 milioni di USD. Un tribunale statunitense dichiarò nel 1977 che il brevetto di Baer era “il brevetto pioniere dell'arte dei videogiochi.”<br><br><strong>Eredità</strong><br><br>La Magnavox Odyssey rimane la prima console per videogiochi domestici al mondo. Il suo impatto legale ha superato di gran lunga quello commerciale: Magnavox e Sanders Associates hanno ottenuto oltre 100 milioni di USD da cause legali e accordi con Atari, Coleco, Mattel, Activision e Nintendo. Ralph Baer, riconosciuto come il “Padre dei Videogiochi”, ricevette la Medaglia Nazionale per la Tecnologia nel 2004. I prototipi originali sono conservati presso la Smithsonian Institution, e la console fa parte della collezione permanente del Museum of Modern Art di New York.",
         "storage": {
             "speed": "N/A",
-            "type": "Game cards (circuit boards with jumpers)",
+            "type": "Schede di gioco (circuiti stampati con jumper)",
             "interface": "Jumper"
         },
         "name": "Magnavox Odyssey",
@@ -23,7 +23,7 @@
         "manufacturer": "Magnavox",
         "gpu": {
             "frequency": "N/A",
-            "architecture": "Analog",
+            "architecture": "Analogico",
             "capabilities": "3 punti + 1 linea verticale",
             "tflops": "N/A",
             "units": "N/A"
@@ -46,6 +46,7 @@
             "Richiede sovrapposizioni per la grafica"
         ],
         "release": 1972,
+        "models": [],
         "cpu": {
             "frequency": "N/A",
             "proces_nm": "N/A",
@@ -82,7 +83,7 @@
             "other": "chip LSI, circuiti integrati, uscita RF, partitura digitale"
         },
         "gpu": {
-            "architecture": "Analog",
+            "architecture": "Analogico",
             "frequency": "N/A",
             "units": "N/A",
             "tflops": "N/A",
@@ -118,6 +119,7 @@
             "architecture": "LSI integrated circuits"
         },
         "release": 1975,
+        "models": [],
         "id": "atari-home-pong",
         "dimensions": {
             "width_mm": 790,
@@ -155,9 +157,35 @@
             "proces_nm": "N/A",
             "architecture": "GI AY-3-8500 (Telstar), AY-3-8700 (Combat), MOS Technology MPS-7600 (Arcade)",
             "tdp": "~5W",
-            "cores": "Single integrated chip"
+            "cores": "Singolo chip integrato"
         },
         "release": 1976,
+        "models": [
+            {
+                "name": "Telstar",
+                "year": 1976
+            },
+            {
+                "name": "Telstar Regent",
+                "year": 1977
+            },
+            {
+                "name": "Telstar Alpha",
+                "year": 1977
+            },
+            {
+                "name": "Telstar Ranger",
+                "year": 1977
+            },
+            {
+                "name": "Telstar Colormatic",
+                "year": 1978
+            },
+            {
+                "name": "Telstar Arcade",
+                "year": 1977
+            }
+        ],
         "id": "coleco-telstar",
         "history": "<strong>Contesto Storico</strong><br><br>A metà degli anni '70, il mercato delle console domestiche era dominato da Atari Home Pong e dalle sue numerose imitazioni. I costi di produzione per le console dedicate rimanevano elevati e la maggior parte delle aziende si affidava a chip personalizzati difficili da ottenere. Coleco, un produttore di giocattoli con esperienza nella produzione di massa, cercava un modo per entrare rapidamente in questo mercato emergente con un prodotto più accessibile.<br><br><strong>Sviluppo della Console</strong><br><br>La genesi della serie Telstar è legata a un'innovazione di General Instrument in Scozia: il chip AY-3-8500, noto anche come Ball & Paddle, che integrava la logica completa dei giochi di tennis elettronici in un unico componente in silicio. Ralph Baer, l'inventore della Magnavox Odyssey, facilitò un incontro cruciale tra il presidente di Coleco, Arnold Greenberg, e la direzione di General Instrument. Coleco divenne rapidamente il cliente preferito di GI, garantendosi un accesso costante ai chip nei periodi in cui altri produttori affrontavano carenze. Una decisione originale di strategia produttiva fu l'assemblaggio parziale da parte dell'utente — le console venivano consegnate quasi complete elettronicamente, ma gli acquirenti dovevano attaccare i pulsanti e applicare gli adesivi decorativi, riducendo così i costi di produzione.<br><br><strong>Lancio</strong><br><br>Il Telstar originale fu lanciato nel 1976 al prezzo di 50 USD — la metà del costo di un sistema Atari Home Pong. Il suo immediato successo spinse le vendite oltre il milione di unità. Nel corso di due anni, Coleco rilasciò almeno 14 varianti della serie: Telstar Classic con una custodia di lusso, Telstar Ranger con pistola ottica, Telstar Alpha con servizio automatico e tre livelli di difficoltà, Telstar Combat! con giochi di carri armati e Telstar Colortron con grafica a colori. Il modello Telstar Arcade (1977) presentava una forma geometrica triangolare unica, con volante, pistola ottica e manopole rotanti su lati diversi, più cartucce con chip proprietari MOS Technology MPS-7600. Un dettaglio notevole: la pistola ottica utilizzata in diversi modelli era un'innovazione Nintendo, acquisita e integrata da Coleco.<br><br><strong>Impatto sul Mercato</strong><br><br>La serie Telstar dimostrò che un prezzo accessibile può generare volumi di vendita massicci. Tuttavia, il lancio di 14–15 modelli in soli due anni inondò il mercato con troppe varianti e l'interesse del pubblico per i giochi di tipo Pong declinò rapidamente. I modelli Arcade presentavano anche difetti di design documentati: in Road Race, il giocatore poteva parcheggiare l'auto nella zona superiore dello schermo per evitare collisioni e accumulare punti indefinitamente, e in Speedball il sistema entrava a volte in un loop infinito. Entro il 1980, Coleco si trovò ad affrontare una grave crisi di magazzino a causa di enormi scorte invendute.<br><br><strong>Eredità</strong><br><br>La serie Coleco Telstar rimane un caso di studio sui rischi della saturazione del mercato. L'azienda sopravvisse alla crisi attraverso una riformulazione radicale: il lancio del ColecoVision nel 1982, con un'architettura completamente diversa. Il modello Arcade, con la sua forma distintiva e le cartucce intercambiabili, è oggi un raro oggetto da collezione, con esemplari in buone condizioni valutati tra 120 e oltre 200 USD. La precoce partnership con Nintendo per i componenti ottici evidenzia la presenza globale dell'azienda giapponese molto prima del Famicom o del NES.",
         "output_video": {
@@ -167,8 +195,8 @@
             "upscaling": "N/A"
         },
         "storage": {
-            "type": "Cartridges (Arcade model only)",
-            "interface": "Proprietary (Arcade)",
+            "type": "Cartucce (solo modello Arcade)",
+            "interface": "Proprietario (Arcade)",
             "speed": "N/A"
         },
         "technologies": {
@@ -203,6 +231,28 @@
             "cores": "1C"
         },
         "release": 1977,
+        "models": [
+            {
+                "name": "Heavy Sixer",
+                "year": 1977
+            },
+            {
+                "name": "Light Sixer",
+                "year": 1978
+            },
+            {
+                "name": "4-Switch",
+                "year": 1980
+            },
+            {
+                "name": "2-Switch",
+                "year": 1982
+            },
+            {
+                "name": "2600 Jr.",
+                "year": 1986
+            }
+        ],
         "id": "atari-2600",
         "advantages": [
             "Primo a diffondere su larga scala le cartucce intercambiabili",
@@ -218,7 +268,7 @@
             "bus": "8-bit",
             "bandwidth": "N/A",
             "type": "RAM",
-            "capacity": "128 bytes"
+            "capacity": "128 byte"
         },
         "disadvantages": [
             "128 byte di RAM estremamente limitanti",
@@ -237,7 +287,7 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Cartuccia"
         },
         "name": "Atari 2600",
         "technologies": {
@@ -248,7 +298,7 @@
         },
         "gpu": {
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizzato",
             "capabilities": "Sprite/campo di gioco",
             "frequency": "1.19 MHz",
             "architecture": "TIA"
@@ -290,7 +340,7 @@
             "bandwidth": "N/A",
             "type": "RAM",
             "bus": "8-bit",
-            "capacity": "128 bytes"
+            "capacity": "128 byte"
         },
         "cpu": {
             "proces_nm": "N/A",
@@ -300,6 +350,20 @@
             "tdp": "~5W"
         },
         "release": 1978,
+        "models": [
+            {
+                "name": "Odyssey²",
+                "year": 1978
+            },
+            {
+                "name": "Videopac G7000",
+                "year": 1978
+            },
+            {
+                "name": "Videopac G7400",
+                "year": 1983
+            }
+        ],
         "id": "magnavox-odyssey-2",
         "history": "<strong>Contesto Storico</strong><br><br>Alla fine degli anni '70, Atari 2600 dominava il mercato delle console domestiche grazie al suo sistema di cartucce intercambiabili e a una libreria in continua crescita. Magnavox, il pioniere assoluto delle console domestiche con l'Odyssey originale del 1972, aveva perso terreno significativo nei confronti di Atari. La casa madre Philips cercava un modo per rientrare nel mercato con un prodotto differenziato che offrisse qualcosa in più rispetto ad Atari — una fusione tra una console di gioco e un personal computer.<br><br><strong>Sviluppo della Console</strong><br><br>Odyssey 2 fu progettato attorno a due idee distintive: una tastiera a membrana QWERTY alfanumerica integrata direttamente nella console e un ampio set di periferiche. Il processore Intel 8048 a 5,37 MHz e il chip video Intel 8244 offrivano 160×200 pixel, 16 colori e 4 sprite monocromatici. La tastiera consentiva di inserire nomi per i punteggi e di eseguire semplice programmazione tramite la cartuccia Computer Intro!. Il modulo di sintesi vocale Voice aggiungeva parlato e musica ai giochi compatibili, senza essere obbligatorio. In Europa, il modulo scacchi C7010 conteneva il proprio processore secondario NSC800 — un approccio innovativo ma costoso.<br><br><strong>Lancio</strong><br><br>Odyssey 2 fu lanciato nel settembre 1978 in Nord America al prezzo di 179 USD. In Europa, la console apparve nel dicembre 1978 con il nome Philips Videopac G7000. Il Giappone ricevette la console nel settembre 1982 all'elevato prezzo di 49.800 yen, rendendola una rarità per i collezionisti. Brasile e Perù ricevettero versioni localizzate in portoghese. Magnavox era rinomata per aggiungere un punto esclamativo alla fine dei titoli — K.C. Munchkin!, Killer Bees!, Pick-axe Pete! — una strategia di marketing diventata iconica.<br><br><strong>Impatto sul Mercato</strong><br><br>Con circa 2 milioni di unità vendute, Odyssey 2 si classificò terzo nelle vendite pre-1983, dietro Atari 2600 e Intellivision. Circa 50 giochi furono pubblicati in Nord America, e Ed Averett ne programmò da solo 24. K.C. Munchkin! — l'equivalente di Pac-Man per Odyssey 2 — fu ritirato dal mercato a seguito di una causa vinta da Atari in appello. Il successo della console variò notevolmente a seconda della regione: in Brasile e in Europa, dove ricevette un supporto più costante, ottenne risultati significativamente migliori rispetto al Nord America. La produzione cessò ufficialmente il 20 marzo 1984.<br><br><strong>Eredità</strong><br><br>Magnavox Odyssey 2 rimane una console visionaria che ha anticipato la convergenza tra console e computer di almeno un decennio. La tastiera integrata, la sintesi vocale e i giochi ibridi Master Strategy — che combinavano il tabellone fisico con l'esperienza digitale — erano idee in anticipo sui tempi. La sua libreria emana un'identità visiva distintiva e inconfondibile. Le limitazioni grafiche, basate su caratteri predefiniti nel BIOS, le impedirono di competere visivamente con Atari, ma le innovazioni nella sintesi vocale rimangono punti di riferimento nell'evoluzione dell'hardware video.",
         "output_video": {
@@ -316,15 +380,15 @@
             "backwards_compatibility": "N/A"
         },
         "storage": {
-            "interface": "Cartridge",
-            "type": "Cartridge ROM",
+            "interface": "Cartuccia",
+            "type": "Cartuccia ROM",
             "speed": "N/A"
         },
         "gpu": {
             "frequency": "N/A",
             "architecture": "Intel 8244/8245",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizzato",
             "capabilities": "128 byte"
         },
         "generation": 2,
@@ -338,8 +402,8 @@
     },
     {
         "storage": {
-            "type": "Cartridge ROM",
-            "interface": "Cartridge",
+            "type": "Cartuccia ROM",
+            "interface": "Cartuccia",
             "speed": "N/A"
         },
         "name": "Intellivision",
@@ -358,14 +422,28 @@
         "manufacturer": "Mattel",
         "generation": 2,
         "gpu": {
-            "units": "8 sprites hardware",
+            "units": "8 sprite hardware",
             "tflops": "N/A",
             "capabilities": "1456 byte",
             "frequency": "N/A",
-            "architecture": "STIC (Standard Television Interface Chip)"
+            "architecture": "STIC (chip di interfaccia televisiva standard)"
         },
         "history": "<strong>Contesto Storico</strong><br><br>Alla fine degli anni '70, Atari 2600 dominava quasi interamente il mercato delle console domestiche. Tuttavia, la grafica pixelata e la memoria estremamente limitata della console Atari lasciavano molto a desiderare rispetto ai giochi arcade dell'epoca. Mattel Electronics, la divisione elettronica del produttore di giocattoli, identificò un'opportunità per lanciare una console tecnicamente superiore, capace di avviare la prima “guerra delle console” nella storia del settore.<br><br><strong>Sviluppo della Console</strong><br><br>L'Intellivision fu progettato attorno al microprocessore a 16 bit General Instrument CP1610 a 2 MHz — una scelta audace rispetto alle alternative a 8 bit dell'epoca. Il chip grafico STIC (Standard Television Interface Chip) utilizzava un approccio a tessere, costruendo le scene da piccole celle invece di memorizzare ogni singolo pixel, risparmiando così sui soli 1.456 byte di RAM disponibili. La console supportava 8 sprite hardware e una tavolozza di 16 colori. Il controller reinventava l'interazione: un disco direzionale che rilevava 16 direzioni, sovrapposizioni in plastica contestuali per ogni gioco e un tastierino numerico a 12 tasti per input complessi.<br><br><strong>Lancio</strong><br><br>L'Intellivision fu lanciato nel 1979, inizialmente come test a Fresno, California, al prezzo di 299 USD. Il lancio nazionale negli USA seguì nel 1980. La campagna pubblicitaria includeva confronti diretti con Atari 2600, rivendicando la superiorità grafica — una tattica aggressiva senza precedenti nel settore. Las Vegas Poker & Blackjack divenne il gioco più venduto sulla console con circa 1,939 milioni di unità. Major League Baseball rivoluzionò il genere sportivo attraverso prospettive multiple e statistiche reali.<br><br><strong>Impatto sul Mercato</strong><br><br>Tra il 1980 e il 1983, l'Intellivision vendette oltre 3,75 milioni di unità, guadagnando una quota di mercato significativa contro Atari. La console dominò il segmento delle simulazioni sportive e dimostrò che il pubblico richiedeva qualcosa di più di quello che le console esistenti offrivano. PlayCable (1981), che consentiva di scaricare giochi tramite la TV via cavo, anticipò di decenni il moderno modello di distribuzione digitale. Il Keyboard Component (soprannominato “Balena Blu” per le sue dimensioni), promesso come accessorio informatico, subì ritardi massicci e portò a un'indagine della Federal Trade Commission statunitense (FTC) per pubblicità ingannevole — solo 4.000 unità furono prodotte prima della cancellazione. Il crollo nordamericano dei videogiochi del 1983 portò perdite di oltre 280 milioni di USD, costringendo Mattel a vendere i propri asset.<br><br><strong>Eredità</strong><br><br>L'Intellivision avviò la prima guerra delle console nella storia del settore e dimostrò che il pubblico desiderava esperienze più complesse di quelle offerte dall'hardware esistente. Il disco direzionale influenzò il design dei controller per intere generazioni, e PlayCable rimane il primo servizio di distribuzione digitale di giochi tramite TV via cavo. INTV Corporation continuò la produzione fino al 1990. Il marchio fu acquisito da Atari nel maggio 2024, e Intellivision Sprint — una console moderna con controller a disco e uscita HDMI — era prevista per il 2025. IGN classificò l'Intellivision al 14° posto nella sua classifica di tutti i tempi delle console.",
         "release": 1979,
+        "models": [
+            {
+                "name": "Intellivision",
+                "year": 1979
+            },
+            {
+                "name": "Intellivision II",
+                "year": 1982
+            },
+            {
+                "name": "INTV System III",
+                "year": 1985
+            }
+        ],
         "cpu": {
             "cores": "1C",
             "tdp": "~10W",
@@ -384,7 +462,7 @@
         ],
         "image": "assets/images/consoles/intellivision.webp",
         "memory": {
-            "capacity": "1456 bytes",
+            "capacity": "1456 byte",
             "bus": "16-bit",
             "bandwidth": "N/A",
             "type": "RAM"
@@ -407,15 +485,16 @@
     {
         "id": "microvision",
         "release": 1979,
+        "models": [],
         "cpu": {
             "frequency": "100 kHz",
             "proces_nm": "N/A",
-            "architecture": "Intel 8021 / TI TMS1100 (on cartridge)",
+            "architecture": "Intel 8021 / TI TMS1100 (sulla cartuccia)",
             "tdp": "1 W / 110 mW",
             "cores": "1C"
         },
         "memory": {
-            "capacity": "64 bytes",
+            "capacity": "64 byte",
             "bus": "8-bit",
             "bandwidth": "N/A",
             "type": "RAM"
@@ -444,7 +523,7 @@
             "architecture": "LCD direct"
         },
         "storage": {
-            "type": "ROM Cartridge",
+            "type": "Cartuccia ROM",
             "interface": "ROM",
             "speed": "N/A"
         },
@@ -474,7 +553,7 @@
         "gpu": {
             "frequency": "1.79 MHz",
             "architecture": "ANTIC/GTIA",
-            "units": "Custom",
+            "units": "Personalizzato",
             "tflops": "N/A",
             "capabilities": "Giocatore/missile"
         },
@@ -489,7 +568,7 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Cartuccia"
         },
         "name": "Atari 5200",
         "technologies": {
@@ -524,6 +603,16 @@
             "proces_nm": "N/A"
         },
         "release": 1982,
+        "models": [
+            {
+                "name": "4-Port",
+                "year": 1982
+            },
+            {
+                "name": "2-Port",
+                "year": 1983
+            }
+        ],
         "dimensions": {
             "width_mm": 381,
             "height_mm": 101.6,
@@ -539,7 +628,7 @@
             "hdr": "N/A"
         },
         "storage": {
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "interface": "ROM",
             "speed": "N/A"
         },
@@ -548,10 +637,10 @@
             "vrr": false,
             "other": "Porte arcade",
             "ray_tracing": false,
-            "backwards_compatibility": "Atari 2600 (adapter)"
+            "backwards_compatibility": "Atari 2600 (adattatore)"
         },
         "gpu": {
-            "units": "Custom",
+            "units": "Personalizzato",
             "tflops": "N/A",
             "capabilities": "32 sprite",
             "architecture": "TMS9918A",
@@ -568,6 +657,7 @@
             "cores": "1C"
         },
         "release": 1982,
+        "models": [],
         "id": "colecovision",
         "advantages": [
             "Conversioni arcade fedeli all'originale",
@@ -615,6 +705,7 @@
             "capacity": "1 KB"
         },
         "release": 1982,
+        "models": [],
         "cpu": {
             "frequency": "1.5 MHz",
             "architecture": "Motorola 68A09",
@@ -633,12 +724,12 @@
         },
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "interface": "ROM"
         },
         "output_video": {
-            "resolution": "Vector (no pixels)",
-            "refresh": "Analog",
+            "resolution": "Vettoriale (senza pixel)",
+            "refresh": "Analogico",
             "upscaling": "N/A",
             "hdr": "N/A"
         },
@@ -646,8 +737,8 @@
         "generation": 2,
         "gpu": {
             "frequency": "N/A",
-            "architecture": "Vector display",
-            "units": "CRT vector",
+            "architecture": "Display vettoriale",
+            "units": "CRT vettoriale",
             "tflops": "N/A",
             "capabilities": "Grafica vettoriale"
         },
@@ -669,7 +760,7 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Cartuccia"
         },
         "technologies": {
             "other": "Famicom Disk System, D-pad, Rigoroso controllo di qualità della libreria",
@@ -682,7 +773,7 @@
             "frequency": "5.37 MHz",
             "architecture": "PPU",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizzato",
             "capabilities": "64 sprite"
         },
         "manufacturer": "Nintendo",
@@ -715,6 +806,16 @@
             "cores": "1C"
         },
         "release": 1983,
+        "models": [
+            {
+                "name": "HVC-001",
+                "year": 1983
+            },
+            {
+                "name": "AV Famicom",
+                "year": 1993
+            }
+        ],
         "id": "famicom",
         "dimensions": {
             "width_mm": 150,
@@ -726,7 +827,7 @@
     {
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni '80, Sega era un'azienda ben riconosciuta nel settore arcade, con titoli di successo nelle sale giochi. Tuttavia, il mercato arcade stava entrando in un evidente declino e le aziende cercavano nuove direzioni. Sotto la guida di Hayao Nakayama, Sega decise di trasferire la propria competenza hardware arcade a una console domestica, entrando così in un nuovo segmento — le console domestiche — contro Nintendo, che stava già preparando il Famicom.<br><br><strong>Sviluppo della Console</strong><br><br>L'SG-1000 fu progettata con componenti standard, una scelta chiara per il controllo dei costi e la produzione rapida. La configurazione includeva il processore Zilog Z80A a 3,58 MHz, il VDP Texas Instruments TMS9918A, 1 KB di RAM di sistema e 16 KB di VRAM. La console offriva una risoluzione di 256×192, 16 colori e fino a 32 sprite. Il suono era gestito dal chip SN76489AN. La piattaforma supportava due formati di archiviazione: cartucce ROM e Sega My Card, quest'ultima richiedente l'accessorio Card Catcher. La libreria includeva titoli arcade adattati, compreso il primo gioco di Yuji Naka.<br><br><strong>Lancio</strong><br><br>L'SG-1000 entrò sul mercato il 15 luglio 1983 — lo stesso giorno del Famicom di Nintendo — al prezzo di 15.000 yen. Le stime interne di Sega erano caute, ma il risultato iniziale superò le aspettative: circa 160.000 unità vendute nel primo anno, rispetto a una previsione di 50.000. Il lancio simultaneo con il Famicom trasformò il debutto dell'SG-1000 in uno scontro diretto fin dal primo giorno, una battaglia che Sega non aveva vinto.<br><br><strong>Impatto sul Mercato</strong><br><br>Sebbene il vantaggio tecnico fosse dalla parte di Nintendo, l'SG-1000 dimostrò che Sega poteva costruire un prodotto rilevante per il pubblico domestico. La presenza ufficiale rimase concentrata in Giappone, con distribuzione limitata in alcuni mercati esterni e la comparsa di cloni compatibili. Commercialmente, il sistema non riuscì a eguagliare la forza del Famicom, e le critiche puntavano alle capacità grafiche più limitate e alla libreria meno visibile. Tuttavia, i risultati diedero all'azienda la fiducia necessaria per continuare a investire nell'hardware consumer.<br><br><strong>Eredità</strong><br><br>L'SG-1000 aprì la strada di Sega nel mercato delle console domestiche e pose le basi tecnologiche dirette del Master System. La progressione hardware — SC-3000, SG-1000 II, Mark III — trasformò l'SG-1000 in un vero punto di partenza per le generazioni Sega che seguirono, culminando con il successo dell'era Mega Drive. Per la storia dell'azienda, l'SG-1000 rimane il momento del debutto che rese possibile la fase di maturità hardware negli anni successivi.",
         "storage": {
-            "type": "Cartridge + Sega My Card",
+            "type": "Cartuccia + Sega My Card",
             "interface": "ROM",
             "speed": "N/A"
         },
@@ -747,7 +848,7 @@
         "generation": 3,
         "gpu": {
             "capabilities": "256×192, 16 colori, 32 sprite",
-            "units": "Custom",
+            "units": "Personalizzato",
             "tflops": "N/A",
             "architecture": "Texas Instruments TMS9918A",
             "frequency": "10.74 MHz"
@@ -772,6 +873,20 @@
             "Nessun supporto hardware per lo scorrimento in background"
         ],
         "release": 1983,
+        "models": [
+            {
+                "name": "SG-1000",
+                "year": 1983
+            },
+            {
+                "name": "SG-1000 II",
+                "year": 1984
+            },
+            {
+                "name": "Mark III",
+                "year": 1985
+            }
+        ],
         "cpu": {
             "tdp": "~5W",
             "cores": "1C",
@@ -789,6 +904,16 @@
     },
     {
         "release": 1985,
+        "models": [
+            {
+                "name": "NES (Front Loader)",
+                "year": 1985
+            },
+            {
+                "name": "NES-101 (Top Loader)",
+                "year": 1993
+            }
+        ],
         "cpu": {
             "frequency": "1.79 / 1.66 MHz",
             "proces_nm": "2.0 µm",
@@ -808,7 +933,7 @@
             "bus": "8-bit",
             "bandwidth": "N/A",
             "type": "RAM + VRAM + sprite RAM",
-            "capacity": "2 KB RAM + 2 KB VRAM + 256 bytes sprite RAM"
+            "capacity": "2 KB di RAM + 2 KB di VRAM + 256 byte di RAM sprite"
         },
         "disadvantages": [
             "Il connettore a 72 pin era soggetto a difetti",
@@ -817,8 +942,8 @@
             "Master System offriva hardware di qualità superiore"
         ],
         "storage": {
-            "type": "Cartridge + Famicom Disk System",
-            "interface": "ROM + proprietary 3-inch floppy disk",
+            "type": "Cartuccia + Famicom Disk System",
+            "interface": "ROM + floppy disk proprietario da 3 pollici",
             "speed": "N/A"
         },
         "technologies": {
@@ -838,7 +963,7 @@
         "generation": 3,
         "gpu": {
             "capabilities": "256×240, 54 colori, max. 25 simultanei",
-            "units": "Custom",
+            "units": "Personalizzato",
             "tflops": "N/A",
             "frequency": "5.37 MHz",
             "architecture": "Ricoh 2C02"
@@ -858,7 +983,7 @@
             "architecture": "VDP (basato su TMS9918, Modalità 4)",
             "frequency": "10.74 MHz",
             "capabilities": "256×192, 32 colori simultanei su 64, 64 sprite",
-            "units": "Custom",
+            "units": "Personalizzato",
             "tflops": "N/A"
         },
         "technologies": {
@@ -869,8 +994,8 @@
         },
         "name": "Sega Master System",
         "storage": {
-            "type": "Cartridge + Sega Card",
-            "interface": "ROM + card",
+            "type": "Cartuccia + Sega Card",
+            "interface": "ROM + scheda",
             "speed": "N/A"
         },
         "output_video": {
@@ -882,6 +1007,16 @@
         "history": "<strong>Contesto Storico</strong><br><br>A metà degli anni '80, il NES di Nintendo aveva rapidamente guadagnato dominanza sui mercati nordamericano e giapponese dopo il crollo nordamericano dei videogiochi del 1983. Sega, con la SG-1000 e la Mark III lanciate in Giappone, cercava di conquistare i mercati occidentali con una console tecnicamente superiore. Le politiche di licenza esclusiva di Nintendo limitavano gli sviluppatori terzi, creando un'opportunità per Sega di attrarre studi insoddisfatti e consumatori che volevano alternative.<br><br><strong>Sviluppo della Console</strong><br><br>Il Master System proveniva dalla linea SG-1000, con il vero punto di partenza nella Mark III, lanciata in Giappone il 20 ottobre 1985. Il VDP progettato internamente, basato sul design TMS9918 e esteso in Modalità IV, offriva una risoluzione di 256×192 con 32 colori simultanei da una palette di 64 — più ricca del NES. Il sistema gestiva fino a 64 sprite con un limite di 8 per riga. Il suono standard proveniva dall'SN76489, mentre la variante giapponese poteva aggiungere l'FM YM2413 per una firma audio nettamente superiore. La console supportava cartucce ROM e Sega Card, un formato compatto più economico. Periferiche insolite includevano il Light Phaser e i SegaScope 3-D Glasses.<br><br><strong>Lancio</strong><br><br>Nel 1986, Sega riprogettò la piattaforma per il mercato americano con il nome Master System, con un design visivo orientato all'elettronica moderna. La confezione con griglia bianca era memorabile, ma l'impatto di marketing rimase al di sotto delle aspettative. Nel 1987, i diritti di distribuzione negli USA furono trasferiti a Tonka — un'azienda senza esperienza nell'elettronica — il che rallentò la localizzazione di titoli importanti e indebolì il posizionamento commerciale della piattaforma. In Europa e in Brasile, una distribuzione locale efficiente produsse risultati molto migliori.<br><br><strong>Impatto sul Mercato</strong><br><br>Sebbene l'hardware del Master System fosse tecnicamente superiore al NES, le vendite in Giappone e Nord America rimasero deboli a causa delle politiche Nintendo che limitavano il supporto degli sviluppatori terzi. La console si costruì una forte identità in Europa e soprattutto in Brasile, dove il rapporto con Tectoy la trasformò in un fenomeno duraturo con una produzione prolungata a lungo termine. Il tasto Pausa posizionato sulla console — e non sul controller — rimane una decisione di design criticata nell'uso quotidiano.<br><br><strong>Eredità</strong><br><br>Il Master System rimane una piattaforma essenziale per comprendere la transizione di Sega dall'arcade alle console domestiche. La longevità eccezionale in Brasile — dove la console fu prodotta e venduta per decenni interi — dimostra che il successo commerciale dipende tanto dalla distribuzione e dall'adattamento locale quanto dalla qualità hardware. La console preparò il terreno tecnico e commerciale per il successo dell'era Mega Drive.",
         "id": "sega-master-system",
         "release": 1985,
+        "models": [
+            {
+                "name": "Master System",
+                "year": 1986
+            },
+            {
+                "name": "Master System II",
+                "year": 1990
+            }
+        ],
         "cpu": {
             "cores": "1C",
             "tdp": "~5W",
@@ -926,8 +1061,8 @@
         "name": "Atari 7800",
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge",
-            "interface": "ROM (with Atari digital signature for 7800 mode)"
+            "type": "Cartuccia",
+            "interface": "ROM (con firma digitale Atari per la modalità 7800)"
         },
         "output_video": {
             "upscaling": "N/A",
@@ -939,7 +1074,7 @@
         "generation": 3,
         "gpu": {
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizzato",
             "capabilities": "100 sprite, 256 colori, 25 colori per linea",
             "architecture": "MARIA",
             "frequency": "7.16 MHz"
@@ -964,10 +1099,16 @@
             "capacity": "4 KB"
         },
         "release": 1986,
+        "models": [
+            {
+                "name": "7800",
+                "year": 1986
+            }
+        ],
         "cpu": {
             "tdp": "~5W",
             "cores": "1C",
-            "frequency": "1.79 MHz (1.19 MHz in 2600 mode)",
+            "frequency": "1.79 MHz (1.19 MHz in modalità 2600)",
             "proces_nm": "N/A",
             "architecture": "Atari SALLY (6502 personalizzato)"
         },
@@ -984,7 +1125,7 @@
             "bus": "8-bit",
             "type": "RAM + MMU",
             "bandwidth": "N/A",
-            "capacity": "8 KB RAM; up to 2 MB addressable"
+            "capacity": "8 KB di RAM; fino a 2 MB indirizzabili"
         },
         "disadvantages": [
             "Il lancio ritardato in Occidente ha ridotto l'impatto commerciale.",
@@ -1001,6 +1142,24 @@
         "image": "assets/images/consoles/pc-engine.webp",
         "id": "pc-engine",
         "release": 1987,
+        "models": [
+            {
+                "name": "PC Engine",
+                "year": 1987
+            },
+            {
+                "name": "PC Engine Duo",
+                "year": 1991
+            },
+            {
+                "name": "PC Engine LT",
+                "year": 1991
+            },
+            {
+                "name": "PC Engine Duo-R",
+                "year": 1994
+            }
+        ],
         "cpu": {
             "proces_nm": "N/A",
             "architecture": "HuC6280 (derivato da MOS 6502/WDC 65C02)",
@@ -1013,7 +1172,7 @@
         "manufacturer": "NEC/Hudson",
         "gpu": {
             "capabilities": "8 KB di RAM; fino a 2 MB indirizzabili",
-            "units": "Dual 16-bit GPU",
+            "units": "GPU dual a 16 bit",
             "tflops": "N/A",
             "architecture": "HuC6270 (VDC) + HuC6260 (VCE)",
             "frequency": "7.16 MHz"
@@ -1033,19 +1192,19 @@
         "output_video": {
             "upscaling": "N/A",
             "hdr": "N/A",
-            "resolution": "256×224 up to 512×240",
+            "resolution": "256×224 fino a 512×240",
             "refresh": "60 Hz"
         },
         "dimensions": {
             "models": [
                 {
-                    "label": "PC Engine (Japan, HE-SYSTEM)",
+                    "label": "PC Engine (Giappone, HE-SYSTEM)",
                     "width_mm": 135,
                     "height_mm": 36,
                     "depth_mm": 135
                 },
                 {
-                    "label": "TurboGrafx-16 (North America)",
+                    "label": "TurboGrafx-16 (Nord America)",
                     "width_mm": 140,
                     "height_mm": 36,
                     "depth_mm": 230
@@ -1079,6 +1238,20 @@
         ],
         "id": "sega-genesis",
         "release": 1988,
+        "models": [
+            {
+                "name": "Genesis / Mega Drive",
+                "year": 1989
+            },
+            {
+                "name": "Genesis 2 / Mega Drive 2",
+                "year": 1993
+            },
+            {
+                "name": "Genesis 3",
+                "year": 1998
+            }
+        ],
         "cpu": {
             "cores": "1C",
             "tdp": "~10W",
@@ -1093,7 +1266,7 @@
             "frequency": "7.6 MHz",
             "architecture": "VDP (Yamaha), derivato da System 16",
             "capabilities": "Tavolozza di 512 colori; 61 colori simultanei",
-            "units": "Custom",
+            "units": "Personalizzato",
             "tflops": "N/A"
         },
         "name": "Sega Genesis",
@@ -1105,7 +1278,7 @@
         },
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge + Sega CD (add-on)",
+            "type": "Cartuccia + Sega CD (espansione)",
             "interface": "ROM / CD-ROM"
         },
         "output_video": {
@@ -1141,7 +1314,7 @@
         "manufacturer": "Nintendo",
         "generation": 4,
         "gpu": {
-            "architecture": "Custom LCD",
+            "architecture": "LCD personalizzato",
             "frequency": "N/A",
             "units": "N/A",
             "tflops": "N/A",
@@ -1149,7 +1322,7 @@
         },
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "interface": "ROM"
         },
         "technologies": {
@@ -1185,6 +1358,20 @@
         "image": "assets/images/consoles/game-boy.webp",
         "id": "game-boy",
         "release": 1989,
+        "models": [
+            {
+                "name": "Game Boy",
+                "year": 1989
+            },
+            {
+                "name": "Game Boy Pocket",
+                "year": 1996
+            },
+            {
+                "name": "Game Boy Light",
+                "year": 1998
+            }
+        ],
         "cpu": {
             "tdp": "~0.5W",
             "cores": "1C",
@@ -1213,6 +1400,16 @@
             "frequency": "4 MHz (media 3,6 MHz)"
         },
         "release": 1989,
+        "models": [
+            {
+                "name": "Lynx I",
+                "year": 1989
+            },
+            {
+                "name": "Lynx II",
+                "year": 1991
+            }
+        ],
         "id": "atari-lynx",
         "advantages": [
             "Primo dispositivo portatile con schermo LCD a colori retroilluminato",
@@ -1237,11 +1434,11 @@
             "hdr": "N/A",
             "upscaling": "N/A",
             "refresh": "60 Hz",
-            "resolution": "160×102 color LCD (3.5\")"
+            "resolution": "LCD a colori 160×102 (3.5\")"
         },
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "interface": "ROM"
         },
         "technologies": {
@@ -1253,7 +1450,7 @@
         "name": "Atari Lynx",
         "gpu": {
             "frequency": "16 MHz",
-            "architecture": "Custom Suzy (16-bit CMOS)",
+            "architecture": "Suzy personalizzato (CMOS a 16 bit)",
             "capabilities": "Ridimensionamento, rotazione e distorsione degli sprite",
             "tflops": "N/A",
             "units": "N/A"
@@ -1286,28 +1483,28 @@
         "gpu": {
             "capabilities": "64 sprite",
             "tflops": "N/A",
-            "units": "Custom",
+            "units": "Personalizzato",
             "frequency": "10.74 MHz",
             "architecture": "VDP (SMS)"
         },
         "manufacturer": "Sega",
         "generation": 4,
         "output_video": {
-            "resolution": "160×144 color",
+            "resolution": "160×144 a colori",
             "refresh": "60 Hz",
             "hdr": "N/A",
             "upscaling": "N/A"
         },
         "name": "Sega Game Gear",
         "technologies": {
-            "backwards_compatibility": "SMS (adapter)",
+            "backwards_compatibility": "SMS (adattatore)",
             "ray_tracing": false,
             "vrr": false,
             "other": "Colore retroilluminato"
         },
         "storage": {
             "interface": "ROM",
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "speed": "N/A"
         },
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni '90, il Game Boy di Nintendo dominava il mercato portatile con una quota schiacciante, nonostante il suo schermo monocromatico. Sega, fortemente presente nel mercato delle console domestiche con la Genesis, non aveva ancora nessun dispositivo portatile. Atari Lynx aveva lanciato il primo handheld a colori nel 1989 ma non era riuscito a minacciare il Game Boy. Sega decise di entrare nel mercato portatile con una console che avrebbe offerto l'esperienza del Master System in formato portatile con schermo a colori — un argomento forte sulla carta.<br><br><strong>Sviluppo della Console</strong><br><br>Il Game Gear fu progettato come versione portatile del Master System: il processore Zilog Z80 a 3,579 MHz, 8 KB di RAM e il VDP ispirato all'SMS producevano 160×144 pixel a colori con 4.096 colori disponibili. Lo schermo LCD da 3,5 pollici era retroilluminato — un vantaggio visibile rispetto allo schermo non illuminato del Game Boy. Un adattatore opzionale consentiva di eseguire le cartucce originali del Master System, espandendo immediatamente la libreria disponibile di centinaia di titoli esistenti.<br><br><strong>Lancio</strong><br><br>Il Game Gear fu lanciato nell'ottobre 1990 in Giappone e nel 1991 in Nord America e in Europa a un prezzo di circa 150 USD — più accessibile del Lynx ma più costoso del Game Boy. Titoli esclusivi come Sonic Triple Trouble, Columns e Gunstar Heroes dimostrarono la qualità della piattaforma. L'adattatore TV consentiva di collegare il Game Gear a un televisore, trasformandolo temporaneamente in una console domestica.<br><br><strong>Impatto sul Mercato</strong><br><br>Il Game Gear vendette oltre 11 milioni di unità — una performance rispettabile ma incomparabile con i 118+ milioni del Game Boy. Il problema fondamentale era il consumo energetico: sei batterie AA fornivano solo 3–5 ore di gioco rispetto alle 15–30 ore del Game Boy. Le grandi dimensioni e il peso significativo ostacolavano la portabilità. Sega dominava il segmento delle console domestiche con la Genesis, ma non riuscì a replicare il suo successo nel segmento portatile.<br><br><strong>Eredità</strong><br><br>Il Game Gear rimane un classico caso di studio nel design industriale: l'hardware superiore non compensa l'autonomia della batteria deficitaria. La lezione è semplice — nei dispositivi portatili, l'efficienza energetica e la praticità contano più delle prestazioni grezze. L'adattatore per cartucce del Master System ha anche dimostrato il valore della compatibilità con le versioni precedenti come argomento di vendita.",
@@ -1320,6 +1517,7 @@
             "cores": "1C"
         },
         "release": 1990,
+        "models": [],
         "disadvantages": [
             "6 batterie AA, 3-5 ore",
             "Pesante e grande",
@@ -1354,7 +1552,7 @@
         },
         "storage": {
             "interface": "ROM (max 330 Mb, in seguito oltre 700 Mb)",
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "speed": "N/A"
         },
         "output_video": {
@@ -1367,13 +1565,23 @@
         "manufacturer": "SNK",
         "gpu": {
             "frequency": "12 MHz",
-            "architecture": "SNK Custom",
+            "architecture": "SNK personalizzato",
             "capabilities": "65.536 colori (3.840 simultanei), fino a 380 sprite, ridimensionamento in tempo reale",
             "tflops": "N/A",
             "units": "N/A"
         },
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni '90, le console domestiche — tra cui Super Nintendo e Sega Genesis — offrivano esperienze di gioco significativamente inferiori ai migliori titoli arcade dell'epoca. I porting arcade comportavano inevitabili compromessi grafici e di gameplay. SNK, un produttore di arcade con titoli di successo come Fatal Fury e Art of Fighting, decise di eliminare questo divario creando un sistema unico: hardware identico sia nel cabinet arcade (MVS) che nella console domestica (AES).<br><br><strong>Sviluppo della Console</strong><br><br>Il Neo Geo fu progettato in due formati complementari: MVS per gli operatori commerciali e AES per gli utenti domestici, entrambi utilizzando esattamente lo stesso hardware. La configurazione tecnica combinava un Motorola 68000 a 12 MHz con uno Zilog Z80 a 4 MHz per il suono. Il sistema operava a 320×224 con una palette di 65.536 colori, visualizzando fino a 3.840 simultaneamente, più fino a 380 sprite e ridimensionamento in tempo reale. Le cartucce raggiungevano inizialmente 330 Mb e successivamente oltre 700 Mb — dimensioni inimmaginabili per le altre console dell'epoca. Il Neo Geo era commercializzato come ‘24 bit’, riflettendo il bus dati grafico.<br><br><strong>Lancio</strong><br><br>Il Neo Geo AES fu lanciato in Giappone nel 1990, inizialmente concepito per il noleggio a causa degli elevati costi di produzione. La domanda di mercato lo trasformò rapidamente in una console premium. Il lancio negli USA a 649,99 USD, con giochi a 200–300 USD, definì chiaramente il posizionamento di lusso della piattaforma. Il successo dell'MVS nelle sale giochi sostenne l'ecosistema a lungo termine e giustificò i continui investimenti nello sviluppo.<br><br><strong>Impatto sul Mercato</strong><br><br>Il Neo Geo offriva ciò che nessun'altra console domestica poteva: una parità autentica tra arcade e casa. Le serie King of Fighters, Samurai Shodown, Fatal Fury e Metal Slug definirono il genere dei picchiaduro e l'azione 2D di alta qualità per un decennio. L'MVS ricevette supporto ufficiale fino al 2004. Il Neo Geo CD tentò di ridurre i costi del software attraverso il CD-ROM, ma l'unità a velocità singola produceva tempi di caricamento eccessivi. L'Hyper Neo Geo 64 non riuscì a realizzare la pianificata transizione al 3D.<br><br><strong>Eredità</strong><br><br>Il Neo Geo AES rimane il simbolo della console premium senza compromessi. Ha dimostrato che un pubblico specializzato pagherà significativamente di più per l'autenticità arcade. Il mercato dei collezionisti per il Neo Geo è cresciuto costantemente, con cartucce rare che raggiungono somme considerevoli. Il marchio è continuato con Neo Geo Mini e Arcade Stick Pro, e le serie SNK — Metal Slug, King of Fighters — continuano a essere pubblicate sulle piattaforme moderne.",
         "release": 1990,
+        "models": [
+            {
+                "name": "NEO·GEO AES",
+                "year": 1990
+            },
+            {
+                "name": "NEO·GEO Gold",
+                "year": 1994
+            }
+        ],
         "cpu": {
             "tdp": "~15W",
             "cores": "1C",
@@ -1411,6 +1619,20 @@
     {
         "id": "snes",
         "release": 1990,
+        "models": [
+            {
+                "name": "SNES",
+                "year": 1990
+            },
+            {
+                "name": "Super Famicom Jr.",
+                "year": 1996
+            },
+            {
+                "name": "SNES Jr.",
+                "year": 1997
+            }
+        ],
         "cpu": {
             "frequency": "1.79-3.58 MHz",
             "proces_nm": "1.0 µm",
@@ -1440,14 +1662,14 @@
         "generation": 4,
         "manufacturer": "Nintendo",
         "gpu": {
-            "architecture": "PPU (dual)",
+            "architecture": "PPU (doppia)",
             "frequency": "3.58 MHz",
             "capabilities": "Mode 7, 32.768 colori (256 simultanei), 128 sprite",
             "tflops": "N/A",
-            "units": "2 PPU chips"
+            "units": "2 chip PPU"
         },
         "storage": {
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "interface": "ROM",
             "speed": "N/A"
         },
@@ -1468,7 +1690,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "North America (SNES, SNS-001, 1991)",
+                    "label": "Nord America (SNES, SNS-001, 1991)",
                     "width_mm": 241,
                     "height_mm": 76,
                     "depth_mm": 190
@@ -1485,6 +1707,24 @@
     },
     {
         "release": 1991,
+        "models": [
+            {
+                "name": "CDi 210",
+                "year": 1991
+            },
+            {
+                "name": "CDi 450",
+                "year": 1994
+            },
+            {
+                "name": "CDi 550",
+                "year": 1991
+            },
+            {
+                "name": "CDi 605",
+                "year": 1991
+            }
+        ],
         "cpu": {
             "tdp": "~20W",
             "cores": "1C",
@@ -1522,10 +1762,10 @@
         "storage": {
             "speed": "1x",
             "type": "CD-ROM",
-            "interface": "CD-ROM Single Speed"
+            "interface": "CD-ROM a velocità singola"
         },
         "output_video": {
-            "resolution": "384×280 up to 768×560",
+            "resolution": "384×280 fino a 768×560",
             "refresh": "60 Hz",
             "upscaling": "N/A",
             "hdr": "N/A"
@@ -1533,7 +1773,7 @@
         "manufacturer": "Philips",
         "generation": 4,
         "gpu": {
-            "architecture": "Custom",
+            "architecture": "Personalizzato",
             "frequency": "N/A",
             "capabilities": "Da 384×280 a 768×560, 16,7 milioni di colori (32.768 simultanei)",
             "tflops": "N/A",
@@ -1549,6 +1789,24 @@
     },
     {
         "release": 1993,
+        "models": [
+            {
+                "name": "Panasonic FZ-1",
+                "year": 1993
+            },
+            {
+                "name": "Panasonic FZ-10",
+                "year": 1994
+            },
+            {
+                "name": "GoldStar 3DO",
+                "year": 1994
+            },
+            {
+                "name": "Sanyo TRY 3DO",
+                "year": 1993
+            }
+        ],
         "cpu": {
             "cores": "1C",
             "tdp": "~20W",
@@ -1586,7 +1844,7 @@
         "storage": {
             "speed": "2x (300 KB/s)",
             "type": "CD-ROM",
-            "interface": "CD-ROM double-speed"
+            "interface": "CD-ROM a doppia velocità"
         },
         "output_video": {
             "resolution": "640×480",
@@ -1615,7 +1873,7 @@
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni '90, Atari Corporation era in declino, con Atari Lynx sottoperformante e nessuna console domestica competitiva. Nintendo e Sega dominavano il mercato con SNES e Genesis. Il mercato si stava preparando per la transizione a una nuova generazione, e Atari vedeva una finestra di opportunità per lanciare la prima console a 64 bit prima che Sony o Sega fossero pronte.<br><br><strong>Sviluppo della Console</strong><br><br>Il Jaguar fu sviluppato da Flare Technology (Martin Brennan e John Mathieson) all'inizio degli anni '90. Il progetto avanzò così rapidamente che Atari cancellò la console Panther per concentrarsi esclusivamente sul Jaguar. Il sistema utilizzava cinque processori distribuiti su tre chip: Tom a 26,591 MHz conteneva una GPU RISC a 32 bit, un processore di oggetti a 64 bit e un Blitter a 64 bit; Jerry alla stessa frequenza includeva un DSP a 32 bit per suono stereo a 16 bit; Motorola 68000 a 13,295 MHz fungeva da gestore di sistema. Il bus dati a 64 bit giustificava la dichiarazione ‘64 bit”, sebbene i processori principali eseguissero istruzioni a 32 o 16 bit — una controversia immediata.<br><br><strong>Lancio</strong><br><br>Il Jaguar debuttò il 23 novembre 1993, a 249,95 USD, attraverso test di mercato a New York e San Francisco, seguiti dal lancio nazionale nel 1994. Il messaggio di marketing “Do the Math!” presentava il Jaguar come la prima console a 64 bit. IBM ricevette un contratto di produzione da 500 milioni di USD. Tempest 2000 era quasi universalmente considerato il miglior gioco della piattaforma, e Alien vs. Predator era il più venduto con 52.223 unità.<br><br><strong>Impatto sul Mercato</strong><br><br>La libreria era limitata a 63 titoli licenziati — 50 su cartuccia e 13 su CD. Molti titoli sembravano giochi a 16 bit, non riuscendo a dimostrare la potenza dell'hardware. L'architettura multi-chip estremamente complessa, i bug hardware e gli strumenti di sviluppo incompleti scoraggiarono i principali studi. L'assenza di sviluppatori come Capcom o Konami indebolì l'offerta. Nel 1995, il Jaguar deteneva praticamente lo 0% di quota di mercato nel segmento 32/64 bit. La produzione cessò nel novembre 1995.<br><br><strong>Eredità</strong><br><br>Nel 1999, Hasbro rilasciò i brevetti del Jaguar nel pubblico dominio, trasformandolo in una piattaforma aperta per l'homebrew. Oggi, la comunità attiva e l'emulazione moderna (BigPEmu) mantengono la piattaforma rilevante per i collezionisti. Il Jaguar rimane nella storia del settore come esempio delle conseguenze negative di un'architettura troppo complessa da programmare e di un lancio affrettato senza una libreria solida.",
         "storage": {
             "interface": "ROM / CD-ROM",
-            "type": "Cartridge + Jaguar CD (add-on)",
+            "type": "Cartuccia + Jaguar CD (espansione)",
             "speed": "N/A"
         },
         "technologies": {
@@ -1660,6 +1918,16 @@
             "Meno di 150.000 unità vendute, un fallimento commerciale totale."
         ],
         "release": 1993,
+        "models": [
+            {
+                "name": "Jaguar",
+                "year": 1993
+            },
+            {
+                "name": "Jaguar CD",
+                "year": 1995
+            }
+        ],
         "cpu": {
             "tdp": "~15W",
             "cores": "1C + 2 RISC",
@@ -1698,7 +1966,7 @@
         "manufacturer": "Sony",
         "generation": 5,
         "gpu": {
-            "architecture": "GPU custom",
+            "architecture": "GPU personalizzata",
             "frequency": "33.8 MHz",
             "units": "360.000 poligoni/s",
             "tflops": "N/A",
@@ -1724,6 +1992,16 @@
             "capacity": "2 MB RAM, 1 MB VRAM"
         },
         "release": 1994,
+        "models": [
+            {
+                "name": "PS1 (SCPH-1000)",
+                "year": 1994
+            },
+            {
+                "name": "PSone",
+                "year": 2000
+            }
+        ],
         "cpu": {
             "proces_nm": "0.8 µm",
             "architecture": "R3000A 32-bit RISC",
@@ -1735,13 +2013,13 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Original (SCPH-100x, Japan 1994 / SCPH-1001 NA 1995)",
+                    "label": "Originale (SCPH-100x, Giappone 1994 / SCPH-1001 Nord America 1995)",
                     "width_mm": 301,
                     "height_mm": 45,
                     "depth_mm": 189
                 },
                 {
-                    "label": "PSone (SCPH-101, slim 2000)",
+                    "label": "PSone (SCPH-101, slim, 2000)",
                     "width_mm": 193,
                     "height_mm": 40,
                     "depth_mm": 144
@@ -1782,12 +2060,22 @@
             "frequency": "28.6 MHz × 2"
         },
         "release": 1994,
+        "models": [
+            {
+                "name": "Saturn (oval)",
+                "year": 1994
+            },
+            {
+                "name": "Saturn 2 (round)",
+                "year": 1995
+            }
+        ],
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni '90, Sega dominava il mercato delle console a 16 bit con la Genesis, ma era sotto pressione immediata per la transizione a una nuova generazione. Sony stava preparando PlayStation, e il settore arcade stava evolvendo rapidamente verso la grafica 3D — Virtua Fighter (1993) aveva dimostrato che il pubblico richiedeva esperienze tridimensionali autentiche. Sega doveva rispondere con una console in grado di riprodurre a casa i titoli arcade 3D della propria lineup.<br><br><strong>Sviluppo della Console</strong><br><br>Il Saturn iniziò lo sviluppo nel 1992 sotto il coordinamento di Hideki Sato. Il progetto si concentrò inizialmente su un processore Hitachi SH-1, ma l'architettura fu espansa aggiungendo un secondo VDP per migliorare le prestazioni 2D. La decisione di utilizzare due processori RISC Hitachi SH-2 a 32 bit a 28,6 MHz aggiunse una complessità significativa. La configurazione finale includeva otto processori distribuiti su quattro sottosistemi: CPU, Video, Audio e CD-ROM — un'architettura difficile da programmare ma potente per il 2D. L'utilizzo di quadrilateri invece di triangoli come primitive grafiche di base creò difficoltà per i porting da altre piattaforme.<br><br><strong>Lancio</strong><br><br>Sega of America organizzò un lancio a sorpresa all'E3 1995, annunciando disponibilità immediata a 399 USD — quattro mesi prima del programma previsto. Sony rispose immediatamente: 299 USD per PlayStation. La decisione di Sega alienò i rivenditori non inclusi nel lancio limitato e lasciò gli sviluppatori terzi senza giochi preparati. La libreria di lancio era limitata a sei titoli Sega.<br><br><strong>Impatto sul Mercato</strong><br><br>Il Saturn vendette 9,26 milioni di unità a livello globale — significativamente meno di PlayStation. Tuttavia, la console dominò in Giappone, dove la cultura arcade era forte, e offriva porting arcade quasi perfetti da Capcom e SNK, supportati dalla cartuccia di espansione RAM da 4 MB. Titoli come NiGHTS into Dreams, Panzer Dragoon e Virtua Fighter 2 dimostrarono capacità uniche. L'assenza di un gioco Sonic 3D (Sonic X-treme fu cancellato nel 1997) fu ampiamente considerata un errore strategico critico.<br><br><strong>Eredità</strong><br><br>Il Saturn mantiene uno status di culto grazie alla sua notevole libreria di giochi 2D e sperimentali. Il controller Model 2 è considerato da molti uno dei migliori controller per console mai realizzati. L'introduzione dello stick analogico tramite il 3D Pad anticipò lo standard che sarebbe diventato universale. La comunità dedicata continua a celebrare la piattaforma per la sua originalità e la libreria di giochi di combattimento.",
         "gpu": {
             "frequency": "28.6 MHz",
             "architecture": "VDP1 (sprite/poligoni) + VDP2 (sfondi)",
             "capabilities": "Quadrilaterali come primitive di base, software VSD",
-            "units": "Dual video processors",
+            "units": "Due processori video",
             "tflops": "N/A"
         },
         "generation": 5,
@@ -1847,13 +2135,23 @@
             "cores": "1C"
         },
         "release": 1996,
+        "models": [
+            {
+                "name": "Nintendo 64",
+                "year": 1996
+            },
+            {
+                "name": "N64 (smoke grey)",
+                "year": 1998
+            }
+        ],
         "id": "nintendo-64",
         "history": "<strong>Contesto Storico</strong><br><br>A metà degli anni '90, PlayStation aveva radicalmente cambiato il mercato attraverso l'adozione del CD-ROM e l'attrazione dei principali studi. Nintendo, con il SNES prossimo al pensionamento, doveva rispondere con una console a 64 bit che dimostrasse la superiorità grafica 3D. Silicon Graphics (SGI), leader nel calcolo ad alte prestazioni, offriva la tecnologia giusta per portare la grafica dei supercomputer nei prodotti di consumo.<br><br><strong>Sviluppo della Console</strong><br><br>Nintendo 64 iniziò lo sviluppo nel 1993 con il nome in codice “Project Reality”, attraverso una partnership con SGI. L'architettura finale includeva il processore NEC VR4300 basato su MIPS R4300i a 93,75 MHz e il Reality Coprocessor a 62,5 MHz — un singolo chip che gestiva sia la grafica che l'audio. Il sistema includeva 4 MB di RDRAM espandibile a 8 MB tramite l'Expansion Pak, con architettura di memoria unificata. N64 fu la prima console con filtraggio trilineare nativo e anti-aliasing. La controversa decisione di restare con le cartucce ROM (invece del CD-ROM) offriva tempi di caricamento quasi inesistenti e protezione anti-pirateria, ma alienò i principali studi a causa degli elevati costi di produzione.<br><br><strong>Lancio</strong><br><br>N64 debuttò in Giappone il 23 giugno 1996, in Nord America il 29 settembre 1996 e in Europa il 1° marzo 1997. Super Mario 64 come titolo incluso fu pioniere del controllo della telecamera 3D e della navigazione negli spazi tridimensionali — un salto concettuale rispetto ai precedenti giochi 2D. Il controller con stick analogico standard e porta di espansione per Rumble Pak e Controller Pak ridefinì l'interazione con i giochi 3D.<br><br><strong>Impatto sul Mercato</strong><br><br>N64 vendette 32,93 milioni di unità a livello globale, dominando il mercato nordamericano ma perdendo contro PlayStation a livello mondiale. La libreria di 388 titoli era relativamente piccola ma di qualità eccezionalmente elevata: Super Mario 64 (11,62 milioni), The Legend of Zelda: Ocarina of Time, GoldenEye 007 (che rivoluzionò gli sparatutto su console), Mario Kart 64 e Perfect Dark. Square ed Enix migrarono verso Sony a causa delle limitazioni delle cartucce — una perdita significativa per il catalogo.<br><br><strong>Eredità</strong><br><br>N64 fu pioniera nel controllo della telecamera nei giochi 3D, nello stick analogico come standard, nel multiplayer locale a quattro giocatori e nell'audio a 16 bit a 44,1 kHz con Dolby Pro Logic. Ocarina of Time rimane uno dei giochi con il punteggio più alto nella storia del settore. La sua eredità continua attraverso l'emulazione moderna e l'hardware FPGA come Analogue 3D.",
         "output_video": {
             "upscaling": "N/A",
             "hdr": "N/A",
             "refresh": "60 Hz",
-            "resolution": "256×224 up to 640×480"
+            "resolution": "256×224 fino a 640×480"
         },
         "name": "Nintendo 64",
         "technologies": {
@@ -1863,8 +2161,8 @@
             "other": "Levetta analogica standard, 4 porte giocatore, audio a 16 bit 44,1 kHz, Dolby Pro Logic, formato 16:9"
         },
         "storage": {
-            "interface": "ROM (up to 64 MB)",
-            "type": "Cartridge (Game Paks)",
+            "interface": "ROM (fino a 64 MB)",
+            "type": "Cartuccia (Game Paks)",
             "speed": "~5 MB/s"
         },
         "gpu": {
@@ -1891,11 +2189,11 @@
             "tflops": "N/A",
             "units": "N/A",
             "frequency": "N/A",
-            "architecture": "Custom LCD"
+            "architecture": "LCD personalizzato"
         },
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "interface": "ROM"
         },
         "name": "Game Boy Color",
@@ -1908,12 +2206,13 @@
         "output_video": {
             "upscaling": "N/A",
             "hdr": "N/A",
-            "resolution": "160×144 color",
+            "resolution": "160×144 a colori",
             "refresh": "60 Hz"
         },
         "history": "<strong>Contesto Storico</strong><br><br>Alla fine degli anni '90, il Game Boy dominava il mercato portatile con una quota schiacciante, ma la concorrenza di Game Gear e Lynx aveva dimostrato che il pubblico voleva il colore. Il successo di Pokémon Rosso e Blu (1996) aveva creato una massiccia base di utenti Game Boy che ne chiedevano di più. Nintendo doveva rispondere con il colore senza abbandonare la base di utenti esistente — una delicata sfida di compatibilità.<br><br><strong>Sviluppo della Console</strong><br><br>Il Game Boy Color fu progettato come un'attenta evoluzione del Game Boy, non come una nuova piattaforma. Il processore Sharp LR35902 fu raddoppiato a 8,39 MHz rispetto ai 4,19 MHz dell'originale. La RAM aumentò a 32 KB, e una palette di 56 colori (32 simultanei) sostituì i toni verde-grigio. Le dimensioni dello schermo rimasero identiche a 160×144 pixel. La decisione cruciale fu la piena compatibilità con le versioni precedenti: tutti i giochi originali del Game Boy giravano su GBC, molti ricevendo miglioramenti automatici o specifici del colore.<br><br><strong>Lancio</strong><br><br>Il Game Boy Color fu lanciato nell'ottobre 1998 in Giappone e nel novembre 1998 in Nord America al prezzo di 79,99 USD. Pokémon Oro e Argento furono pubblicati contemporaneamente come esclusive GBC — una mossa strategica che garantì un'adozione immediata. La porta a infrarossi consentiva lo scambio di dati tra console senza cavo.<br><br><strong>Impatto sul Mercato</strong><br><br>Il Game Boy Color vendette oltre 32 milioni di unità proprie, portando il totale della linea Game Boy a oltre 118 milioni combinati. Pokémon Oro/Argento vendette oltre 23 milioni di copie. La compatibilità con le versioni precedenti permise agli utenti del Game Boy di adottare il GBC senza abbandonare i propri giochi esistenti — una decisione rara nel settore che premiò la fedeltà della base di utenti.<br><br><strong>Eredità</strong><br><br>Il Game Boy Color ha dimostrato che un'evoluzione graduale con compatibilità con le versioni precedenti è commercialmente più efficace di una rottura radicale. La lezione fu applicata nuovamente con il Game Boy Advance (2001), che mantenne la compatibilità con GBC e Game Boy. Pokémon Oro/Argento come killer app esclusivo ha dimostrato che un singolo titolo importante può validare una nuova piattaforma quasi istantaneamente.",
         "id": "game-boy-color",
         "release": 1998,
+        "models": [],
         "cpu": {
             "architecture": "Sharp LR35902",
             "proces_nm": "N/A",
@@ -1965,6 +2264,7 @@
             "Piccola biblioteca"
         ],
         "release": 1998,
+        "models": [],
         "cpu": {
             "tdp": "~1W",
             "cores": "1C",
@@ -1975,7 +2275,7 @@
         "id": "neo-geo-pocket",
         "history": "<strong>Contesto Storico</strong><br><br>Alla fine degli anni '90, il mercato portatile era dominato in modo schiacciante dal Game Boy Color. Nessun'altra azienda era riuscita a penetrare significativamente questo mercato. SNK, riconosciuta per la qualità arcade e il Neo Geo AES, voleva portare la qualità dei giochi di combattimento nel segmento portatile — una nicchia non coperta dal Game Boy, che non aveva mai eccelluto nei giochi di combattimento.<br><br><strong>Sviluppo della Console</strong><br><br>Il Neo Geo Pocket fu progettato attorno a un joystick a microswitch con una sensazione tattile distinta — una scelta deliberata rispetto al D-pad standard del Game Boy. Il processore Toshiba TLCS-900H a 6,144 MHz, 12 KB di RAM e una GPU personalizzata producevano 160×152 pixel monocromatici. Un'autonomia di oltre 30 ore con due batterie AA rappresentava un chiaro vantaggio rispetto al Game Gear.<br><br><strong>Lancio</strong><br><br>Il Neo Geo Pocket fu lanciato nel marzo 1998 in Giappone a 7.800 yen. Titoli esclusivi come King of Fighters R-1, Fatal Fury: First Contact e Samurai Shodown! costituivano l'attrazione principale. La console era monocromatica — una limitazione rispetto al Game Boy Color, già apparso sul mercato con uno schermo a colori.<br><br><strong>Impatto sul Mercato</strong><br><br>Il Neo Geo Pocket vendette circa 1,2 milioni di unità — una cifra modesta rispetto ai 118+ milioni della linea Game Boy. Lo schermo monocromatico pose la console in una posizione di immediato svantaggio rispetto al Game Boy Color, lanciato pochi mesi dopo. Il pubblico non fu convinto ad abbandonare l'ecosistema Nintendo per un'alternativa con una libreria limitata.<br><br><strong>Eredità</strong><br><br>Il Neo Geo Pocket rimase nella storia del settore come un prodotto dal design eccellente — il joystick a microswitch è elogiato dai collezionisti ancora oggi — ma con un timing sbagliato e il mercato sbagliato. SNK seguì rapidamente con il Neo Geo Pocket Color (1999), ma non riuscì a cambiare fondamentalmente l'equilibrio. Il joystick meccanico dell'NGP influenzò indirettamente il design di alcuni controller successivi e rimane una preferenza degli appassionati di giochi di combattimento.",
         "storage": {
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "interface": "ROM",
             "speed": "N/A"
         },
@@ -1987,7 +2287,7 @@
             "ray_tracing": false
         },
         "output_video": {
-            "resolution": "160×152 mono",
+            "resolution": "160×152 monocromatico",
             "refresh": "60 Hz",
             "upscaling": "N/A",
             "hdr": "N/A"
@@ -1996,7 +2296,7 @@
         "generation": 5,
         "gpu": {
             "frequency": "N/A",
-            "architecture": "Custom",
+            "architecture": "Personalizzato",
             "capabilities": "64 sprite",
             "tflops": "N/A",
             "units": "N/A"
@@ -2011,6 +2311,16 @@
     {
         "id": "sega-dreamcast",
         "release": 1998,
+        "models": [
+            {
+                "name": "Dreamcast",
+                "year": 1998
+            },
+            {
+                "name": "Dreamcast Divers 2000",
+                "year": 2000
+            }
+        ],
         "cpu": {
             "proces_nm": "180 nm",
             "architecture": "Hitachi SH-4",
@@ -2079,12 +2389,12 @@
         "output_video": {
             "hdr": "N/A",
             "upscaling": "N/A",
-            "resolution": "160×152 color",
+            "resolution": "160×152 a colori",
             "refresh": "60 Hz"
         },
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "interface": "ROM"
         },
         "name": "Neo Geo Pocket Color",
@@ -2098,7 +2408,7 @@
             "tflops": "N/A",
             "units": "N/A",
             "capabilities": "64 sprite",
-            "architecture": "Custom",
+            "architecture": "Personalizzato",
             "frequency": "N/A"
         },
         "generation": 5,
@@ -2129,6 +2439,7 @@
             "frequency": "6.144 MHz"
         },
         "release": 1999,
+        "models": [],
         "id": "neo-geo-pocket-color",
         "dimensions": {
             "width_mm": 125,
@@ -2164,9 +2475,23 @@
             "frequency": "3.072 MHz"
         },
         "release": 1999,
+        "models": [
+            {
+                "name": "WonderSwan",
+                "year": 1999
+            },
+            {
+                "name": "WonderSwan Color",
+                "year": 2000
+            },
+            {
+                "name": "SwanCrystal",
+                "year": 2002
+            }
+        ],
         "history": "<strong>Contesto Storico</strong><br><br>Alla fine degli anni '90, il mercato portatile giapponese era dominato dal Game Boy Color. Bandai, un importante produttore di giocattoli in Giappone, voleva entrare in questo mercato con un prodotto differenziato. Gunpei Yokoi — il creatore del Game Boy, che aveva lasciato Nintendo — progettò per Bandai un handheld radicale con doppio orientamento, fattore di forma ultra-sottile e consumo energetico minimo.<br><br><strong>Sviluppo della Console</strong><br><br>Il WonderSwan fu progettato da Gunpei Yokoi con la filosofia “meno è meglio”: il processore NEC V30MZ a 3,072 MHz, 16 KB di RAM e una GPU personalizzata producevano 224×144 pixel monocromatici. Le dimensioni ultra-sottili di 10,3 cm di larghezza, il design con orientamento ruotabile (verticale e orizzontale) e il funzionamento con una singola batteria AA per oltre 30 ore di autonomia definivano la proposta di valore. Il WonderSwan poteva essere tenuto verticalmente o orizzontalmente, con pulsanti su entrambi i lati — un'innovazione ergonomica.<br><br><strong>Lancio</strong><br><br>Il WonderSwan fu lanciato in Giappone nel marzo 1999 a 4.800 yen — più economico del Game Boy Color. I titoli esclusivi Bandai (inclusi i porting di Final Fantasy I e II, Gundam) erano la principale attrazione nel mercato giapponese. La console non fu mai lanciata ufficialmente al di fuori del Giappone.<br><br><strong>Impatto sul Mercato</strong><br><br>Il WonderSwan vendette oltre 3 milioni di unità in Giappone — una prestazione notevole per una console monocromatica nel 1999. Guadagnò una quota di mercato significativa nel mercato giapponese contro il Game Boy Color, impressionando per il prezzo accessibile e il design. La mancanza di localizzazione internazionale e la dominanza globale di Nintendo limitarono l'espansione oltre i confini del Giappone.<br><br><strong>Eredità</strong><br><br>Il WonderSwan rimane un esempio di design innovativo limitato da una strategia commerciale restrittiva. Il doppio orientamento — verticale e orizzontale — anticipò concetti che sarebbero stati adottati dal Nintendo DS e dalle versioni verticali dei dispositivi mobili moderni. WonderSwan Color (2000) e SwanCrystal (2002) seguirono, ma non riuscirono ad alterare fondamentalmente l'equilibrio del mercato portatile globale.",
         "gpu": {
-            "architecture": "Custom",
+            "architecture": "Personalizzato",
             "frequency": "N/A",
             "tflops": "N/A",
             "units": "N/A",
@@ -2189,7 +2514,7 @@
         },
         "storage": {
             "interface": "ROM",
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "speed": "N/A"
         },
         "dimensions": {
@@ -2221,11 +2546,21 @@
         "image": "assets/images/consoles/ps2.webp",
         "id": "playstation-2",
         "release": 2000,
+        "models": [
+            {
+                "name": "PS2 Fat",
+                "year": 2000
+            },
+            {
+                "name": "PS2 Slim",
+                "year": 2004
+            }
+        ],
         "cpu": {
             "architecture": "Emotion Engine",
             "proces_nm": "180 nm",
             "frequency": "294 MHz",
-            "cores": "8 units",
+            "cores": "8 unità",
             "tdp": "~50W"
         },
         "history": "<strong>Contesto Storico</strong><br><br>Alla fine degli anni '90, PlayStation 1 aveva dominato la generazione con oltre 102 milioni di unità. Sega Dreamcast, lanciata nel 1998, era già entrata nella sesta generazione. Nintendo stava preparando GameCube, Microsoft aveva annunciato Xbox, e il settore si stava preparando per una massiccia transizione. La chiave strategica di Sony non era solo una console più potente — ma un dispositivo multimediale che avrebbe rivoluzionato il salotto: PlayStation 2 con DVD integrato.<br><br><strong>Sviluppo della Console</strong><br><br>PS2 fu costruita attorno all'“Emotion Engine” — una CPU con otto unità di elaborazione a 294 MHz, con una potenza dichiarata di 6,2 gigaflop, abbastanza avanzata da essere temporaneamente classificata come hardware di livello militare in diversi paesi, inclusi gli Stati Uniti. La GPU Graphics Synthesizer a 147 MHz e 32 MB di RDRAM su un bus a 128 bit a 3,2 GB/s completavano un impressionante profilo tecnico. Sony integrò il chip grafico di PlayStation 1 come processore I/O, garantendo la compatibilità con le versioni precedenti per oltre 1.100 giochi PS1. Il lettore DVD offriva 4,7 GB per disco — un argomento decisivo rispetto al GD-ROM di Dreamcast e ai lettori DVD dedicati, molto più costosi nel 2000.<br><br><strong>Lancio</strong><br><br>PS2 debuttò in Giappone il 4 marzo 2000, in Nord America il 26 ottobre 2000 e in Europa il 24 novembre 2000. La domanda superò massicciamente l'offerta al lancio — Sony non riusciva a produrre abbastanza unità, creando code e liste d'attesa. Il prezzo di 299 USD includeva un lettore DVD completamente funzionale, più economico di qualsiasi lettore DVD dedicato sul mercato in quel momento. Gran Turismo 3, SSX e Dynasty Warriors furono i titoli di lancio definitivi.<br><br><strong>Impatto sul Mercato</strong><br><br>PS2 vendette circa 160 milioni di unità — la console domestica più venduta nella storia del settore. Dominò un intero decennio, competendo successivamente con Dreamcast, GameCube, Xbox e persino Xbox 360 e PS3 negli ultimi anni del suo ciclo di vita (2000–2013). Grand Theft Auto: San Andreas vendette 17,33 milioni di copie — il titolo più venduto della piattaforma. God of War, Shadow of the Colossus, Ico, Metal Gear Solid 2 e 3, Persona 3 e 4 definirono la maturità narrativa del medium. EyeToy introdusse il controllo tramite telecamera anni prima di Kinect e Wii.<br><br><strong>Eredità</strong><br><br>PS2 ha dimostrato che un lettore multimediale integrato può essere l'argomento decisivo nell'adozione delle console — un modello adottato in seguito da PS3 (Blu-ray) e Xbox One (multimedia hub). La produzione cessò ufficialmente il 4 gennaio 2013 — il ciclo di vita più lungo nella storia moderna delle console. La libreria di oltre 3.800 titoli rimane una delle più ricche e diverse nella storia dei videogiochi. PS2 è il parametro con cui si misura la dominanza di mercato nel settore delle console.",
@@ -2284,7 +2619,7 @@
             "tflops": "N/A",
             "capabilities": "128 sprite, rotazione",
             "frequency": "N/A",
-            "architecture": "Custom 2D"
+            "architecture": "2D personalizzato"
         },
         "generation": 6,
         "manufacturer": "Nintendo",
@@ -2296,7 +2631,7 @@
         },
         "storage": {
             "speed": "N/A",
-            "type": "Cartridge",
+            "type": "Cartuccia",
             "interface": "ROM"
         },
         "technologies": {
@@ -2333,6 +2668,20 @@
             "proces_nm": "N/A"
         },
         "release": 2001,
+        "models": [
+            {
+                "name": "GBA",
+                "year": 2001
+            },
+            {
+                "name": "GBA SP",
+                "year": 2003
+            },
+            {
+                "name": "GBA Micro",
+                "year": 2005
+            }
+        ],
         "dimensions": {
             "width_mm": 144.5,
             "height_mm": 82,
@@ -2353,8 +2702,8 @@
         },
         "storage": {
             "speed": "N/A",
-            "interface": "Proprietary",
-            "type": "GameCube Game Disc (8 cm, 1.5 GB)"
+            "interface": "Proprietario",
+            "type": "Disco di gioco GameCube (8 cm, 1.5 GB)"
         },
         "technologies": {
             "other": "WaveBird (RF), collegamento GBA, Game Boy Player",
@@ -2381,6 +2730,16 @@
             "frequency": "485 MHz"
         },
         "release": 2001,
+        "models": [
+            {
+                "name": "GameCube",
+                "year": 2001
+            },
+            {
+                "name": "Panasonic Q",
+                "year": 2001
+            }
+        ],
         "id": "nintendo-gamecube",
         "advantages": [
             "Prezzo di lancio competitivo (199 dollari)",
@@ -2414,7 +2773,7 @@
         "gpu": {
             "capabilities": "64 MB",
             "tflops": "~0.02 TFLOPS",
-            "units": "4 pipelines",
+            "units": "4 pipeline",
             "frequency": "233 MHz",
             "architecture": "NVIDIA NV2A"
         },
@@ -2448,6 +2807,16 @@
             "cores": "1C/1T"
         },
         "release": 2001,
+        "models": [
+            {
+                "name": "Xbox",
+                "year": 2001
+            },
+            {
+                "name": "Xbox Crystal",
+                "year": 2002
+            }
+        ],
         "disadvantages": [
             "Controller Duke - dimensioni enormi",
             "Dimensioni della console di grandi dimensioni",
@@ -2485,6 +2854,24 @@
             "cores": "2C"
         },
         "release": 2004,
+        "models": [
+            {
+                "name": "DS",
+                "year": 2004
+            },
+            {
+                "name": "DS Lite",
+                "year": 2006
+            },
+            {
+                "name": "DSi",
+                "year": 2008
+            },
+            {
+                "name": "DSi XL",
+                "year": 2009
+            }
+        ],
         "id": "nintendo-ds",
         "advantages": [
             "Doppio schermo con touch",
@@ -2513,17 +2900,17 @@
         "storage": {
             "speed": "N/A",
             "interface": "ROM",
-            "type": "Cartridge"
+            "type": "Cartuccia"
         },
         "name": "Nintendo DS",
         "technologies": {
             "backwards_compatibility": "GBA",
             "ray_tracing": false,
             "vrr": false,
-            "other": "Touch screen, Wi-Fi"
+            "other": "Touchscreen, Wi-Fi"
         },
         "gpu": {
-            "architecture": "Custom 3D",
+            "architecture": "3D personalizzato",
             "frequency": "67 MHz",
             "units": "N/A",
             "tflops": "N/A",
@@ -2574,6 +2961,28 @@
             "tdp": "~2W"
         },
         "release": 2004,
+        "models": [
+            {
+                "name": "PSP-1000",
+                "year": 2005
+            },
+            {
+                "name": "PSP-2000 Slim",
+                "year": 2007
+            },
+            {
+                "name": "PSP-3000",
+                "year": 2008
+            },
+            {
+                "name": "PSP Go",
+                "year": 2009
+            },
+            {
+                "name": "PSP Street",
+                "year": 2011
+            }
+        ],
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni 2000, Nintendo dominava il mercato portatile attraverso il Game Boy Advance, senza un concorrente serio per molti anni. Sony, dopo il massiccio successo di PlayStation 2, voleva estendere il marchio PlayStation al segmento portatile. L'obiettivo non era solo una console di gioco, ma un dispositivo multimediale completo — un “Walkman del 21° secolo” — che combinasse giochi, musica, foto e internet in un singolo dispositivo elegante.<br><br><strong>Sviluppo della Console</strong><br><br>La PSP fu progettata come dispositivo ad alte prestazioni: processore MIPS R4000 a 333 MHz, 32 MB di RAM (64 MB dalla versione PSP-2000) e una GPU Graphics Core a 166 MHz con capacità grafiche vicine a PlayStation 2. Il display LCD TFT widescreen da 4,3 pollici a 480×272 pixel in formato 16:9 era notevole per un dispositivo portatile nel 2004. Sony introdusse l'Universal Media Disc (UMD) — un formato ottico proprietario da 1,8 GB — come supporto di archiviazione principale. Wi-Fi, browser web NetFront e la funzione Remote Play completavano il pacchetto multimediale.<br><br><strong>Lancio</strong><br><br>La PSP fu lanciata in Giappone nel dicembre 2004 e in Nord America nel marzo 2005 al prezzo di 249,99 USD. I titoli di lancio includevano Ridge Racer, Spider-Man 2 e Metal Gear Acid. La piattaforma si evolse attraverso cinque modelli: PSP-1000 (originale), PSP-2000 Slim (19% più sottile, 33% più leggero), PSP-3000 (schermo migliorato), PSP Go (senza UMD, 16 GB di storage interno) e PSP-E1000 Street (economico, senza Wi-Fi).<br><br><strong>Impatto sul Mercato</strong><br><br>La PSP vendette oltre 80 milioni di unità — un considerevole successo commerciale, ma inferiore ai 154+ milioni del Nintendo DS. La libreria includeva titoli AAA: God of War: Chains of Olympus, Grand Theft Auto: Liberty City Stories, Metal Gear Solid: Peace Walker e Gran Turismo. La pirateria attraverso Custom Firmware colpì drasticamente i ricavi degli sviluppatori. La comparsa dell'iPhone (2007) cambiò fondamentalmente la percezione pubblica del gaming portatile, eliminando la necessità di un dispositivo dedicato per molti consumatori.<br><br><strong>Eredità</strong><br><br>La PSP ha dimostrato che l'esperienza della console domestica era possibile su un dispositivo portatile. Introdusse la convergenza multimediale su hardware dedicato al gaming e fu pioniera del Remote Play — lo streaming di giochi da PS3 a PSP. Le lezioni della PSP influenzarono direttamente PlayStation Vita (2011), che tentò di correggere gli errori strategici del predecessore.",
         "gpu": {
             "capabilities": "grafica in stile PS2",
@@ -2591,7 +3000,7 @@
             "resolution": "480×272 (16:9)"
         },
         "storage": {
-            "interface": "Optical + Memory Stick PRO Duo",
+            "interface": "Ottico + Memory Stick PRO Duo",
             "type": "UMD (1.8 GB)",
             "speed": "~2 MB/s"
         },
@@ -2626,7 +3035,7 @@
             "vrr": false,
             "other": "Kinect",
             "ray_tracing": false,
-            "backwards_compatibility": "Xbox (select)"
+            "backwards_compatibility": "Xbox (selezione)"
         },
         "storage": {
             "speed": "~100 MB/s",
@@ -2638,7 +3047,7 @@
             "architecture": "ATI Xenos",
             "capabilities": "Shader unificati, 10 MB di eDRAM",
             "tflops": "0.24 TFLOPS",
-            "units": "240 shaders"
+            "units": "240 shader"
         },
         "generation": 7,
         "manufacturer": "Microsoft",
@@ -2651,6 +3060,20 @@
             "frequency": "3.2 GHz"
         },
         "release": 2005,
+        "models": [
+            {
+                "name": "Xbox 360",
+                "year": 2005
+            },
+            {
+                "name": "Xbox 360 S",
+                "year": 2010
+            },
+            {
+                "name": "Xbox 360 E",
+                "year": 2013
+            }
+        ],
         "id": "xbox-360",
         "image": "assets/images/consoles/xbox360.webp",
         "advantages": [
@@ -2675,7 +3098,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Original (Xenon/Pro, 2005)",
+                    "label": "Originale (Xenon/Pro, 2005)",
                     "width_mm": 309,
                     "height_mm": 83,
                     "depth_mm": 258
@@ -2715,6 +3138,20 @@
             "bus": "64-bit"
         },
         "release": 2006,
+        "models": [
+            {
+                "name": "Wii",
+                "year": 2006
+            },
+            {
+                "name": "Wii Family Edition",
+                "year": 2011
+            },
+            {
+                "name": "Wii Mini",
+                "year": 2012
+            }
+        ],
         "cpu": {
             "proces_nm": "90 nm",
             "architecture": "IBM Broadway",
@@ -2789,6 +3226,20 @@
             "cores": "1 PPE + 7 SPE"
         },
         "release": 2006,
+        "models": [
+            {
+                "name": "PS3 Fat",
+                "year": 2006
+            },
+            {
+                "name": "PS3 Slim",
+                "year": 2009
+            },
+            {
+                "name": "PS3 Super Slim",
+                "year": 2012
+            }
+        ],
         "history": "<strong>Contesto Storico</strong><br><br>A metà degli anni 2000, PlayStation 2 aveva dominato un'intera generazione con oltre 160 milioni di unità. Sony entrava nella nuova generazione con un'ambizione tecnologica straordinaria: un processore rivoluzionario, il formato Blu-ray integrato e una piattaforma che avrebbe definito l'intrattenimento digitale per un decennio. Microsoft aveva lanciato Xbox 360 un anno prima, creando pressione per un rapido lancio di PS3. La guerra dei formati HD — Blu-ray contro HD DVD — offriva a Sony un'opportunità di vittoria attraverso la diffusione di PS3.<br><br><strong>Sviluppo della Console</strong><br><br>PlayStation 3 fu costruita attorno al processore Cell Broadband Engine — un investimento da 400 milioni USD, sviluppato in partnership con IBM e Toshiba. Cell includeva un nucleo Power Processing Element (PPE) a 3,2 GHz e sette Synergistic Processing Elements (SPE) attivi, raggiungendo 204,8 GFLOPS teorici. La GPU NVIDIA RSX “Reality Synthesizer”, 256 MB GDDR3 VRAM e 256 MB Rambus XDR DRAM completavano la configurazione. Il Blu-ray (50 GB per disco contro 8,5 GB DVD) offriva enorme capacità e posizionava PS3 come il lettore Blu-ray più economico sul mercato al lancio. L'architettura Cell si rivelò estremamente difficile da programmare, portando a versioni iniziali di giochi di terze parti inferiori a quelle su Xbox 360.<br><br><strong>Lancio</strong><br><br>PS3 fu lanciata in Giappone e Nord America nel novembre 2006 ai prezzi di 499 USD (20 GB) e 599 USD (60 GB) — i più alti nella storia delle console Sony. Sony vendeva in perdita a causa dei costi di Cell e Blu-ray. Le prime versioni includevano hardware di emulazione PS2 per piena compatibilità, rimosso successivamente per ragioni di costo. Uncharted: Drake’s Fortune (2007) definì l'identità della piattaforma per i giochi cinematici.<br><br><strong>Impatto sul Mercato</strong><br><br>PS3 vendette 87,4 milioni di unità a livello globale. Il Blu-ray vinse la guerra dei formati HD contro l'HD DVD, in parte grazie all'adozione di PS3. PlayStation Network offriva il multiplayer online gratuito rispetto a Xbox Live Gold. La violazione della sicurezza dell'aprile 2011 compromise 77 milioni di account e chiuse PSN per diverse settimane. The Last of Us (2013) spinse il confine narrativo dei videogiochi.<br><br><strong>Eredità</strong><br><br>PS3 vinse la guerra dei formati HD attraverso il Blu-ray e fu pioniera del modello di abbonamento PlayStation Plus con giochi gratuiti mensili — un concetto poi adottato dall'intera industria. Il processore Cell, sebbene inizialmente difficile da programmare, consentì esperienze grafiche notevoli una volta che gli sviluppatori impararono l'architettura. La libreria di esclusive — Uncharted, God of War III, The Last of Us — definisce ancora oggi gli standard per i giochi cinematici.",
         "gpu": {
             "units": "24 ROPs",
@@ -2820,7 +3271,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Original fat (CECHA/CECHB, 2006)",
+                    "label": "Originale Fat (CECHA/CECHB, 2006)",
                     "width_mm": 325,
                     "height_mm": 98,
                     "depth_mm": 274
@@ -2847,6 +3298,32 @@
     },
     {
         "release": 2011,
+        "models": [
+            {
+                "name": "3DS",
+                "year": 2011
+            },
+            {
+                "name": "3DS XL",
+                "year": 2012
+            },
+            {
+                "name": "2DS",
+                "year": 2013
+            },
+            {
+                "name": "New 3DS",
+                "year": 2014
+            },
+            {
+                "name": "New 3DS XL",
+                "year": 2014
+            },
+            {
+                "name": "New 2DS XL",
+                "year": 2017
+            }
+        ],
         "cpu": {
             "architecture": "ARM11 MPCore",
             "proces_nm": "40 nm",
@@ -2874,7 +3351,7 @@
             "Batteria scarica"
         ],
         "storage": {
-            "type": "Cartridge + SD",
+            "type": "Cartuccia + SD",
             "interface": "ROM",
             "speed": "N/A"
         },
@@ -2926,7 +3403,7 @@
     {
         "gpu": {
             "tflops": "N/A",
-            "units": "128 cores",
+            "units": "128 core",
             "capabilities": "grafica simile a quella della PS3",
             "architecture": "PowerVR SGX543MP4+",
             "frequency": "200 MHz"
@@ -2941,8 +3418,8 @@
         },
         "storage": {
             "speed": "N/A",
-            "type": "Game Card + Memory Card",
-            "interface": "Proprietary (up to 32GB)"
+            "type": "Game Card + scheda di memoria",
+            "interface": "Proprietario (fino a 32GB)"
         },
         "name": "PlayStation Vita",
         "technologies": {
@@ -2961,6 +3438,16 @@
             "frequency": "2 GHz"
         },
         "release": 2011,
+        "models": [
+            {
+                "name": "PS Vita (PCH-1000)",
+                "year": 2011
+            },
+            {
+                "name": "PS Vita Slim (PCH-2000)",
+                "year": 2013
+            }
+        ],
         "memory": {
             "capacity": "512 MB",
             "bus": "128-bit",
@@ -2983,7 +3470,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "PCH-1000 (original OLED, 2011 Japan / 2012 NA)",
+                    "label": "PCH-1000 (OLED originale, 2011 Giappone / 2012 Nord America)",
                     "width_mm": 183.6,
                     "height_mm": 85.1,
                     "depth_mm": 18.6
@@ -3029,9 +3516,19 @@
             "cores": "3C/3T"
         },
         "release": 2012,
+        "models": [
+            {
+                "name": "Wii U Basic",
+                "year": 2012
+            },
+            {
+                "name": "Wii U Deluxe",
+                "year": 2012
+            }
+        ],
         "history": "<strong>Contesto Storico</strong><br><br>All'inizio degli anni 2010, Wii stava perdendo il suo slancio commerciale — Nintendo aveva pubblicato meno software per la piattaforma e il pubblico casual era migrato verso smartphone e tablet. PlayStation 3 e Xbox 360 dominavano il segmento hardcore. Nintendo doveva lanciare una console HD — Wii non aveva mai avuto un'uscita HD nativa — che riconquistasse sia il pubblico hardcore mantenendo l'accessibilità che aveva definito Wii.<br><br><strong>Sviluppo della Console</strong><br><br>Wii U fu progettato attorno al Wii U GamePad — un controller con uno schermo touch da 6,2 pollici a 480p — come elemento centrale di differenziazione. La CPU IBM Espresso a 1,24 GHz, la GPU AMD GX2 a 550 MHz con 0,35 TFLOPS e 2 GB DDR3 RAM fornirono la prima console Nintendo con capacità HD nativa a 1080p. La compatibilità con i giochi e gli accessori Wii era completa sui modelli iniziali. Off-TV Play consentiva di continuare il gioco direttamente sul GamePad senza TV — una funzione apprezzata dagli utenti di famiglie con un unico televisore.<br><br><strong>Lancio</strong><br><br>Wii U fu lanciato in Nord America il 18 novembre 2012 ai prezzi di 299 USD (Basic) e 349 USD (Deluxe). Nintendo Land come titolo pack-in dimostrò le meccaniche di gameplay asimmetrico del GamePad. Il marketing confuso — molti consumatori credevano che il GamePad fosse un accessorio Wii, non una nuova console — comprometteva seriamente l'adozione iniziale.<br><br><strong>Impatto sul Mercato</strong><br><br>Wii U vendette circa 13,56 milioni di unità — un fallimento commerciale rispetto a Wii (101 milioni) e a PS4 e Xbox One dello stesso segmento. Il supporto di terze parti crollò drasticamente dopo il primo anno. Tuttavia, la libreria first-party includeva titoli fondamentali: Mario Kart 8, Splatoon, Super Mario Maker e Super Smash Bros. per Wii U. The Legend of Zelda: Breath of the Wild fungeva da ponte tra Wii U e Nintendo Switch, lanciato contemporaneamente su entrambe le piattaforme.<br><br><strong>Eredità</strong><br><br>Wii U rimane una piattaforma che ha testato idee importanti — Off-TV Play, gameplay asimmetrico, controllo touch su schermo secondario — che Nintendo ha raffinato e perfezionato in Nintendo Switch. La console dimostra che un marketing poco chiaro può distruggere un prodotto con idee valide. I titoli esclusivi first-party furono successivamente portati su Switch, convalidando la qualità del software anche se l'hardware non ottenne risultati commerciali.",
         "gpu": {
-            "units": "320 shaders",
+            "units": "320 shader",
             "tflops": "0.35 TFLOPS",
             "capabilities": "N/D",
             "architecture": "AMD GX2",
@@ -3077,7 +3574,7 @@
     {
         "output_video": {
             "upscaling": "Checkerboard (Pro)",
-            "hdr": "PS4 Pro only",
+            "hdr": "Solo PS4 Pro",
             "refresh": "60 Hz",
             "resolution": "1080p"
         },
@@ -3094,7 +3591,7 @@
             "other": "Orbis OS, Share Play, PS VR"
         },
         "gpu": {
-            "architecture": "Semi-custom AMD Radeon",
+            "architecture": "AMD Radeon semi-personalizzata",
             "frequency": "800 MHz",
             "capabilities": "Compute",
             "units": "18 CUs",
@@ -3108,9 +3605,23 @@
             "cores": "8C/8T",
             "frequency": "1.6 GHz",
             "proces_nm": "28 nm",
-            "architecture": "Semi-custom AMD Jaguar (APU)"
+            "architecture": "AMD Jaguar semi-personalizzato (APU)"
         },
         "release": 2013,
+        "models": [
+            {
+                "name": "PS4",
+                "year": 2013
+            },
+            {
+                "name": "PS4 Slim",
+                "year": 2016
+            },
+            {
+                "name": "PS4 Pro",
+                "year": 2016
+            }
+        ],
         "id": "playstation-4",
         "advantages": [
             "Una biblioteca enorme a basso costo",
@@ -3134,7 +3645,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Original (CUH-1000, 2013)",
+                    "label": "Originale (CUH-1000, 2013)",
                     "width_mm": 305,
                     "height_mm": 53,
                     "depth_mm": 275
@@ -3169,6 +3680,24 @@
             "proces_nm": "28 nm"
         },
         "release": 2013,
+        "models": [
+            {
+                "name": "Xbox One",
+                "year": 2013
+            },
+            {
+                "name": "Xbox One S",
+                "year": 2016
+            },
+            {
+                "name": "Xbox One X",
+                "year": 2017
+            },
+            {
+                "name": "Xbox One S All-Digital",
+                "year": 2019
+            }
+        ],
         "disadvantages": [
             "Tempi di caricamento lunghi a causa dell'HDD meccanico",
             "Non riceve più la maggior parte delle nuove uscite",
@@ -3206,7 +3735,7 @@
         "technologies": {
             "vrr": false,
             "other": "Ingresso HDMI, Kinect 2.0, Blu-ray 4K UHD (S/X)",
-            "backwards_compatibility": "Original Xbox + Xbox 360 (select)",
+            "backwards_compatibility": "Xbox originale + Xbox 360 (selezione)",
             "ray_tracing": false
         },
         "name": "Xbox One",
@@ -3219,7 +3748,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Xbox One (Day One / launch, 2013)",
+                    "label": "Xbox One (Day One / lancio, 2013)",
                     "width_mm": 333,
                     "height_mm": 79,
                     "depth_mm": 274
@@ -3247,6 +3776,20 @@
     {
         "id": "nintendo-switch",
         "release": 2017,
+        "models": [
+            {
+                "name": "Switch",
+                "year": 2017
+            },
+            {
+                "name": "Switch Lite",
+                "year": 2019
+            },
+            {
+                "name": "Switch OLED",
+                "year": 2021
+            }
+        ],
         "cpu": {
             "frequency": "1.02 GHz",
             "proces_nm": "20 nm",
@@ -3276,7 +3819,7 @@
         "generation": 8,
         "manufacturer": "Nintendo",
         "gpu": {
-            "frequency": "768 MHz (docked)",
+            "frequency": "768 MHz (in dock)",
             "architecture": "NVIDIA Maxwell",
             "capabilities": "N/D",
             "tflops": "0.4 TFLOPS",
@@ -3296,7 +3839,7 @@
         },
         "output_video": {
             "refresh": "60 Hz",
-            "resolution": "1080p via HDMI",
+            "resolution": "1080p tramite HDMI",
             "hdr": "N/A",
             "upscaling": "N/A"
         },
@@ -3304,7 +3847,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "HAC-001 (original, handheld mode, 2017)",
+                    "label": "HAC-001 (originale, modalità portatile, 2017)",
                     "width_mm": 239,
                     "height_mm": 102,
                     "depth_mm": 13.9
@@ -3328,22 +3871,22 @@
             "upscaling": "PSSR (PS5 Pro), metodi classici su PS5",
             "hdr": "HDR10",
             "refresh": "120 Hz",
-            "resolution": "4K (targeting 60-120 FPS), 8K in select cases"
+            "resolution": "4K (obiettivo 60-120 FPS), 8K in casi selezionati"
         },
         "storage": {
-            "type": "Custom NVMe SSD 825 GB/1 TB (PS5), 2 TB (PS5 Pro)",
+            "type": "SSD NVMe personalizzato 825 GB/1 TB (PS5), 2 TB (PS5 Pro)",
             "interface": "PCIe 4.0",
             "speed": "5,5 GB/s (grezzi), 8-9 GB/s effettivi (compressione)"
         },
         "name": "PlayStation 5",
         "technologies": {
             "ray_tracing": true,
-            "backwards_compatibility": "PS4 (over 99% of library)",
+            "backwards_compatibility": "PS4 (oltre il 99% del catalogo)",
             "vrr": true,
             "other": "Tempest 3D AudioTech, trigger aptici/adattivi DualSense, Wi-Fi 6/7"
         },
         "gpu": {
-            "units": "36 CUs (PS5), +45% performance on PS5 Pro",
+            "units": "36 CU (PS5), +45% di prestazioni su PS5 Pro",
             "tflops": "10.28 TFLOPS (PS5)",
             "capabilities": "Ray tracing avanzato (2-3x più veloce su Pro), PSSR",
             "architecture": "RDNA 2",
@@ -3355,11 +3898,29 @@
         "cpu": {
             "tdp": "~200W",
             "cores": "8C/16T",
-            "frequency": "up to 3.5 GHz (variable)",
+            "frequency": "fino a 3.5 GHz (variabile)",
             "proces_nm": "7 nm",
             "architecture": "AMD Zen 2"
         },
         "release": 2020,
+        "models": [
+            {
+                "name": "PS5",
+                "year": 2020
+            },
+            {
+                "name": "PS5 Digital Edition",
+                "year": 2020
+            },
+            {
+                "name": "PS5 Slim",
+                "year": 2023
+            },
+            {
+                "name": "PS5 Pro",
+                "year": 2024
+            }
+        ],
         "id": "playstation-5",
         "advantages": [
             "Compatibile in larga misura con la libreria di PS4",
@@ -3383,7 +3944,7 @@
         "dimensions": {
             "models": [
                 {
-                    "label": "Original disc edition (CFI-1000, vertical orientation, 2020)",
+                    "label": "Edizione originale con disco (CFI-1000, orientamento verticale, 2020)",
                     "width_mm": 104,
                     "height_mm": 390,
                     "depth_mm": 260
@@ -3431,6 +3992,12 @@
             "cores": "8C/16T"
         },
         "release": 2020,
+        "models": [
+            {
+                "name": "Xbox Series X",
+                "year": 2020
+            }
+        ],
         "history": "<strong>Contesto Storico</strong><br><br>Alla fine degli anni 2010, Xbox One aveva perso la battaglia di percezione contro PS4, nonostante eccellenti servizi come Xbox Game Pass e un'ampia compatibilità con le versioni precedenti. Microsoft voleva tornare in competizione con la console più potente della generazione, dimostrando che la potenza hardware conta e che il marchio Xbox può offrire le migliori specifiche tecniche disponibili.<br><br><strong>Sviluppo della Console</strong><br><br>Xbox Series X fu progettata attorno alle specifiche massime possibili al budget target: CPU AMD Zen 2 con 8 core a 3,8 GHz, GPU RDNA 2 con 52 CU a 1,825 GHz che fornisce 12 TFLOPS, 16 GB GDDR6 a 560 GB/s e SSD NVMe PCIe 4.0 a 2,4 GB/s. Questo posizionava Xbox Series X al di sopra di PS5 in TFLOPS (12 vs 10,28) ma con un SSD più lento. Quick Resume — ripresa istantanea di più giochi sospesi simultaneamente — era un'innovazione nell'esperienza utente senza equivalenti. Il design in formato torre di 156×151×301 mm ottimizzava il raffreddamento attraverso il flusso d'aria verticale.<br><br><strong>Lancio</strong><br><br>Xbox Series X fu lanciata il 10 novembre 2020 a 499 USD, contemporaneamente a Xbox Series S a 299 USD. Halo Infinite, il titolo anticipato come killer app del lancio, fu posticipato a dicembre 2021. Forza Horizon 5, Psychonauts 2 e i giochi Bethesda (dopo l'acquisizione da 7,5 miliardi USD) completarono successivamente il portfolio.<br><br><strong>Impatto sul Mercato</strong><br><br>Xbox Series X/S vendette 20–28 milioni di unità cumulative — meno di PS5 (50+ milioni). Xbox Game Pass crebbe fino a oltre 34 milioni di abbonati, generando entrate ricorrenti significative e cambiando il modello di consumo dei giochi. L'acquisizione di Activision Blizzard (68,7 miliardi USD, completata nel 2023) aggiunse Call of Duty, Warcraft e Diablo al portfolio Xbox Game Pass.<br><br><strong>Eredità</strong><br><br>Xbox Series X ha dimostrato che la potenza hardware grezza non garantisce la dominanza di mercato — i servizi, le esclusive e l'ecosistema contano di più per i consumatori. Game Pass ha vinto la battaglia dei servizi contro PlayStation Plus e ha ridefinito il modello di distribuzione dei videogiochi. Xbox continua a costruire su questa base con un catalogo in rapida espansione.",
         "gpu": {
             "tflops": "12 TFLOPS",
@@ -3522,6 +4089,16 @@
             "frequency": "3.6 GHz"
         },
         "release": 2020,
+        "models": [
+            {
+                "name": "Xbox Series S",
+                "year": 2020
+            },
+            {
+                "name": "Xbox Series S 1TB",
+                "year": 2023
+            }
+        ],
         "dimensions": {
             "width_mm": 151,
             "height_mm": 275,
@@ -3536,13 +4113,13 @@
         "gpu": {
             "frequency": "N/A",
             "architecture": "NVIDIA Ampere",
-            "units": "1.536 CUDA cores",
+            "units": "1.536 core CUDA",
             "tflops": "N/A",
             "capabilities": "Ray Tracing, DLSS, VRR"
         },
         "name": "Nintendo Switch 2",
         "technologies": {
-            "backwards_compatibility": "Nintendo Switch Gen 1",
+            "backwards_compatibility": "Nintendo Switch (1ª generazione)",
             "ray_tracing": true,
             "vrr": true,
             "other": "Joy-Con magnetici, GameChat (condivisione audio/video/schermo), motore di decompressione file, Wi-Fi 6, Bluetooth 5.2"
@@ -3554,7 +4131,7 @@
             "capacity": "256 GB"
         },
         "output_video": {
-            "resolution": "4K @ 60 fps (Docked via DLSS) / 1080p (Handheld)",
+            "resolution": "4K a 60 fps (in dock con DLSS) / 1080p (portatile)",
             "refresh": "120 Hz",
             "upscaling": "DLSS",
             "hdr": "HDR10"
@@ -3567,7 +4144,7 @@
             "Il prezzo degli schermi fa aumentare le aspettative sulla qualità"
         ],
         "memory": {
-            "bandwidth": "102 GB/s (docked), 68 GB/s (mobile)",
+            "bandwidth": "102 GB/s (in dock), 68 GB/s (portatile)",
             "type": "LPDDR5X",
             "bus": "N/A",
             "capacity": "12 GB"
@@ -3583,6 +4160,12 @@
         ],
         "id": "nintendo-switch-2",
         "release": 2025,
+        "models": [
+            {
+                "name": "Nintendo Switch 2",
+                "year": 2025
+            }
+        ],
         "cpu": {
             "frequency": "N/A",
             "proces_nm": "8 nm",

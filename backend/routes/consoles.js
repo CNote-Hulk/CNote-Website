@@ -128,6 +128,12 @@ router.put('/:id', authRequired, adminOnly, async (req, res) => {
 			`UPDATE consoles_translations SET data = $2 WHERE id = $1 AND lang = 'en' RETURNING data`,
 			[id, merged]
 		);
+		// `models` (variant names + years) is language-neutral, so the other
+		// language rows follow the EN edit instead of going stale.
+		await pool.query(
+			`UPDATE consoles_translations SET data = jsonb_set(data, '{models}', $2::jsonb) WHERE id = $1 AND lang <> 'en'`,
+			[id, JSON.stringify(rows[0].data.models || [])]
+		);
 		res.json({ success: true, console: rows[0].data });
 	} catch (err) {
 		console.error('PUT /api/consoles/:id error:', err);
