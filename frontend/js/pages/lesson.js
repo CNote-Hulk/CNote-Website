@@ -42,7 +42,9 @@ async function fetchCourseStructure() {
     if (!courseSlug) return null;
     const lang = getCurrentLang();
     try {
-        const res = await fetch(`${API_BASE_URL}/courses/${encodeURIComponent(courseSlug)}?lang=${encodeURIComponent(lang)}&upcoming=1`);
+        const _tok = localStorage.getItem('cn_token');
+        const res = await fetch(`${API_BASE_URL}/courses/${encodeURIComponent(courseSlug)}?lang=${encodeURIComponent(lang)}&upcoming=1`,
+            _tok ? { headers: { 'Authorization': 'Bearer ' + _tok } } : undefined);
         if (!res.ok) return null;
         const course = (await res.json()).course;
         // Not-yet-written lessons only matter for "is this really the end of the course?" (see

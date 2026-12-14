@@ -65,8 +65,58 @@ window.addEventListener('cn:language-changed', () => {
     document.querySelectorAll('[data-cta-key]').forEach(el => { el.textContent = tr(el.dataset.ctaKey); });
 });
 
+/* ── Private "Facultate" courses (2026-12-14) ──
+   GET /api/courses only returns a private course to its owner, so for everyone else this section never appears.
+   The heading is a tiny local map (not i18n.js) so no cache-bust cascade over the i18n importers is needed. */
+const FACULTATE_LABEL = { en: 'University', ro: 'Facultate', es: 'Universidad', fr: 'Université', it: 'Università', de: 'Universität' };
+
+function escHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+async function renderPrivateCourses() {
+    const token = localStorage.getItem('cn_token');
+    if (!token) return;
+    try {
+        const res = await fetch(`${API_BASE_URL}/courses`, { headers: { 'Authorization': 'Bearer ' + token } });
+        if (!res.ok) return;
+        const courses = ((await res.json()).courses || []).filter(c => c.category === 'facultate');
+        if (!courses.length) return;
+        const lang = I18nModule.getStoredLang();
+        const anchor = document.getElementById('curs');
+        if (!anchor) return;
+        const section = document.createElement('section');
+        section.className = 'section';
+        section.id = 'facultate';
+        section.innerHTML = `<div class="container">
+            <h2 class="section-title">🎓 ${escHtml(FACULTATE_LABEL[lang] || FACULTATE_LABEL.en)}</h2>
+            <div class="cards-grid">${courses.map(c => `
+                <div class="card" style="text-align: center;" data-course-slug="${escHtml(c.slug)}">
+                    <h3>${escHtml(c.icon || '📐')} ${escHtml(c.title)}</h3>
+                    <p>${escHtml(c.description)}</p>
+                    <div class="course-progress" data-course-progress-wrap style="margin-top: 1rem; display: none; text-align: left;">
+                        <div class="course-progress__meta" style="display:flex;justify-content:flex-end;margin-bottom:6px;">
+                            <span data-course-progress-label style="font-size:0.78rem;font-weight:600;color:var(--accent-color)"></span>
+                        </div>
+                        <div style="height:4px;background:rgba(var(--accent-rgb),0.12);border-radius:2px;overflow:hidden;">
+                            <div data-course-progress-fill style="width:0%;height:100%;background:var(--accent-color);border-radius:2px;transition:width 0.5s ease;"></div>
+                        </div>
+                    </div>
+                    <div class="course-cta-group">
+                        <a href="course.html?slug=${encodeURIComponent(c.slug)}" class="hero-button" data-course-cta>▶</a>
+                    </div>
+                </div>`).join('')}</div></div>`;
+        anchor.after(section);
+    } catch { /* ignore: the section is optional */ }
+}
+
+async function initLearnPage() {
+    await renderPrivateCourses();
+    await initCourseCardsProgress();
+}
+
 if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initCourseCardsProgress);
+    document.addEventListener('DOMContentLoaded', initLearnPage);
 } else {
-    initCourseCardsProgress();
+    initLearnPage();
 }
