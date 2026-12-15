@@ -220,6 +220,15 @@ descărcate, scripturi de o zi. **Nu** în `/tmp`, nu în scratchpad-ul sesiunii
 - Copiile de build care nu se pot face pe SSD (exFAT: fără symlink-uri, noexec — ex. ViceCity-Debugger/ARMSX2) stau
   tot aici, în `/root/Projects/<proiect>/build/`, nu în `/root/Documents`.
 
+### Nu testa tu pe dispozitivul lui Andrei — trimite-i notificare (Andrei, 2026-12-15)
+
+Andrei: „nu mai testa tu, consumi tokene; când e ceva de testat, îmi dai notificare pe telefon și testez eu”.
+Nu naviga prin aplicație/telefon/tabletă/emulator prin adb (`screencap`, `input tap`, `uiautomator`, lansări de
+aplicații, parcurs de ecrane) ca să verifici o modificare, decât dacă cere el explicit. Verifici ce se poate fără
+dispozitiv (compilare, teste unitare, randări locale ale figurilor/fișierelor), comiți + pushezi, apoi trimiți o
+**notificare pe telefon** (tool-ul `PushNotification`) cu ce are de testat, scurt: ce ecran, ce ar trebui să vadă.
+Instalarea unui build pe dispozitiv (`installDebug`) e în regulă dacă el a dat adb-ul; testarea în sine rămâne a lui.
+
 ### La finalul oricărui task
 
 - **Jurnal**: `03 Jurnal/YYYY-MM-DD.md` în `CNote-Hulk/Mind-Tree-Vault` — brut, detaliat, fără

@@ -1856,3 +1856,14 @@ figure.lesson-diagram svg { max-width: 100%; height: auto; }
 figure.lesson-diagram figcaption { font-size: 0.82rem; color: var(--text-gray); margin-top: 6px; }
 
 .lesson-source { opacity: 0.7; font-size: 0.8rem; }
+
+/* Matrices inside quiz text (⟦…⟧ → .qmx): grid in round brackets that flows with the text */
+.qmx { display: inline-flex; gap: 0.9em; position: relative; vertical-align: middle; padding: 0.25em 0.75em; margin: 0 0.15em; line-height: 1.35; font-variant-numeric: tabular-nums; }
+.qmx::before, .qmx::after { content: ''; position: absolute; top: 0; bottom: 0; width: 0.4em; border: 2px solid currentColor; }
+.qmx::before { left: 0; border-right: none; border-radius: 50% 0 0 50% / 50% 0 0 50%; }
+.qmx::after { right: 0; border-left: none; border-radius: 0 50% 50% 0 / 0 50% 50% 0; }
+/* determinant: straight bars */
+.qmx.det::before { border: none; border-left: 2px solid currentColor; border-radius: 0; width: 0; }
+.qmx.det::after { border: none; border-right: 2px solid currentColor; border-radius: 0; width: 0; }
+.qmx-col { display: flex; flex-direction: column; align-items: center; }
+figure.lesson-diagram.eq { margin: 0.5em 0; }

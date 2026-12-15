@@ -11,6 +11,42 @@ if (!lessonId) window.location.href = 'invata.html';
 let lessonData = null;
 let quizAnswers = {};
 let quizScore = null;
+
+// Quiz text is plain text; a matrix is written ⟦1 2; 3 4⟧ (cells split by spaces, or by commas when a cell has spaces)
+// and drawn as a real matrix. Everything else stays a text node (never innerHTML).
+function setMathText(el, str) {
+    const text = String(str ?? '');
+    el.textContent = '';
+    const re = /⟦([^⟧]*)⟧/g;
+    let last = 0, m;
+    while ((m = re.exec(text)) !== null) {
+        if (m.index > last) el.appendChild(document.createTextNode(text.slice(last, m.index)));
+        let body = m[1].trim();
+        const isDet = body.startsWith('|') && body.endsWith('|') && body.length > 1;
+        if (isDet) body = body.slice(1, -1);
+        const rows = body.split(';').map(r => r.trim());
+        const comma = rows.some(r => r.includes(','));
+        const grid = rows.map(r => (comma ? r.split(',') : r.split(/\s+/)).map(c => c.trim()));
+        const mx = document.createElement('span');
+        mx.className = isDet ? 'qmx det' : 'qmx';
+        mx.setAttribute('role', 'img');
+        mx.setAttribute('aria-label', (isDet ? 'determinant ' : 'matrice ') + rows.join('; '));
+        const cols = Math.max(...grid.map(r => r.length));
+        for (let j = 0; j < cols; j++) {
+            const col = document.createElement('span');
+            col.className = 'qmx-col';
+            grid.forEach(r => {
+                const cell = document.createElement('span');
+                cell.textContent = (r[j] ?? '').replace(/^-(?=\d)/, '\u2212');
+                col.appendChild(cell);
+            });
+            mx.appendChild(col);
+        }
+        el.appendChild(mx);
+        last = m.index + m[0].length;
+    }
+    if (last < text.length) el.appendChild(document.createTextNode(text.slice(last)));
+}
 let currentCourse = null;
 let currentLsnIdx = -1;
 
@@ -236,7 +272,7 @@ function renderQuiz(questions) {
 
         const question = document.createElement('p');
         question.className = 'lsn-quiz-question';
-        question.textContent = q.question;
+        setMathText(question, q.question);
 
         const optionsDiv = document.createElement('div');
         optionsDiv.className = 'lsn-quiz-options';
@@ -245,7 +281,7 @@ function renderQuiz(questions) {
             const btn = document.createElement('button');
             btn.className = 'lsn-quiz-option';
             btn.dataset.idx = i;
-            btn.textContent = String(opt);
+            setMathText(btn, opt);
             btn.addEventListener('click', () => handleAnswer(btn, card, q, questions.length));
             optionsDiv.appendChild(btn);
         });
@@ -257,7 +293,7 @@ function renderQuiz(questions) {
         if (q.explanation) {
             const explanation = document.createElement('div');
             explanation.className = 'lsn-quiz-explanation';
-            explanation.textContent = q.explanation;
+            setMathText(explanation, q.explanation);
             explanation.style.display = 'none';
             card.appendChild(explanation);
         }
