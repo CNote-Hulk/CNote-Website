@@ -12,11 +12,11 @@
  * API: backend/routes/shop.js.
  */
 import { AuthModule } from '../modules/auth.js?v=20261005';
-import { I18nModule } from '../modules/i18n.js?v=20261214d';
+import { I18nModule } from '../modules/i18n.js?v=20261216a';
 import { API_BASE_URL } from '../config.js';
 import { getConsoleById, getConsolesSorted, resolveImagePath } from '../data/data-loader.js';
 import { confirmModal } from '../utils/confirm-modal.js';
-import { MODEL_DIRECTORY_GROUPS } from '../data/console-models.js?v=20261127s';
+import { MODEL_DIRECTORY_GROUPS } from '../data/console-models.js?v=20261216a';
 
 const t = key => I18nModule.t(key);
 const SHIPPING_PRICE = { address: 25, easybox: 20 }; // = backend/utils/shipping.js

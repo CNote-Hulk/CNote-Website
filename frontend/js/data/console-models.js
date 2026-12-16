@@ -49,6 +49,9 @@ const PS3_ALL_FIRMWARE_VERSIONS = [
 ];
 
 export const MOD_OPTIONS = {
+    // PS2 (2026-12-16): CNote OS on a memory card first, the internal HDD second (Fat only, see below).
+    'PS2': { flashTypes: ['MEMORY CARD', 'HDD'], firmwareVersions: ['CNote OS 0.1'] },
+    'PS2 Slim': { flashTypes: ['MEMORY CARD'], firmwareVersions: ['CNote OS 0.1'] },
     'PS3': { flashTypes: ['NAND', 'NOR'], firmwareVersions: PS3_ALL_FIRMWARE_VERSIONS },
     'PS3 Slim': { flashTypes: ['NOR'], firmwareVersions: PS3_ALL_FIRMWARE_VERSIONS },
     'PS3 Super Slim': { flashTypes: ['NOR'], firmwareVersions: PS3_ALL_FIRMWARE_VERSIONS },
@@ -194,6 +197,9 @@ export function flashTypesForModel(consoleName, code) {
     const fallback = MOD_OPTIONS[consoleName]?.flashTypes || [];
     if (consoleName === 'PS3') {
         return PS3_FAT_NAND_CODES.includes(code) ? ['NAND'] : fallback.includes('NOR') ? ['NOR'] : fallback;
+    }
+    if (consoleName === 'PS2' && ['SCPH-10000', 'SCPH-15000', 'SCPH-18000'].includes(code)) {
+        return ['MEMORY CARD']; // PCMCIA slot, no expansion bay → no internal HDD
     }
     if (consoleName === 'PS3 Super Slim') {
         return PS3_SUPER_SLIM_EMMC_CODES.includes(code) ? ['eMMC'] : fallback;

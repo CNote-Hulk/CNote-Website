@@ -4,13 +4,13 @@
  * Vanilla ES module — no frameworks.
  */
 import { AuthModule } from '../modules/auth.js?v=20261005';
-import { I18nModule } from '../modules/i18n.js?v=20261214d';
+import { I18nModule } from '../modules/i18n.js?v=20261216a';
 import { API_BASE_URL } from '../config.js';
 import { confirmModal } from '../utils/confirm-modal.js';
 import { shareOrCopy } from '../utils/share.js';
 import { NO_IMAGE_PLACEHOLDER } from '../utils/no-image-placeholder.js';
 import { renderRetro } from '../modules/retro-hub.js?v=20261202e';
-import { consoleVariantList } from '../data/console-models.js?v=20261127s';
+import { consoleVariantList } from '../data/console-models.js?v=20261216a';
 
 /** Shorthand for I18nModule.t() */
 const t = (key) => I18nModule.t(key);

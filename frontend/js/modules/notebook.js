@@ -12,7 +12,7 @@
  * (/images/notebook/). Read-only, like the rest of My Space: everything user-supplied goes in
  * with textContent / element properties, never markup.
  */
-import { I18nModule } from './i18n.js?v=20261214d';
+import { I18nModule } from './i18n.js?v=20261216a';
 
 const CSS_HREF = '/css/components/notebook.css?v=20261210';
 const STORAGE_NONE = 'Fără HDD'; // ConsoleStorage.NONE in the app, stored as is

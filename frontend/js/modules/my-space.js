@@ -13,7 +13,7 @@
  * single interpolated string becomes someone else's script.
  */
 import { API_BASE_URL } from '../config.js';
-import { I18nModule } from './i18n.js?v=20261214d';
+import { I18nModule } from './i18n.js?v=20261216a';
 import { openImageViewer } from './image-viewer.js?v=20261126j';
 import { notebookShelf } from './notebook.js?v=20261210';
 

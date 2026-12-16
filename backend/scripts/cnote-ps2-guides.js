@@ -48,6 +48,12 @@ function step(heading, description) {
 	return { heading, description, image_url: '' };
 }
 
+function testedLine(code) {
+	return TESTED[code]
+		? `Tested on a real ${code}: yes.`
+		: `Tested on a real ${code}: not yet. Expected to work the same as the tested models, not confirmed.`;
+}
+
 function verifiedOn(code) {
 	if (TESTED[code]) {
 		return `Tested hands-on on a real ${TESTED[code]}: install, CNote Home, Games from USB and from disc, the in-game menu, CNote Link.`;
@@ -80,11 +86,11 @@ function memoryCardGuide(code, fam, line) {
 		step('What you get',
 			`CNote OS is our own system for the PS2, installed on a memory card. One program does it all: CNote Home, CNote Games (PS2 games from USB sticks, from discs and from a shared folder on your computer), File Manager, CNote Link (connects the console to your CNote account) and an in-game menu. No FreeMcBoot, OPL or uLaunchELF needed.`),
 		step('What you need',
-			`- A ${consoleName} ${code}.\n- A PS2 memory card (8 MB) with about 5 MB free. Back up your saves first if the card is full.\n- A USB stick, formatted as exFAT.\n- CNOTE.ELF, from ${DOWNLOAD_URL}.\n- One way to start CNOTE.ELF the first time (next step).`),
+			`- A ${consoleName} ${code}.\n- A PS2 memory card (8 MB) with about 6.5 MB free: CNote takes most of the card, about 1.5 MB stays free for saves. Back up your saves first if the card is full, or use a card just for CNote.\n- A USB stick, formatted as exFAT.\n- CNOTE.ELF, from ${DOWNLOAD_URL}.\n- One way to start CNOTE.ELF the first time (next step).`),
 		step('How to start CNOTE.ELF the first time',
-			`A PS2 that is not modded cannot start a program from a USB stick by itself, so CNOTE.ELF needs a way in, only once:\n\n- **Another PS2 that already has CNote.** Run CNOTE.ELF there, pick "Install for other console" and prepare your card for this model (step 6). Then move the card to this console.\n- **This console already has FreeMcBoot.** Start CNOTE.ELF from uLaunchELF / wLaunchELF on the USB stick (mass:/CNOTE.ELF). CNote installs over FreeMcBoot.`
+			`A PS2 that is not modded cannot start a program from a USB stick by itself, so CNOTE.ELF needs a way in, only once:\n\n- Another PS2 that already has CNote. Run CNOTE.ELF there, pick "Install for other console" and prepare your card for this model (step 6). Then move the card to this console.\n- This console already has FreeMcBoot. Start CNOTE.ELF from uLaunchELF / wLaunchELF on the USB stick (mass:/CNOTE.ELF). CNote installs over FreeMcBoot.`
 			+ (freeDvdBoot(code, fam)
-				? `\n- **FreeDVDBoot** also works on many ${code} consoles (it depends on the DVD Player version). We don't cover it here; look it up yourself if you want to use it.`
+				? `\n- FreeDVDBoot also works on many ${code} consoles (it depends on the DVD Player version). We don't cover it here; look it up yourself if you want to use it.`
 				: '')),
 		step('Prepare the USB stick',
 			`1. Format the stick as exFAT.\n2. Copy CNOTE.ELF to the root of the stick.\n3. For games: make a folder DVD (DVD games) and a folder CD (CD games) and put the .iso files in them. Games larger than 4 GB work on exFAT.`),
@@ -96,7 +102,7 @@ function memoryCardGuide(code, fam, line) {
 		step('CNote Home',
 			`From Home you reach Games, File Manager, CNote Link and Settings. Move with the D-pad, X to open, O to go back.`),
 		step('Play games',
-			`Open Games. Switch tabs at the top with L1/R1:\n- **USB**: the games from the stick's DVD and CD folders. Two sticks at once work too.\n- **DISC**: the PS2 disc in the drive.\n- **NET**: games from a shared folder on your computer (next step).\nPick a game and press X.`),
+			`Open Games. Switch tabs at the top with L1/R1:\n- USB: the games from the stick's DVD and CD folders. Two sticks at once work too.\n- DISC: the PS2 disc in the drive.\n- NET: games from a shared folder on your computer (next step).\nPick a game and press X.`),
 		step('In-game menu',
 			`While playing, press START + SELECT together: Resume, Restart game, Exit to CNote Home, Power off.`),
 		step('Optional: games from your computer (NET)',
@@ -110,7 +116,7 @@ function memoryCardGuide(code, fam, line) {
 
 	return {
 		title,
-		intro: `Install CNote OS on a memory card for the ${consoleName} ${code}: one program from a USB stick, no modchip, no third-party tools. Download: ${DOWNLOAD_URL}.`,
+		intro: `${testedLine(code)}\n\nInstall CNote OS on a memory card for the ${consoleName} ${code}: one program from a USB stick, no modchip, no third-party tools. Download: ${DOWNLOAD_URL}.`,
 		steps,
 	};
 }
