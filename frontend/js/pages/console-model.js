@@ -233,6 +233,15 @@ function initModelAdminEditButton() {
 
 // ── Shared read-view markup, used by both the disassembly tutorial and the
 // modding guide (either the single row, or whichever combo is selected). ──
+// Guide text is plain text; web addresses in it become links (2026-12-16 — the PS2 guides point to /download).
+// Runs on already-escaped text, and only http(s) addresses, so nothing else in the text turns into markup.
+function linkify(escaped) {
+    return escaped.replace(/https?:\/\/[^\s<>"']+[^\s<>"'.,;:!?)]/g, url => {
+        const external = !url.startsWith('https://consolenotebook.com');
+        return `<a href="${url}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''}>${url}</a>`;
+    });
+}
+
 function renderTutorialMarkup(data, { titleField, introField, stepsField }) {
     // Steps with a photo alternate text-left/image-right, image-left/text-right,
     // etc. (counted only across steps that actually have an image, so trailing
@@ -241,7 +250,7 @@ function renderTutorialMarkup(data, { titleField, introField, stepsField }) {
     // empty gutter down one side of the column.
     let mediaCount = 0;
     const stepsHtml = (data[stepsField] || []).map((s, i) => {
-        const desc = s.description ? `<p class="tutorial-step__desc">${escapeHtml(s.description)}</p>` : '';
+        const desc = s.description ? `<p class="tutorial-step__desc">${linkify(escapeHtml(s.description))}</p>` : '';
         let media;
         if (s.image_url) {
             mediaCount++;
@@ -264,7 +273,7 @@ function renderTutorialMarkup(data, { titleField, introField, stepsField }) {
 
     return `
         ${data[titleField] ? `<h2 class="tutorial-title">${escapeHtml(data[titleField])}</h2>` : ''}
-        ${data[introField] ? `<p class="tutorial-intro">${escapeHtml(data[introField])}</p>` : ''}
+        ${data[introField] ? `<p class="tutorial-intro">${linkify(escapeHtml(data[introField]))}</p>` : ''}
         <div class="tutorial-steps">${stepsHtml}</div>
     `;
 }

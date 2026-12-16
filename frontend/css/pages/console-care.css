@@ -1073,3 +1073,11 @@
     padding: 6px 12px;
     cursor: pointer;
 }
+
+/* Links in guide text (linkify() in console-model.js, 2026-12-16) */
+.tutorial-intro a,
+.tutorial-step__desc a {
+    color: var(--accent-color);
+    text-decoration: underline;
+    word-break: break-all;
+}
