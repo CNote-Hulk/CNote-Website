@@ -8,9 +8,9 @@
  */
 import { AuthModule } from './auth.js?v=20261005';
 import { AchievementsModule } from './achievements.js';
-import { I18nModule } from './i18n.js?v=20261216a';
+import { I18nModule } from './i18n.js?v=20261216b';
 import { shareOrCopy } from '../utils/share.js';
-import { certT, certName } from './cert-i18n.js?v=20261216a';
+import { certT, certName } from './cert-i18n.js?v=20261216b';
 
 // Labels of the learning cards (set here, in the six site languages, because the shared i18n keys of the old page
 // named other things: "Quizzes Completed" for an average score, "Courses Completed" for courses in progress...).

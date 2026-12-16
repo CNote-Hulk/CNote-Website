@@ -83,6 +83,7 @@ const devicesRoutes = require('./routes/devices');
 const remoteRoutes = require('./routes/remote');
 const playRoutes = require('./routes/play');
 const watchRelayRoutes = require('./routes/watch-relay');
+const downloadRoutes = require('./routes/downloads');
 
 /* ── Environment validation ── */
 
@@ -533,6 +534,7 @@ app.use('/api/devices', devicesRoutes);
 app.use('/api/remote', remoteRoutes);
 app.use('/api/play', playRoutes);
 app.use('/api/watch-relay', watchRelayRoutes);
+app.use('/api/downloads', downloadRoutes);
 
 /* ── Static files & redirects ── */
 
@@ -617,6 +619,11 @@ app.use(express.static(FRONTEND_ROOT));
 
 app.get('/', (req, res) => {
 	res.redirect(302, '/html/pages/index.html');
+});
+
+// /download — the CNote download page (linked from the PS2 modding guides).
+app.get('/download', (req, res, next) => {
+	serveHTMLWithNonce(req, res, next, path.join(FRONTEND_ROOT, 'html', 'pages', 'download.html'));
 });
 
 // Catch-all for /user/:username → serve user-profile.html (SPA-style route)
