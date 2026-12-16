@@ -48,94 +48,45 @@ function step(heading, description) {
 	return { heading, description, image_url: '' };
 }
 
-function testedLine(code) {
-	return TESTED[code]
-		? `Tested on a real ${code}: yes.`
-		: `Tested on a real ${code}: not yet. Expected to work the same as the tested models, not confirmed.`;
-}
+const TEXT = require('./cnote-ps2-guides.i18n');
+const LANGS = ['ro', 'es', 'fr', 'it', 'de']; // translations; English is the canonical row
 
-function verifiedOn(code) {
-	if (TESTED[code]) {
-		return `Tested hands-on on a real ${TESTED[code]}: install, CNote Home, Games from USB and from disc, the in-game menu, CNote Link.`;
-	}
-	const list = Object.values(TESTED).join(' and ');
-	return `CNote is tested hands-on on a real ${list}. ${code} is not tested on real hardware yet: CNote picks the install method from the console's BIOS, so it is expected to work the same way, but it is not confirmed. If something goes wrong, tell us on the forum with your model and BIOS version (shown in the installer).`;
-}
-
-function memoryCardGuide(code, fam, line) {
-	const consoleName = line === 'PS2' ? 'PS2 Fat' : 'PS2 Slim';
-	const title = `Installing CNote OS on a memory card — ${consoleName} ${code}`;
-
+function memoryCardGuide(code, fam, line, L) {
+	const p = { code, consoleName: line === 'PS2' ? L.consoleFat : L.consoleSlim, url: DOWNLOAD_URL };
+	const title = L.mcTitle(p);
 	if (fam === 'proto') {
-		return {
-			title,
-			intro: `In development. ${code} is one of the first PS2 models (BIOS 1.00/1.01), which needs its own install method. CNote does not install on it yet. This page will be updated when it does.`,
-			steps: [step('In development', `The memory card install for ${code} is not ready yet. Every other PS2 model from SCPH-18000 onwards is supported.`)],
-		};
+		return { title, intro: L.protoIntro(p), steps: [step(L.inDev, L.protoStep(p))] };
 	}
-
-	const boots = fam === 'slim90'
-		? `On a ${code} made from about 2008 (BIOS 2.30) CNote starts when you open the memory card in the PS2 Browser: turn the console on, go to Browser → the memory card with CNote, and CNote Home opens by itself. On an earlier ${code} (BIOS 2.20) CNote starts straight away when you turn the console on. The installer picks the right method for your BIOS by itself.`
-		: `Turn the console on with the card in either slot: CNote Home opens by itself, instead of the PS2 Browser.`;
-
-	const network = fam === 'fat'
-		? 'Needs the official Network Adaptor in the expansion bay and a network cable to your router.'
-		: 'Uses the console\'s built-in network port; plug a cable from it to your router.';
-
+	const tested = Object.values(TESTED).join(` ${L.and} `);
 	const steps = [
-		step('What you get',
-			`CNote OS is our own system for the PS2, installed on a memory card. One program does it all: CNote Home, CNote Games (PS2 games from USB sticks, from discs and from a shared folder on your computer), File Manager, CNote Link (connects the console to your CNote account) and an in-game menu. No FreeMcBoot, OPL or uLaunchELF needed.`),
-		step('What you need',
-			`- A ${consoleName} ${code}.\n- A PS2 memory card (8 MB) with about 6.5 MB free: CNote takes most of the card, about 1.5 MB stays free for saves. Back up your saves first if the card is full, or use a card just for CNote.\n- A USB stick, formatted as exFAT.\n- CNOTE.ELF, from ${DOWNLOAD_URL}.\n- One way to start CNOTE.ELF the first time (next step).`),
-		step('How to start CNOTE.ELF the first time',
-			`A PS2 that is not modded cannot start a program from a USB stick by itself, so CNOTE.ELF needs a way in, only once:\n\n- Another PS2 that already has CNote. Run CNOTE.ELF there, pick "Install for other console" and prepare your card for this model (step 6). Then move the card to this console.\n- This console already has FreeMcBoot. Start CNOTE.ELF from uLaunchELF / wLaunchELF on the USB stick (mass:/CNOTE.ELF). CNote installs over FreeMcBoot.`
-			+ (freeDvdBoot(code, fam)
-				? `\n- FreeDVDBoot also works on many ${code} consoles (it depends on the DVD Player version). We don't cover it here; look it up yourself if you want to use it.`
-				: '')),
-		step('Prepare the USB stick',
-			`1. Format the stick as exFAT.\n2. Copy CNOTE.ELF to the root of the stick.\n3. For games: make a folder DVD (DVD games) and a folder CD (CD games) and put the .iso files in them. Games larger than 4 GB work on exFAT.`),
-		step('Run the installer',
-			`Start CNOTE.ELF. The installer shows both memory card slots and what is on each card (CNote installed, free space). Pick the card with the D-pad and press X, then INSTALL → YES, INSTALL. Don't turn off the console or remove the card while it writes. If the card already has a system update (FreeMcBoot), it is replaced.`),
-		step('Optional: prepare a card for another console',
-			`In the installer, the third row ("FOR: This console") → X → pick the model the card is for (SCPH-9000x BIOS 2.30, Slim SCPH-7xxxx / early 9000x, Fat SCPH-5000x, Fat SCPH-18000 / 3000x-3900x). Then install as usual and put the card in that console.`),
-		step('Start CNote', boots),
-		step('CNote Home',
-			`From Home you reach Games, File Manager, CNote Link and Settings. Move with the D-pad, X to open, O to go back.`),
-		step('Play games',
-			`Open Games. Switch tabs at the top with L1/R1:\n- USB: the games from the stick's DVD and CD folders. Two sticks at once work too.\n- DISC: the PS2 disc in the drive.\n- NET: games from a shared folder on your computer (next step).\nPick a game and press X.`),
-		step('In-game menu',
-			`While playing, press START + SELECT together: Resume, Restart game, Exit to CNote Home, Power off.`),
-		step('Optional: games from your computer (NET)',
-			`${network}\n\nOn the computer: share a folder (for example PS2) with DVD and CD folders inside, the .iso files in them. Windows 10/11: folder → Properties → Sharing → Advanced Sharing; use a local account with a password. Linux: a Samba share.\n\nOn the USB stick, create CNOTE/SMB.TXT:\n\nserver=192.168.1.10\nshare=PS2\nuser=yourname\npassword=yourpassword\n\nserver is your computer's IP address (ipconfig on Windows). Then open Games → NET.`),
-		step('CNote Link',
-			`Open CNote Link from Home: it shows a 6-character code. In the CNote app, Settings → Connected consoles, enter the code. The console then shows up in your account with its model and BIOS, and your last played game.`),
-		step('Removing CNote',
-			`Run CNOTE.ELF, pick the card, UNINSTALL → YES, UNINSTALL. This removes CNote and the BOOT, APPS and SYS-CONF folders from the card. Your game saves stay.`),
-		step('Verified on', verifiedOn(code)),
+		step(L.hWhat, L.dWhat),
+		step(L.hNeed, L.dNeed(p)),
+		step(L.hFirst, L.dFirst + (freeDvdBoot(code, fam) ? L.dFirstDvd(p) : '')),
+		step(L.hStick, L.dStick),
+		step(L.hRun, L.dRun),
+		step(L.hOther, L.dOther),
+		step(L.hStart, fam === 'slim90' ? L.dStart90(p) : L.dStart),
+		step(L.hHome, L.dHome),
+		step(L.hPlay, L.dPlay),
+		step(L.hMenu, L.dMenu),
+		step(L.hNet, L.dNet({ ...p, network: fam === 'fat' ? L.netFat : L.netSlim })),
+		step(L.hLink, L.dLink),
+		step(L.hRemove, L.dRemove),
+		step(L.hVerified, TESTED[code] ? L.verifiedYes({ ...p, tested: TESTED[code] }) : L.verifiedNo({ ...p, tested })),
 	];
-
-	return {
-		title,
-		intro: `${testedLine(code)}\n\nInstall CNote OS on a memory card for the ${consoleName} ${code}: one program from a USB stick, no modchip, no third-party tools. Download: ${DOWNLOAD_URL}.`,
-		steps,
-	};
+	const testedLine = TESTED[code] ? L.testedYes(p) : L.testedNo(p);
+	return { title, intro: `${testedLine}\n\n${L.mcIntro(p)}`, steps };
 }
 
-function hddGuide(code) {
-	return {
-		title: `CNote OS for the internal HDD — PS2 Fat ${code}`,
-		intro: `In development. CNote OS will also install on an internal hard drive, with the console starting straight into CNote from the drive and games stored on it. Not available yet; for now use the memory card install.`,
-		steps: [
-			step('In development',
-				`The HDD version of CNote OS is being built and tested. It will need the official Network Adaptor in the expansion bay and an IDE hard drive (or a SATA drive with an adaptor). This page will get the full steps when it is ready.`),
-		],
-	};
+function hddGuide(code, L) {
+	return { title: L.hddTitle({ code }), intro: L.hddIntro, steps: [step(L.inDev, L.hddStep)] };
 }
 
-function guidesFor(code, line) {
+function guidesFor(code, line, lang = 'en') {
+	const L = TEXT[lang];
 	const fam = family(code, line);
-	const out = [{ flash_type: MC, ...memoryCardGuide(code, fam, line) }];
-	if (fam === 'fat') out.push({ flash_type: HDD, ...hddGuide(code) });
+	const out = [{ flash_type: MC, ...memoryCardGuide(code, fam, line, L) }];
+	if (fam === 'fat') out.push({ flash_type: HDD, ...hddGuide(code, L) });
 	return out.map(g => ({ ...g, firmware_version: VERSION }));
 }
 
@@ -151,7 +102,8 @@ async function main() {
 			const code = args[show + 1];
 			const m = models.find(r => r.code === code);
 			if (!m) throw new Error(`no PS2 model ${code}`);
-			for (const g of guidesFor(m.code, m.console)) {
+			const li = args.indexOf('--lang');
+			for (const g of guidesFor(m.code, m.console, li >= 0 ? args[li + 1] : 'en')) {
 				console.log(`\n=== ${g.flash_type} | ${g.firmware_version}\n# ${g.title}\n\n${g.intro}\n`);
 				g.steps.forEach((s, i) => console.log(`## ${i + 1}. ${s.heading}\n${s.description}\n`));
 			}
@@ -163,8 +115,8 @@ async function main() {
 			`SELECT model_code, flash_type, firmware_version FROM console_mod_tutorials WHERE model_code = ANY($1) ORDER BY model_code`, [codes]);
 		const { rows: oldTr } = await pool.query(
 			`SELECT count(*)::int AS n FROM console_mod_tutorials_translations t JOIN console_mod_tutorials m ON m.id = t.tutorial_id WHERE m.model_code = ANY($1)`, [codes]);
-		const fresh = models.flatMap(m => guidesFor(m.code, m.console).map(g => ({ code: m.code, ...g })));
-		console.log(`${models.length} PS2 models. Old guides to delete: ${old.length} (+ ${oldTr[0].n} translations). New guides: ${fresh.length} (${fresh.filter(g => g.flash_type === MC).length} memory card, ${fresh.filter(g => g.flash_type === HDD).length} HDD).`);
+		const fresh = models.flatMap(m => guidesFor(m.code, m.console).map(g => ({ code: m.code, console: m.console, ...g })));
+		console.log(`${models.length} PS2 models. Old guides to delete: ${old.length} (+ ${oldTr[0].n} translations). New guides: ${fresh.length} + ${fresh.length * LANGS.length} translations (${fresh.filter(g => g.flash_type === MC).length} memory card, ${fresh.filter(g => g.flash_type === HDD).length} HDD).`);
 		if (!args.includes('--apply')) {
 			console.log('Dry run. Add --apply to write.');
 			return;
@@ -175,10 +127,17 @@ async function main() {
 			await client.query('BEGIN');
 			await client.query(`DELETE FROM console_mod_tutorials WHERE model_code = ANY($1)`, [codes]);
 			for (const g of fresh) {
-				await client.query(
+				const { rows: [row] } = await client.query(
 					`INSERT INTO console_mod_tutorials (model_code, flash_type, firmware_version, title, intro, steps, updated_at)
-					 VALUES ($1, $2, $3, $4, $5, $6, NOW())`,
+					 VALUES ($1, $2, $3, $4, $5, $6, NOW()) RETURNING id`,
 					[g.code, g.flash_type, g.firmware_version, g.title, g.intro, JSON.stringify(g.steps)]);
+				for (const lang of LANGS) {
+					const t = guidesFor(g.code, g.console, lang).find(x => x.flash_type === g.flash_type);
+					await client.query(
+						`INSERT INTO console_mod_tutorials_translations (tutorial_id, lang, title, intro, steps, updated_at)
+						 VALUES ($1, $2, $3, $4, $5, NOW())`,
+						[row.id, lang, t.title, t.intro, JSON.stringify(t.steps)]);
+				}
 			}
 			await client.query('COMMIT');
 			console.log('Written.');
