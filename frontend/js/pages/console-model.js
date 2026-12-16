@@ -441,6 +441,9 @@ function createTutorialSection({ idPrefix, titleField, introField, stepsField })
 // Per-console-line label overrides so the UI says something that's actually
 // true instead of always reading "Flash type".
 const MOD_FLASH_FIELD_LABEL_OVERRIDES = {
+    // PS2 (2026-12-16): the guides are CNote OS on a memory card or on the HDD — a method, not a flash chip.
+    'PS2': 'mod_method_label',
+    'PS2 Slim': 'mod_method_label',
     'Xbox 360 S': 'mod_board_revision_label',
     'Xbox 360': 'mod_method_label',
     'Xbox (original)': 'mod_method_label',
@@ -471,6 +474,12 @@ const MOD_FLASH_FIELD_LABEL_OVERRIDES = {
     'New Nintendo 3DS': 'mod_method_label',
     'New Nintendo 3DS XL': 'mod_method_label',
     'New Nintendo 2DS XL': 'mod_method_label',
+};
+
+// Same idea for the second selector: on the PS2 it picks the CNote OS version, not a console firmware.
+const MOD_VERSION_FIELD_LABEL_OVERRIDES = {
+    'PS2': 'mod_software_label',
+    'PS2 Slim': 'mod_software_label',
 };
 
 function createModTutorialSection() {
@@ -512,6 +521,8 @@ function createModTutorialSection() {
 
         const overrideKey = MOD_FLASH_FIELD_LABEL_OVERRIDES[currentConsoleName];
         if (flashLabel) flashLabel.textContent = I18nModule.t(overrideKey || 'mod_flash_type_label');
+        const versionLabel = el('mod-version-field-label');
+        if (versionLabel) versionLabel.textContent = I18nModule.t(MOD_VERSION_FIELD_LABEL_OVERRIDES[currentConsoleName] || 'mod_firmware_version_label');
 
         const flashes = flashTypes();
         if (!flashes.includes(selectedFlash)) selectedFlash = flashes[0];
