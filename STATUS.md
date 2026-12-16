@@ -27,7 +27,7 @@ own notes.
 - The capstone uses only facts from the GH-023 service manual (power block code 1-468-758-21, regulators IC207/IC807/IC413/IC407/IC209, the eight fuses, the rail names) and says plainly what the manual pages we have do NOT give (exact power-block outputs, which rail each regulator feeds, what each fuse protects, IC209's role); it ends with a rail table (expected / test point / measured) to fill in on a working console.
 - Working files (translation dictionaries, builders, quiz JSON) are in `/root/Projects/CNote-Website/lessons/` on the tablet (not in the repo).
 - **Console Engineering now appears wherever the Starter Guide does** (`33146e55`): `routes/courses.js` progress returns `course_slug`/`course_title`; `home.js` shows both courses in My Courses, the progress panel, the continue card and the combined stats. App (`92acd3d` in CNote-Application): Home study log, Progress and My Courses show both courses.
-- **Next:** the 17 Deep Dive lessons (modules 8–13, still "Coming soon"); install/check the app build on a device; optional: port the website's stats page to the app (the app has no equivalent of `statistici.html`); decide server-side exam grading.
+- **Next:** the 17 Deep Dive lessons (modules 8–13, still "Coming soon"); decide server-side exam grading. (Corrected 2026-12-16 from the journal: the stats page is already in the app's Progress, 2026-12-14 night; the app build was installed.)
 
 ### Compare: Romanian/other-language console specs fixed (2026-12-14)
 - Live data comes from `consoles_translations` (not the JSON seeds). In the DB only `ro` was behind: ~160 English values, 5 `N/A` and 27 missing pros/cons were translated/added with compare-and-set `UPDATE`s (only rows still holding the old text). `en/de/es/fr/it` in the DB were already clean.
@@ -71,7 +71,7 @@ Two points where INDEX.md and STATUS.md disagreed were settled against the code 
 
 ### CNote Play — game-night sessions with a live leaderboard (2026-11-26)
 For playing with friends (and a planned event at ZBOR Hub Politehnica): `routes/play.js` (+ `play_sessions`, `play_events`), `play.html`/`play.js`/`play.css`, tests in `test/play.test.js`. A linked emulator (ArmSX2 "CNote Live", paired through `devices.js`) opens a session named after the game it starts and posts results; the public `play.html?s=<slug>` shows Arcade ladder (best fight reached of 8 in MK), Versus, Races (NFS U2) and vs-CPU boards plus a feed, refreshing every 4 s. One-tap emulator sign-in: `play.html?link=<code>` confirms the pairing with the browser's login.
-- Live on Railway (API answers). Not yet fed by a real emulator: the ArmSX2 build is untested on the device.
+- Live on Railway and **fed by the emulator** (corrected 2026-12-16 from the journal of 2026-12-02): a session opens by itself when a game starts in ArmSX2 (no "new session" form any more, site + app), live frame on the session page (`/api/play/s/:slug/frame`), redesigned session page ("fight card", notebook-sheet match list), automatic posts to Discord #game-nights (`services/discordPlay.js`, `DISCORD_PLAY_WEBHOOK` on Railway; `aa6372ee`).
 - Next (event): TV/projector mode, join by QR with a nickname (no account; minors), player queue, bracket, live quiz from the Starter Guide, maybe a "Gaming in your life" lesson (studies researched 2026-11-26).
 
 ### Console lines in collections + inventory conditions (2026-11-26, evening)
