@@ -45,7 +45,7 @@ own notes.
 - `lastGameCover` (`routes/users.js`) takes the 5 closest catalogue rows (similarity ≥ 0.45) and uses the first whose cover
   actually loads (`HEAD` on the libretro/IGDB/TGDB URL; mirrored R2 keys trusted). Title shown = closest row's. Cause: Crash
   Bandicoot: The Wrath of Cortex (game 27843) points at a libretro scan that is gone (404); Greatest Hits/Platinum rows load.
-- The catalogue row itself still has the broken key (shelves show the placeholder for it) — a data fix is still open.
+- **Fixed 2026-12-18:** `GET /api/games/:consoleId/cover/:gameId` now falls back to the same file on `raw.githubusercontent.com/libretro-thumbnails/<system>/master/…` when thumbnails.libretro.com 404s, and mirrors it into R2 (`utils/libretro.js`). The catalogue row keeps its own (normal-edition) libretro key — Platinum/Greatest Hits stay separate rows. To confirm in production once deployed: open the Crash cover on the PS2 page; the row's `cover_key` should flip to `game-covers/playstation-2/27843.png`.
 
 ### Collection replaces "owned consoles" (2026-11-27, evening)
 Andrei: every user shows exactly what they own — consoles, controllers, memory cards, how many, special editions — edited only in the app (Personal → Collection), and the profile follows from it.

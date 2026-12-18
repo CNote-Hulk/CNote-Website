@@ -13,6 +13,7 @@ const pool = require('../db');
 const { authRequired, authOptional } = require('../middleware/auth');
 const { publicUrlForKey, uploadBuffer } = require('../utils/objectStorage');
 
+const { githubFallbackUrlFor } = require('../utils/libretro');
 const router = express.Router();
 
 // Cover art provenance lives in the key itself rather than in a second column.
@@ -142,8 +143,18 @@ router.get('/:consoleId/cover/:gameId', async (req, res) => {
 			return res.redirect(302, publicUrlForKey(key));
 		}
 
-		const source = upstreamUrlFor(key);
-		const upstream = await fetch(source);
+		let source = upstreamUrlFor(key);
+		let upstream = await fetch(source);
+		if (!upstream.ok) {
+			// libretro's thumbnail host lags behind its GitHub repos: a scan can exist there and 404 here.
+			const fallback = githubFallbackUrlFor(key);
+			if (fallback) {
+				try {
+					const alt = await fetch(fallback);
+					if (alt.ok) { upstream = alt; source = fallback; }
+				} catch (_) { /* keep the original failure below */ }
+			}
+		}
 		if (!upstream.ok) return res.redirect(302, source);
 
 		const buffer = Buffer.from(await upstream.arrayBuffer());
