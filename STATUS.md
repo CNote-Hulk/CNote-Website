@@ -376,4 +376,4 @@ Nothing breaks if the app stays as it is (Gson ignores unknown JSON fields; ever
 ## 2026-12-21 — Facultate: Chimie și Știința materialelor pe programa reală; ecran separat în app
 - Done: materialele din `Download/` (telefon) pentru Chimie și SIM au venit; `chimie-generala` (#9) refăcut pe programa FIMM (10 module / 42 lecții / 210 quiz), `stiinta-materialelor` (#10) completat cu laboratoarele (9 / 29 / 145). Surse și loader în afara repo-ului: `/root/Projects/CNote-Website/facultate/`. App: cursurile de facultate au ecranul lor (`FacultateScreen`), deschis dintr-un card în Learn; build instalat pe telefon.
 - To test (Andrei): Learn → Facultate în app; lecțiile și figurile noi.
-- Next: Informatică, Desen tehnic, Comunicare, Engleză, Spaniolă — doar dacă dă materiale sau spune programa.
+- Next: Informatică, Desen tehnic, Comunicare, Spaniolă — doar dacă dă materiale sau spune programa. Engleza nu se face (fără sesiune, 2026-12-22).
