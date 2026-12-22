@@ -80,6 +80,7 @@ const shopRoutes = require('./routes/shop');
 const collectionRoutes = require('./routes/collection');
 const profileBackgroundRoutes = require('./routes/profileBackground');
 const devicesRoutes = require('./routes/devices');
+const mediaLoginRoutes = require('./routes/media-login');
 const remoteRoutes = require('./routes/remote');
 const playRoutes = require('./routes/play');
 const watchRelayRoutes = require('./routes/watch-relay');
@@ -397,6 +398,15 @@ const devicePairLimiter = rateLimit({
 	message: { success: false, error: 'Too many attempts, please try again later.' }
 });
 
+// CNote Media sign-in. The token exchange always comes from one address, the media server.
+const mediaLoginLimiter = rateLimit({
+	windowMs: 15 * 60 * 1000,
+	max: 100,
+	standardHeaders: true,
+	legacyHeaders: false,
+	message: { success: false, error: 'Too many attempts, please try again later.' }
+});
+
 // CNote shop orders reserve stock: keep one account from locking the shelf.
 const shopOrderLimiter = rateLimit({
 	windowMs: 15 * 60 * 1000,
@@ -519,6 +529,7 @@ app.use('/api/workshop', workshopRoutes);
 app.use('/api/personal', personalRoutes);
 app.use('/api/console-tutorials', consoleTutorialsRoutes);
 app.use('/api/console-models', consoleModelsRoutes);
+app.use('/api/media', mediaLoginLimiter, mediaLoginRoutes);
 app.use('/api/games', gamesRoutes);
 app.use('/api/articles', articlesRoutes);
 app.use('/api/orders', ordersRoutes);
@@ -675,6 +686,7 @@ io.on('connection', (socket) => {
       let userId;
       try {
         const decoded = jwt.verify(token, JWT_SECRET);
+        if (decoded.twoFactorPending) throw new Error('2FA code missing');
         userId = decoded.userId;
       } catch {
         const { createHash } = require('crypto');

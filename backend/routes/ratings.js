@@ -186,6 +186,7 @@ async function resolveUserId(req, token) {
     const JWT_SECRET = req.app.get('JWT_SECRET');
     try {
         const decoded = jwt.verify(token, JWT_SECRET);
+        if (decoded.twoFactorPending) throw new Error('2FA code missing');
         return decoded.userId;
     } catch {
         const crypto = require('crypto');

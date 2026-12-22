@@ -66,6 +66,11 @@ async function authRequired(req, res, next) {
         decoded = null;
     }
 
+    // (2026-12-22) The 10-minute token login hands out before the 2FA code is not a session.
+    if (decoded && decoded.twoFactorPending) {
+        return res.status(401).json({ success: false, error: 'Autentificare necesara.' });
+    }
+
     if (decoded) {
         let user;
         try {
@@ -257,6 +262,7 @@ async function authOptional(req, res, next) {
     } catch {
         decoded = null;
     }
+    if (decoded && decoded.twoFactorPending) return next(); // Password given, 2FA code still missing.
     if (decoded) {
         try {
             const userResult = await pool.query('SELECT id, username FROM users WHERE id = $1', [decoded.userId]);

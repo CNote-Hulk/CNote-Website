@@ -5,6 +5,7 @@
  */
 import { AuthModule } from '../modules/auth.js?v=20261005';
 import { API_BASE_URL } from '../config.js';
+import { afterLogin, mediaPending } from '../modules/media-return.js';
 import { I18nModule } from '../modules/i18n.js?v=20261216b';
 
 /** Helper: get translated string with emoji fallback */
@@ -27,7 +28,7 @@ function t(key, fallback) {
         return;
     }
     if (fresh.username_chosen) {
-        window.location.href = 'profil.html';
+        window.location.href = mediaPending() ? afterLogin() : 'profil.html';
         return;
     }
 })();
@@ -127,6 +128,7 @@ form.addEventListener('submit', async (e) => {
             AuthModule._setSession(data.user);
             successEl.textContent = t('setup_username_success', '🎉 Username set!');
             successEl.classList.add('visible');
+            if (mediaPending()) { window.location.href = afterLogin(); return; }
             // Show course recommendation instead of immediate redirect
             const recommend = document.getElementById('su-recommend');
             if (recommend) {

@@ -377,3 +377,7 @@ Nothing breaks if the app stays as it is (Gson ignores unknown JSON fields; ever
 - Done: materialele din `Download/` (telefon) pentru Chimie și SIM au venit; `chimie-generala` (#9) refăcut pe programa FIMM (10 module / 42 lecții / 210 quiz), `stiinta-materialelor` (#10) completat cu laboratoarele (9 / 29 / 145). Surse și loader în afara repo-ului: `/root/Projects/CNote-Website/facultate/`. App: cursurile de facultate au ecranul lor (`FacultateScreen`), deschis dintr-un card în Learn; build instalat pe telefon.
 - To test (Andrei): Learn → Facultate în app; lecțiile și figurile noi.
 - Next: nimic de scris — Informatică, Desen tehnic, Comunicare, Engleză și Spaniolă nu au sesiune (2026-12-22); cele 5 materii cu examen au curs.
+
+## 2026-12-22 — Sign-in for CNote Media; 2FA gap closed
+- Done: `routes/media-login.js` + `media-login.html` let CNote Media (private streaming, repo CNote-Hulk/CNote-Media) sign people in with their CNote account. The media server decides who is allowed in.
+- Fixed: the 10-minute token `/api/login` returns before the 2FA code was accepted as a full session (REST, Socket.IO, ratings, Google linking), so 2FA could be skipped by anyone who knew the password. It is now accepted only by the 2FA endpoints.

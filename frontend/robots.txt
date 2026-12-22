@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 
 Disallow: /html/pages/login.html
+Disallow: /html/pages/media-login.html
 Disallow: /html/pages/register.html
 Disallow: /html/pages/reset-password.html
 Disallow: /html/pages/request-password-reset.html

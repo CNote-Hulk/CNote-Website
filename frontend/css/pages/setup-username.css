@@ -133,6 +133,7 @@
     font-family: inherit;
     transition: opacity 0.15s, transform 0.1s, box-shadow 0.15s;
 }
+.su-btn[hidden] { display: none; }
 .su-btn--primary {
     background: var(--accent-color);
     color: var(--primary-color, #0e0b08);

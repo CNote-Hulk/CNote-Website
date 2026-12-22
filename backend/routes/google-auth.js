@@ -116,6 +116,7 @@ router.get('/google', (req, res, next) => {
         try {
             const JWT_SECRET = req.app.get('JWT_SECRET');
             const decoded = jwt.verify(linkToken, JWT_SECRET);
+            if (decoded.twoFactorPending) throw new Error('2FA code missing');
             res.cookie('google_link_user', String(decoded.userId), {
                 httpOnly: true,
                 maxAge: 5 * 60 * 1000,
