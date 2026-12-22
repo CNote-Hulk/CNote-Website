@@ -381,3 +381,4 @@ Nothing breaks if the app stays as it is (Gson ignores unknown JSON fields; ever
 ## 2026-12-22 — Sign-in for CNote Media; 2FA gap closed
 - Done: `routes/media-login.js` + `media-login.html` let CNote Media (private streaming, repo CNote-Hulk/CNote-Media) sign people in with their CNote account. The media server decides who is allowed in.
 - Fixed: the 10-minute token `/api/login` returns before the 2FA code was accepted as a full session (REST, Socket.IO, ratings, Google linking), so 2FA could be skipped by anyone who knew the password. It is now accepted only by the 2FA endpoints.
+- Fixed: a new Google account with the display name `AndreiHulk07` was made administrator. The role is now granted only by verified email; existing roles are unchanged.

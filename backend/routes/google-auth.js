@@ -202,7 +202,8 @@ router.get('/google/callback',
             if (!user) {
                 // DB: register new user (Google emails are pre-verified)
                 // username_chosen = FALSE so user is redirected to pick a unique username
-                const isAdmin = displayName === 'AndreiHulk07' || email.toLowerCase() === 'console.notebook.app@gmail.com';
+                // Only by verified email: anyone can pick a Google display name.
+                const isAdmin = email.toLowerCase() === 'console.notebook.app@gmail.com';
                 const insertResult = await pool.query(
                     `INSERT INTO users (username, email, password_hash, google_id, email_verified, username_chosen, role)
                      VALUES ($1, $2, NULL, $3, TRUE, FALSE, $4) RETURNING *`,
