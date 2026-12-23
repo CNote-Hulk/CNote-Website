@@ -390,3 +390,8 @@ Nothing breaks if the app stays as it is (Gson ignores unknown JSON fields; ever
 ## 2026-12-23 (seara) — Facultate: cursuri legate între ele + „Pasul zero”
 - Done: trimiteri în ambele sensuri între chimie, materiale, fizică și matematică (82 linkuri, verificate în DB); lecție „Pasul zero: ce e chimia” la începutul chimiei; prima lecție la materiale e acum cea introductivă. ID-urile lecțiilor rămân stabile la reîncărcare. App: linkurile dintre lecții se deschid în aplicație (`HtmlText.kt`, `LessonScreen.kt` în CNote-Application).
 - To test (Andrei): instalarea build-ului nou (ADB nu răspundea) și apăsarea pe un link dintr-o lecție.
+
+## 2026-12-24 — Facultate: coerență între lecții în toate cele 5 cursuri
+- Done: fiecare lecție spune ce s-a făcut în cea dinainte, are foaia pliată „Modelul de până acum” și anunță lecția următoare reală; toate se generează la încărcare din `lib/recaps/<materie>.js`, iar `load.js` se oprește dacă lista nu se potrivește cu ordinea lecțiilor. Chimie: repetițiile apărute la inserarea lecțiilor noi scoase, redox separat de pile, ordine corectată. Materiale: repetiții și valori contradictorii rezolvate. În toate: „Probabil te întrebi” și minimum 3 „Verifică-te” per lecție. 187 lecții / 935 întrebări, aceleași numere ca înainte. Verificare: `node check.js` în `/root/Projects/CNote-Website/facultate/`.
+- Progresul pe lecții s-a resetat la reîncărcare. Neverificat: corpul lecțiilor de fizică, analiză și algebră nu a fost recitit integral; afișarea nu a fost privită pe site sau în app.
+- To test (Andrei): începutul câtorva lecții (Data trecută + „Modelul de până acum”), chimie capitolele Termochimie, Soluții de electroliți și Redox.
