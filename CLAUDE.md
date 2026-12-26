@@ -229,6 +229,18 @@ dispozitiv (compilare, teste unitare, randări locale ale figurilor/fișierelor)
 **notificare pe telefon** (tool-ul `PushNotification`) cu ce are de testat, scurt: ce ecran, ce ar trebui să vadă.
 Instalarea unui build pe dispozitiv (`installDebug`) e în regulă dacă el a dat adb-ul; testarea în sine rămâne a lui.
 
+### Serverul de acasă: `192.168.1.131` (Andrei, 2026-12-26)
+
+Andrei: „aici Termux o să moară, am server la IP-ul 192.168.1.131”. Android omoară Termux când rămâne fără RAM (de ex. cu un joc
+pornit), cu tot cu sesiunea Claude și procesele ei din fundal.
+
+- **Ce durează sau trebuie să supraviețuiască** (watch-uri, înregistrări de loguri, așteptări lungi) rulează pe server, nu în Termux.
+- **Acces:** `ssh andrei@192.168.1.131` (cheie SSH, `sudo` fără parolă). `mediaserver`, Debian 13, x86-64, 15 GB RAM.
+- **Pornire:** `sudo systemd-run --unit=<nume> -p User=andrei --setenv=HOME=/home/andrei bash <script>`, ca să nu depindă de conexiunea SSH.
+  Fișierele stau în `~/<proiect>/{scripts,logs}`.
+- **adb** e instalat pe server, cu cheia lui proprie; tableta/telefonul trebuie împerecheate o dată (Depanare wireless → cod de asociere).
+- **Atenție:** pe el rulează CNote-Media (Jellyfin, Caddy, în Docker). Nu opri și nu modifica serviciile acelea din alt proiect.
+
 ### La finalul oricărui task
 
 - **Jurnal**: `03 Jurnal/YYYY-MM-DD.md` în `CNote-Hulk/Mind-Tree-Vault` — brut, detaliat, fără
