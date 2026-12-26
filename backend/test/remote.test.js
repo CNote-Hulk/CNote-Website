@@ -210,3 +210,31 @@ test('GET /api/remote/friends lists CNote friends and their live sharing rooms',
         assert.equal(list[0].deviceName, 'Tab S11');
     });
 });
+
+test('GET /api/remote/friends lists every active device of a friend, and only the active ones', async () => {
+    const baseQuery = fakeTable();
+    mockPool.query = async (sql, params = []) => (/FROM friends f/.test(sql)
+        ? { rows: [{ id: USER.id, username: USER.username, avatar: '' }] }
+        : baseQuery(sql, params));
+    remoteRoutes._rooms.clear();
+    await withServer(async (base) => {
+        const open = async (deviceId, deviceName, forFriends = true) => {
+            const r = await fetch(`${base}/api/remote/rooms`, {
+                method: 'POST', headers: authFor(USER),
+                body: JSON.stringify({ deviceId, deviceName, screenW: 100, screenH: 200, forFriends }),
+            });
+            return (await r.json()).code;
+        };
+        const tablet = await open('tablet-0001', 'Tablet');
+        const laptop = await open('laptop-0001', 'Laptop');
+        const gone = await open('oldpc-00001', 'Old PC');
+        await open('private-001', 'Private', false);
+        remoteRoutes._rooms.get(gone).lastSeen -= 5 * 60 * 1000; // stopped checking in
+
+        const r = await fetch(`${base}/api/remote/friends`, { headers: authFor(OTHER) });
+        const [f] = (await r.json()).friends;
+        assert.equal(f.sharing, true);
+        assert.deepEqual(f.devices.map((d) => [d.deviceName, d.code]), [['Laptop', laptop], ['Tablet', tablet]]);
+    });
+    remoteRoutes._rooms.clear();
+});

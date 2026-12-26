@@ -7,6 +7,9 @@ own notes.
 
 ## Gata (Done)
 
+### CNote Remote: friends list returns active devices (2026-12-25)
+- `GET /api/remote/friends` has `devices` per friend (only the ones sharing now), for the app's Friends page and device picker. Additive; older apps keep working. Trusted friends (no approval) are decided on the host device, nothing is stored on the server. Tests: `backend/test/remote.test.js` 5/5.
+
 ### PS2 modding guides: CNote OS only (2026-12-16)
 - Andrei: the guides should cover only our own CNote. All 76 PS2 / PS2 Slim models: `MEMORY CARD` / `CNote OS 0.1` (14 steps; first start of CNOTE.ELF from another console with CNote or over FreeMcBoot; FreeDVDBoot only mentioned where known to work); the 37 Fat models with an expansion bay also `HDD` ("In development"); SCPH-10000/15000 "In development". Every intro opens with "Tested on a real …: yes / not yet" (yes: SCPH-90004, SCPH-30004R). The 65 old FMCB/OpenTuna/FreeHdBoot + OPL guides deleted. Generator: `backend/scripts/cnote-ps2-guides.js` (`b6c76609`, `3e747195`).
 - PS2 selectors read "Method" / "Software" (6 languages); Memory Card listed first (`MOD_OPTIONS` PS2/PS2 Slim); guide intro/step text keeps line breaks (`white-space: pre-line`).

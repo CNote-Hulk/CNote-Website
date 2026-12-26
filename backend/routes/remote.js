@@ -172,7 +172,13 @@ router.delete('/devices/:deviceId', authRequired, async (req, res) => {
 
 const ROOM_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const ROOM_TTL_MS = 2 * 60 * 60 * 1000; // 2 hours idle
+const ROOM_ACTIVE_MS = 60 * 1000; // a sharing host checks in every few seconds
 const rooms = new Map(); // code -> Room
+
+/** The host is really there now: it checked in recently or its relay socket is open. */
+function roomActive(room, now = Date.now()) {
+    return now - room.lastSeen <= ROOM_ACTIVE_MS || !!(room.hostWs && !room.hostWs.destroyed);
+}
 
 function cleanPort(v) {
     const n = Number.parseInt(v, 10);
@@ -225,7 +231,8 @@ function guestSummary(g) {
     };
 }
 
-// GET /api/remote/friends — the user's CNote friends + whether each is currently sharing a room.
+// GET /api/remote/friends — the user's CNote friends + the devices each is sharing right now.
+// `code`/`deviceName` = the most recent one, for app versions without the device picker.
 router.get('/friends', authRequired, async (req, res) => {
     pruneRooms();
     try {
@@ -239,14 +246,17 @@ router.get('/friends', authRequired, async (req, res) => {
              ORDER BY u.username ASC`,
             [req.user.id],
         );
-        const activeByOwner = new Map();
+        const activeByOwner = new Map(); // ownerId -> active rooms, most recent first
         for (const room of rooms.values()) {
-            if (!room.forFriends) continue;
-            const prev = activeByOwner.get(room.ownerId);
-            if (!prev || room.lastSeen > prev.lastSeen) activeByOwner.set(room.ownerId, room);
+            if (!room.forFriends || !roomActive(room)) continue;
+            const list = activeByOwner.get(room.ownerId) || [];
+            list.push(room);
+            activeByOwner.set(room.ownerId, list);
         }
+        for (const list of activeByOwner.values()) list.sort((a, b) => b.lastSeen - a.lastSeen);
         const friends = rows.map((u) => {
-            const r = activeByOwner.get(u.id);
+            const active = activeByOwner.get(u.id) || [];
+            const r = active[0];
             return {
                 userId: u.id,
                 username: u.username,
@@ -256,6 +266,9 @@ router.get('/friends', authRequired, async (req, res) => {
                 deviceName: r ? r.deviceName : null,
                 screenW: r ? r.screenW : 0,
                 screenH: r ? r.screenH : 0,
+                devices: active
+                    .map((d) => ({ code: d.code, deviceName: d.deviceName, screenW: d.screenW, screenH: d.screenH }))
+                    .sort((a, b) => a.deviceName.localeCompare(b.deviceName)),
             };
         });
         friends.sort((a, b) => (b.sharing ? 1 : 0) - (a.sharing ? 1 : 0) || a.username.localeCompare(b.username));
