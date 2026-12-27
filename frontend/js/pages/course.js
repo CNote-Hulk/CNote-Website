@@ -1,6 +1,6 @@
 import { AuthModule } from '../modules/auth.js?v=20261005';
 import { API_BASE_URL } from '../config.js';
-import { certT, partLabel, certDate } from '../modules/cert-i18n.js?v=20261227a';
+import { certT, partLabel, certDate } from '../modules/cert-i18n.js?v=20261227b';
 import { isPeriodicCourse, initPeriodicTable } from '../modules/periodic-table.js?v=20261227';
 
 const params = new URLSearchParams(window.location.search);

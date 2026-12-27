@@ -1,13 +1,14 @@
 // Floating periodic table for the chemistry and materials-science courses.
 // An edge tab (draggable up/down, position remembered) opens a bottom sheet with the
 // table; tapping an element shows its atomic mass = molar mass in g/mol.
-import { I18nModule } from './i18n.js?v=20261227a';
+import { I18nModule } from './i18n.js?v=20261227b';
 import { ELEMENTS } from '../data/periodic-elements.js?v=20261227';
 
 const COURSES = ['chimie-generala', 'stiinta-materialelor'];
 const POS_KEY = 'cnote-ptw-top';
 const CATS = ['alkali', 'alkaline', 'transition', 'post', 'metalloid', 'nonmetal', 'halogen', 'noble', 'lanthanide', 'actinide'];
-const t = k => I18nModule.t(k);
+// The Facultate courses are Romanian-only, so the table is always Romanian.
+const t = k => I18nModule.tIn('ro', k);
 
 let tab = null;
 let sheet = null;
@@ -18,11 +19,11 @@ export function isPeriodicCourse(slug) {
 }
 
 function elName(e) {
-    return I18nModule.lang === 'ro' ? e.ro : e.en;
+    return e.ro;
 }
 
 function fmtMass(e) {
-    const txt = e.massText.replace('.', I18nModule.lang === 'en' ? '.' : ',');
+    const txt = e.massText.replace('.', ',');
     return e.radioactive ? `[${txt}]` : txt;
 }
 

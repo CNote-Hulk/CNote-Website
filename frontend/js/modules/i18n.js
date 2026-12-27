@@ -13848,6 +13848,11 @@ export const I18nModule = {
         return translations[key] || MESSAGES.en[key] || key;
     },
 
+    // Fixed-language lookup (the Romanian-only Facultate courses ignore the UI language).
+    tIn(lang, key) {
+        return (MESSAGES[lang] && MESSAGES[lang][key]) || MESSAGES.en[key] || key;
+    },
+
     apply() {
         document.documentElement.lang = this.lang;
         const translations = MESSAGES[this.lang] || MESSAGES.en;
