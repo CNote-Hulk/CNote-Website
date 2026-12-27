@@ -1,6 +1,7 @@
 import { AuthModule } from '../modules/auth.js?v=20261005';
 import { API_BASE_URL } from '../config.js';
-import { certT, partLabel, certDate } from '../modules/cert-i18n.js?v=20261216b';
+import { certT, partLabel, certDate } from '../modules/cert-i18n.js?v=20261227a';
+import { isPeriodicCourse, initPeriodicTable } from '../modules/periodic-table.js?v=20261227';
 
 const params = new URLSearchParams(window.location.search);
 const slug = params.get('slug');
@@ -585,6 +586,7 @@ async function init() {
 
     const [course, progress] = await Promise.all([fetchCourse(), fetchProgress()]);
     if (!course) return;
+    if (isPeriodicCourse(slug)) initPeriodicTable();
 
     if (progress && progress.completed_lesson_ids) {
         completedIds = new Set(progress.completed_lesson_ids.map(Number));

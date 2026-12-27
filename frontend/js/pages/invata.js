@@ -5,7 +5,7 @@
  */
 import { AuthModule } from '../modules/auth.js?v=20261005';
 import { API_BASE_URL } from '../config.js';
-import { I18nModule } from '../modules/i18n.js?v=20261216b';
+import { I18nModule } from '../modules/i18n.js?v=20261227a';
 
 function tr(key) {
     I18nModule.lang = I18nModule.getStoredLang();

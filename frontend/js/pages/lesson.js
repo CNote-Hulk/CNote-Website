@@ -1,5 +1,6 @@
 import { AuthModule } from '../modules/auth.js?v=20261005';
 import { API_BASE_URL } from '../config.js';
+import { isPeriodicCourse, initPeriodicTable } from '../modules/periodic-table.js?v=20261227';
 
 const params = new URLSearchParams(window.location.search);
 const lessonId = params.get('id');
@@ -1117,6 +1118,7 @@ async function init() {
         courseSlug = resolvedSlug;
         sessionStorage.setItem('lsn_course_slug', resolvedSlug);
     }
+    if (isPeriodicCourse(resolvedSlug)) initPeriodicTable();
 
     if (!token) {
         const bannerSection = document.querySelector('.lsn-guest-banner-section');
