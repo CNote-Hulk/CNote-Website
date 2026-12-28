@@ -412,3 +412,5 @@ Nothing breaks if the app stays as it is (Gson ignores unknown JSON fields; ever
 - 2026-12-28: periodic-table tab now shows a table glyph (was a fixed 'Fe'); ~17 chemistry/materials lessons got full step-by-step arithmetic in worked examples (photon energy, calorimetry, diffusion, solidification…) — patched in the DB only; sources on the other machine still have the short versions.
 
 **2026-12-28 (2):** pagina de articol pe toată lățimea, bară în dreapta (data, capitole, referințe, console), text ca la paginile de console; reparat fereastra de editare care apărea singură (`hidden` suprascris de `display:flex`).
+
+- 2026-12-28: pagina de articol pe coloana de 1200px a site-ului, antet ca la console, poze doar pe dreapta; pe Home articolele sunt rânduri compacte. De confirmat de Andrei pe live.

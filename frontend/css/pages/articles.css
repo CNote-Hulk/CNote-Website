@@ -577,3 +577,30 @@
 
 /* `overflow-x: hidden` on body makes it a scroll box, which stops `position: sticky`; `clip` does not. */
 html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y: visible; }
+
+/* ── Article page in the site's own language: the navbar's 1200px column,
+      a console-style hero, card panels, screenshots on one side only. ─── */
+.article-wide { padding: 0 20px; }
+.article-hero { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 40px; align-items: center; padding: 8px 0 28px; border-bottom: 1px solid rgba(var(--accent-rgb), 0.15); }
+.article-view .article-hero .article-view__cover { width: 100%; height: auto; max-height: none; margin: 0; border-radius: 14px; }
+.article-hero .article-view__meta { margin: 0; }
+.article-hero:has(.article-view__cover[hidden]) { grid-template-columns: minmax(0, 1fr); }
+.article-side__box, .article-view .article-view__consoles { background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015)); border: 1px solid rgba(var(--accent-rgb), 0.10); border-radius: 14px; }
+.article-view .article-view__consoles { margin: 0; padding: 16px 18px; }
+.article-view .lsn-content h2 { color: var(--accent-color); font-size: 1.2rem; border-left-color: var(--accent-color); }
+.article-view .lsn-content > p { color: var(--text-gray); }
+.article-view .art-fig img { border: 1px solid rgba(var(--accent-rgb), 0.10); }
+.article-view .art-fig--right, .article-view .art-fig--left { float: right; width: 40%; margin: 0.35em 0 1.2em 24px; }
+.article-view .art-fig--box { width: 28%; }
+@media (max-width: 900px) { .article-hero { grid-template-columns: minmax(0, 1fr); gap: 16px; } }
+@media (max-width: 640px) {
+    .article-view .art-fig--right, .article-view .art-fig--left { float: none; width: 100%; margin-left: 0; }
+    .article-view .art-fig--box { width: 70%; margin-inline: auto; }
+}
+
+/* Home preview: one compact row per article, like the dashboard's other cards. */
+.articles-grid--preview { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.articles-grid--preview .article-card { flex-direction: row; align-items: center; }
+.articles-grid--preview .article-card__cover { width: 168px; flex: 0 0 168px; aspect-ratio: 16 / 10; }
+.articles-grid--preview .article-card__body { min-width: 0; justify-content: center; }
+@media (max-width: 520px) { .articles-grid--preview .article-card__cover { width: 104px; flex-basis: 104px; } .articles-grid--preview .article-card__excerpt { display: none; } }
