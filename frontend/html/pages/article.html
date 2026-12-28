@@ -23,7 +23,7 @@
     <title id="article-doc-title">Article — Console Notebook</title>
     <link rel="stylesheet" href="../../css/main.css?v=20261126j">
     <link rel="stylesheet" href="../../css/pages/lesson.css?v=20261215">
-    <link rel="stylesheet" href="../../css/pages/articles.css?v=20261228k">
+    <link rel="stylesheet" href="../../css/pages/articles.css?v=20261228l">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
@@ -42,14 +42,17 @@
         <!-- Header across the page, like a lesson's -->
         <section class="lsn-hero-section">
             <header class="lsn-hero">
-                <div class="lsn-hero__inner">
-                    <div class="article-view__cat" id="article-category"></div>
-                    <h1 class="lsn-title" id="article-title"></h1>
-                    <div class="lsn-hero__meta">
-                        <span class="lsn-hero__meta-item" id="article-author"></span>
-                        <span class="lsn-hero__meta-item" id="article-date"></span>
-                        <span class="lsn-progress-indicator" id="article-views"></span>
+                <div class="lsn-hero__inner article-hero-inner">
+                    <div class="article-hero__text">
+                        <div class="article-view__cat" id="article-category"></div>
+                        <h1 class="lsn-title" id="article-title"></h1>
+                        <div class="lsn-hero__meta">
+                            <span class="lsn-hero__meta-item" id="article-author"></span>
+                            <span class="lsn-hero__meta-item" id="article-date"></span>
+                            <span class="lsn-progress-indicator" id="article-views"></span>
+                        </div>
                     </div>
+                    <img class="article-view__cover" id="article-cover" hidden alt="">
                 </div>
             </header>
         </section>
@@ -78,7 +81,6 @@
             <main class="dashboard-main lsn-main-wrapper">
                 <section class="lsn-content-section">
                     <div class="lsn-article article-body">
-                        <img class="article-view__cover" id="article-cover" hidden alt="">
                         <div class="article-admin-actions" id="article-admin-actions" hidden>
                             <button type="button" class="hub-btn hub-btn--secondary" id="article-edit-btn" data-i18n="articles_edit">✎ Edit</button>
                             <button type="button" class="hub-btn hub-btn--secondary" id="article-delete-btn" data-i18n="articles_delete">🗑 Delete</button>
@@ -139,7 +141,7 @@
 
     <!-- Scripts -->
     <script type="module" src="../../js/main.js?v=20261228k"></script>
-    <script type="module" src="../../js/pages/article.js?v=20261228k"></script>
+    <script type="module" src="../../js/pages/article.js?v=20261228l"></script>
     <script src="/js/cookie-consent.js"></script>
     <script src="../js/components.js"></script>
 </body>

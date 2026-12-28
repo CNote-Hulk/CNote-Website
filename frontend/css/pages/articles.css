@@ -634,9 +634,14 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
 /* ── Article page on the lesson layout (2026-12-28) ──────────────────
    Header + sidebar + content come from lesson.css (lsn-*); only the article
    bits live here. Text stays a readable width, left-aligned like a lesson. */
-.article-view .article-body { max-width: 940px; }
-.article-view .article-view__cover { display: block; width: 100%; aspect-ratio: 16 / 10; max-height: 440px; object-fit: cover; border-radius: 14px; margin: 0 0 28px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+.article-view .article-body { max-width: 1040px; }
+.article-view .article-body .lsn-content { max-width: none; }
+.article-view .lsn-hero-section { padding-top: calc(var(--cn-nav-offset, 64px) + 36px); }
+.article-view .article-hero-inner { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: 48px; align-items: center; }
+.article-view .article-hero-inner:has(.article-view__cover[hidden]) { grid-template-columns: minmax(0, 1fr); }
+.article-view .article-view__cover { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; margin: 0; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
 .article-view .article-view__cover[hidden] { display: none; }
+@media (max-width: 1100px) { .article-view .article-hero-inner { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
 .article-view .article-view__consoles { margin-top: 32px; }
 .article-view .lsn-content h2 { clear: both; margin-top: 2.2rem; }
 .article-sidebar__search { width: 100%; box-sizing: border-box; margin: 0 0 14px; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(255,255,255,0.04); color: var(--text-light); font: inherit; font-size: 0.82rem; }
