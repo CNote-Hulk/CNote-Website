@@ -60,6 +60,9 @@ async function uniqueSlug(base, excludeId) {
     }
 }
 
+// A cover shipped with the site itself (frontend/assets) is stored as its full URL; uploads are storage keys.
+const coverUrl = key => (key?.startsWith('https://consolenotebook.com/assets/') ? key : publicUrlForKey(key));
+
 function toPublic(row) {
     return {
         id: row.id,
@@ -67,7 +70,7 @@ function toPublic(row) {
         title: row.title,
         excerpt: row.excerpt,
         content_html: row.content_html,
-        cover_image_url: publicUrlForKey(row.cover_image_key),
+        cover_image_url: coverUrl(row.cover_image_key),
         author_id: row.author_id,
         author_name: row.author_name,
         published: row.published,

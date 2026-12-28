@@ -1,5 +1,7 @@
 # CNote-Website — Status
 
+**2026-12-28:** primul articol (Cars, PS2, 2006) pus pe site, cu poze lângă text.
+
 Current-state snapshot — separate from INDEX.md (which is the complete file map). Updated whenever
 the project's state changes meaningfully, not on every commit. Last updated 2026-12-14 (Console Engineering Basics complete, 51/51 lessons; Engineering shown next to the Starter Guide); before that: 2026-11-21 (README rewritten from INDEX.md + STATUS.md; INDEX.md corrected on Console Engineering progress); before that: 2026-11-19 (games catalogue fixes from user feedback, Supabase data only); before that: 2026-11-05 (Console Engineering Lessons 8, 9 and 10 live: Module 1 complete; Module 2 Lesson 1 live); before that: 2026-11-04 (Console Engineering Lessons 5, 6 and 7 live; personal API); before that: 2026-10-09 (shared image viewer; My Space photos zoom); before that: 2026-10-08 (games catalogue + box art + My Space read-only on the site); before that: 2026-10-06 (Care Guide SCPH-70004; before that 2026-10-05 brand cleanup + generations; before that 2026-10-04 Instagram
 notebook template; previous: 2026-09-23 Care Guide SCPH-39003 pass), grounded in `git log` (most recent commit `b509ede8`, 2026-09-22) and CLAUDE.md's
