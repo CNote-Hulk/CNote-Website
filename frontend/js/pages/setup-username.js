@@ -6,7 +6,7 @@
 import { AuthModule } from '../modules/auth.js?v=20261005';
 import { API_BASE_URL } from '../config.js';
 import { afterLogin, mediaPending } from '../modules/media-return.js';
-import { I18nModule } from '../modules/i18n.js?v=20261228h';
+import { I18nModule } from '../modules/i18n.js?v=20261228k';
 
 /** Helper: get translated string with emoji fallback */
 function t(key, fallback) {

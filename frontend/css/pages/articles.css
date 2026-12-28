@@ -631,52 +631,15 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
 .articles-grid--preview .article-card__excerpt { font-size: 0.82rem; -webkit-line-clamp: 2; }
 @media (max-width: 900px) { .articles-grid--preview { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); } }
 
-/* ── Left sidebar, same panel as home.html's dashboard sidebar ─────────── */
-.article-sidebar {
-    --text: #e7d4c4; --muted: #b1a294; --accent: var(--accent-color, #F5F0E8);
-    position: fixed; top: calc(var(--cn-nav-offset, 64px) + 10px); left: 10px; z-index: 100;
-    width: 280px; height: calc(100vh - var(--cn-nav-offset, 64px) - 20px);
-    padding: 24px 16px 10px; display: flex; flex-direction: column; overflow-y: auto;
-    background: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%);
-    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-    border: 1px solid rgba(var(--accent-rgb), 0.10); border-radius: 18px;
-    box-shadow: 0 8px 32px rgba(2,6,20,0.55), inset -1px 0 0 rgba(255,255,255,0.03);
-    scrollbar-width: thin; scrollbar-color: var(--accent-color, #E06B58) transparent;
-}
-[data-theme="light"] .article-sidebar { --text: #111317; --muted: #6B7280; background: rgba(255,255,255,0.88); border-color: rgba(0,0,0,0.07); box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
-.article-sidebar .sidebar-section { margin-bottom: 4px; }
-.article-sidebar .sidebar-section h3 { margin: 12px 0 4px; padding: 0 12px; color: var(--muted); font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
-.article-sidebar .sidebar-link { display: flex; align-items: center; gap: 10px; width: 100%; box-sizing: border-box; color: var(--muted); text-decoration: none; padding: 9px 12px; border-radius: 6px; border-left: 2px solid transparent; font-size: 0.82rem; font-weight: 500; transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease; }
-.article-sidebar .sidebar-link:hover { background: rgba(var(--accent-rgb), 0.08); color: var(--text); transform: translateX(2px); }
-.article-sidebar .sidebar-link.active { background: rgba(var(--accent-rgb), 0.14); color: var(--accent); border-left-color: var(--accent); padding-left: 10px; }
-.article-sidebar .sidebar-link__text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.article-sidebar .sidebar-link em { font-style: normal; opacity: 0.6; font-size: 0.75rem; }
-.article-sidebar .sidebar-empty { display: block; padding: 6px 12px; color: var(--muted); font-size: 0.8rem; }
-.article-sidebar__search { width: 100%; box-sizing: border-box; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(255,255,255,0.04); color: var(--text); font: inherit; font-size: 0.85rem; }
-
-/* The article sits beside the sidebar the way home's dashboard-main does. */
-.article-shell { min-height: 100vh; }
-.article-shell .article-page { margin-left: 300px; }
-.article-layout:not([hidden]) { max-width: 1040px; grid-template-columns: minmax(0, 1fr) 260px; }
-@media (max-width: 900px) {
-    .article-sidebar { position: static; width: auto; height: auto; margin: 12px; }
-    .article-shell .article-page { margin-left: 0; }
-}
-
-/* ── Article page proportions (2026-12-28, after seeing it on the tablet) ──
-   The article was a narrow column floating in empty space. Now: one 1180px
-   block centred in the room beside the sidebar — hero across the top, text
-   column ≈ 75 characters wide, slim right column. */
-.article-shell .article-wide { padding: 0 32px; }
-.article-layout:not([hidden]) { max-width: 1180px; margin-inline: auto; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; }
-.article-view .lsn-content { max-width: none; }
-.article-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 480px); gap: 48px; padding: 28px 0 32px; margin-bottom: 8px; }
-.article-view .article-view__title { font-size: clamp(2rem, 3.2vw, 2.9rem); line-height: 1.15; }
-.article-view .article-hero .article-view__cover { aspect-ratio: 16 / 10; object-fit: cover; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
-.article-view .art-fig--box { width: 210px; }
-.article-view .lsn-content h2 { margin-top: 2.2rem; }
-@media (max-width: 1100px) {
-    .article-shell .article-wide { padding: 0 20px; }
-    .article-layout:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
-    .article-hero { grid-template-columns: minmax(0, 1fr); }
-}
+/* ── Article page on the lesson layout (2026-12-28) ──────────────────
+   Header + sidebar + content come from lesson.css (lsn-*); only the article
+   bits live here. Text stays a readable width, left-aligned like a lesson. */
+.article-view .article-body { max-width: 940px; }
+.article-view .article-view__cover { display: block; width: 100%; aspect-ratio: 16 / 10; max-height: 440px; object-fit: cover; border-radius: 14px; margin: 0 0 28px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+.article-view .article-view__cover[hidden] { display: none; }
+.article-view .article-view__consoles { margin-top: 32px; }
+.article-view .lsn-content h2 { clear: both; margin-top: 2.2rem; }
+.article-sidebar__search { width: 100%; box-sizing: border-box; margin: 0 0 14px; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(255,255,255,0.04); color: var(--text-light); font: inherit; font-size: 0.82rem; }
+.article-view .lsn-hero__meta { margin-top: 4px; }
+.article-view .article-view__cat { margin-bottom: 10px; }
+.article-view [hidden], .article-view .lsn-sb-toc[hidden] { display: none !important; }

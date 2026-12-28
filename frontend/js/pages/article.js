@@ -3,7 +3,7 @@
  * Admin sees Edit/Delete buttons (reusing the same modal markup as articles.js).
  */
 import { AuthModule } from '../modules/auth.js?v=20261005';
-import { I18nModule } from '../modules/i18n.js?v=20261228h';
+import { I18nModule } from '../modules/i18n.js?v=20261228k';
 import { API_BASE_URL } from '../config.js';
 import { ARTICLE_CATEGORIES, categoryLabel, categoryBadgeHtml, fillCategorySelect, mountConsolePicker, loadConsoleNames } from '../modules/article-meta.js?v=20261126j';
 import { confirmModal } from '../utils/confirm-modal.js';
@@ -68,35 +68,34 @@ async function loadArticle() {
     }
 }
 
-// Left sidebar: other articles (searchable, filtered in the browser), categories with counts.
+// Left sidebar, like a lesson's course nav: every article grouped by category,
+// the open one marked; the search box filters in the browser.
 async function renderMore() {
-    const list = document.getElementById('article-more-list');
-    const cats = document.getElementById('article-more-cats');
+    const list = document.getElementById('article-nav-list');
     const search = document.getElementById('article-more-search');
-    if (!list || !cats) return;
+    if (!list) return;
     let all = [];
     try {
         const res = await api('GET', '/articles?limit=50');
         if (res.success) all = res.articles || [];
-    } catch (_) { /* leave the lists empty */ }
-    const others = all.filter(a => a.slug !== article.slug);
+    } catch (_) { /* leave the list empty */ }
 
-    function drawList() {
+    function draw() {
         const q = search.value.trim().toLowerCase();
-        const shown = others.filter(a => !q || `${a.title} ${a.excerpt || ''}`.toLowerCase().includes(q)).slice(0, 10);
-        list.innerHTML = shown.length ? shown.map(a => `
-            <a href="article.html?slug=${encodeURIComponent(a.slug)}" class="sidebar-link" title="${escapeHtml(a.title)}">
-                <span class="sidebar-link__text">${escapeHtml(a.title)}</span>
-            </a>`).join('') : `<span class="sidebar-empty">${escapeHtml(I18nModule.t('articles_more_empty'))}</span>`;
+        const shown = all.filter(a => !q || `${a.title} ${a.excerpt || ''}`.toLowerCase().includes(q));
+        const groups = ARTICLE_CATEGORIES.map(c => ({ c, items: shown.filter(a => a.category === c.id) })).filter(g => g.items.length);
+        list.innerHTML = groups.length ? groups.map(g => `
+            <div class="lsn-cnav-section">
+                <div class="lsn-cnav-section__header">${escapeHtml(categoryLabel(g.c.id))}</div>
+                ${g.items.map(a => `
+                <a href="article.html?slug=${encodeURIComponent(a.slug)}" class="lsn-cnav-lesson${a.slug === article.slug ? ' lsn-cnav-lesson--active' : ''}">
+                    <span class="lsn-cnav-check${a.slug === article.slug ? ' lsn-cnav-check--active' : ''}"></span>
+                    <span class="lsn-cnav-label">${escapeHtml(a.title)}</span>
+                </a>`).join('')}
+            </div>`).join('') : `<div class="lsn-cnav-section__header">${escapeHtml(I18nModule.t('articles_more_empty'))}</div>`;
     }
-    drawList();
-    search.addEventListener('input', drawList);
-
-    cats.innerHTML = ARTICLE_CATEGORIES.map(c => {
-        const n = all.filter(a => a.category === c.id).length;
-        return `<a href="articles.html?category=${c.id}" class="sidebar-link${c.id === article.category ? ' active' : ''}">
-            <span class="sidebar-link__text">${escapeHtml(categoryLabel(c.id))}</span><em>${n}</em></a>`;
-    }).join('');
+    draw();
+    search.addEventListener('input', draw);
 }
 
 function renderArticle() {
@@ -146,38 +145,47 @@ function renderArticle() {
     }
 }
 
-// Right-hand column: date, chapters (the content's h2s) and references. A closing
-// "Sources" heading + list in the content moves here instead of showing twice.
+// Left sidebar cards: chapters (the content's h2s), author, reading progress.
 function renderSidebar() {
     const content = document.getElementById('article-content');
-    document.getElementById('article-side-date').textContent = formatDate(article.created_at);
-    document.getElementById('article-side-meta').textContent =
-        `${article.author_name} · ${article.views} ${I18nModule.t('articles_views_label') || 'views'}`;
-
-    const refs = document.getElementById('article-refs');
-    refs.innerHTML = '';
-    const sources = [...content.querySelectorAll('h2')].find(h => /^(sources|references|surse|referin)/i.test(h.textContent.trim()));
-    if (sources && sources.nextElementSibling?.matches('ul, ol')) {
-        const list = sources.nextElementSibling;
-        refs.append(...list.children);
-        list.remove();
-        sources.remove();
-    }
-    document.getElementById('article-refs-box').hidden = !refs.children.length;
-
-    const toc = document.getElementById('article-toc');
-    toc.innerHTML = '';
-    content.querySelectorAll('h2').forEach((heading, i) => {
-        heading.id = `chapter-${i + 1}`;
-        const link = document.createElement('a');
-        link.href = `#chapter-${i + 1}`;
-        link.textContent = heading.textContent;
-        const item = document.createElement('li');
-        item.append(link);
-        toc.append(item);
+    const tocList = document.getElementById('lsn-toc-list');
+    const headings = [...content.querySelectorAll('h2')];
+    tocList.innerHTML = '';
+    headings.forEach((h, i) => {
+        h.id = `chapter-${i + 1}`;
+        const item = document.createElement('div');
+        item.className = 'lsn-toc-item';
+        item.innerHTML = `<a href="#${h.id}">${escapeHtml(h.textContent)}</a>`;
+        tocList.append(item);
     });
-    document.getElementById('article-toc-box').hidden = !toc.children.length;
+    document.getElementById('lsn-sb-toc').hidden = !headings.length;
+    if (!tocScrollBound) {
+        tocScrollBound = true;
+        window.addEventListener('scroll', () => {
+            const hs = [...document.querySelectorAll('#article-content h2')];
+            let active = 0;
+            hs.forEach((h, i) => { if (h.getBoundingClientRect().top < 140) active = i; });
+            document.querySelectorAll('#lsn-toc-list .lsn-toc-item').forEach((t, i) => t.classList.toggle('active', i === active));
+            const fill = document.getElementById('lsn-scroll-fill');
+            const pct = document.getElementById('lsn-scroll-pct');
+            const max = document.documentElement.scrollHeight - window.innerHeight;
+            const p = max > 0 ? Math.min(100, Math.round(window.scrollY / max * 100)) : 0;
+            fill.style.width = p + '%';
+            pct.textContent = p + '%';
+        }, { passive: true });
+    }
+    const name = escapeHtml(article.author_name || '');
+    document.getElementById('lsn-sb-author').innerHTML = `
+        <div class="lsn-sb-section-label">${escapeHtml(I18nModule.t('articles_created_by'))}</div>
+        <div class="lsn-sb-author__card">
+            <div class="lsn-sb-author__avatar">${name.charAt(0).toUpperCase()}</div>
+            <div class="lsn-sb-author__info">
+                <span class="lsn-sb-author__name">${name}</span>
+                <span class="lsn-sb-author__desc">${escapeHtml(formatDate(article.created_at))}</span>
+            </div>
+        </div>`;
 }
+let tocScrollBound = false;
 
 async function renderConsoleLinks() {
     const el = document.getElementById('article-consoles');

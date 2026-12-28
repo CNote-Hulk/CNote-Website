@@ -22,86 +22,73 @@
     <link rel="manifest" href="../../manifest.json">
     <title id="article-doc-title">Article — Console Notebook</title>
     <link rel="stylesheet" href="../../css/main.css?v=20261126j">
-    <link rel="stylesheet" href="../../css/pages/lesson.css?v=20260909">
-    <link rel="stylesheet" href="../../css/pages/articles.css?v=20261228j">
+    <link rel="stylesheet" href="../../css/pages/lesson.css?v=20261215">
+    <link rel="stylesheet" href="../../css/pages/articles.css?v=20261228k">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body class="has-mbn">
+<body class="has-mbn lsn-page">
     <div id="navbar-placeholder"></div>
 
-    <div class="article-shell">
-        <aside class="article-sidebar" id="article-more">
-            <div class="sidebar-section">
-                <input type="search" class="article-sidebar__search" id="article-more-search" data-i18n="articles_more_search" data-i18n-attr="placeholder" placeholder="Search articles…" autocomplete="off">
-            </div>
-            <div class="sidebar-section">
-                <h3 data-i18n="articles_title">Articles</h3>
-                <a href="articles.html" class="sidebar-link"><span data-i18n="articles_more_all">All articles →</span></a>
-            </div>
-            <div class="sidebar-section">
-                <h3 data-i18n="articles_more_categories">Categories</h3>
-                <div id="article-more-cats"></div>
-            </div>
-            <div class="sidebar-section">
-                <h3 data-i18n="articles_more_title">More articles</h3>
-                <div id="article-more-list"></div>
-            </div>
-        </aside>
+    <div class="article-loading" id="article-loading" data-i18n="articles_loading">Loading…</div>
 
-    <main class="article-page">
-        <div class="container article-wide">
+    <div class="article-notfound" id="article-notfound" hidden>
+        <span class="article-notfound__icon">📰</span>
+        <h1 data-i18n="articles_notfound_title">Article not found</h1>
+        <a href="articles.html" data-i18n="articles_notfound_link">← Back to articles</a>
+    </div>
 
-            <div class="article-loading" id="article-loading" data-i18n="articles_loading">Loading…</div>
-
-            <div class="article-notfound" id="article-notfound" hidden>
-                <span class="article-notfound__icon">📰</span>
-                <h1 data-i18n="articles_notfound_title">Article not found</h1>
-                <a href="articles.html" data-i18n="articles_notfound_link">← Back to articles</a>
-            </div>
-
-            <article class="article-view article-layout" id="article-view" hidden>
-                <header class="article-hero">
-                    <div class="article-hero__text">
-                        <a href="articles.html" class="article-view__back" data-i18n="articles_back_link">← All articles</a>
-                        <div class="article-view__cat" id="article-category"></div>
-                        <h1 class="article-view__title" id="article-title"></h1>
-                        <div class="article-view__meta">
-                            <span id="article-author"></span> · <span id="article-date"></span> · <span id="article-views"></span>
-                        </div>
+    <div class="article-view" id="article-view" hidden>
+        <!-- Header across the page, like a lesson's -->
+        <section class="lsn-hero-section">
+            <header class="lsn-hero">
+                <div class="lsn-hero__inner">
+                    <div class="article-view__cat" id="article-category"></div>
+                    <h1 class="lsn-title" id="article-title"></h1>
+                    <div class="lsn-hero__meta">
+                        <span class="lsn-hero__meta-item" id="article-author"></span>
+                        <span class="lsn-hero__meta-item" id="article-date"></span>
+                        <span class="lsn-progress-indicator" id="article-views"></span>
                     </div>
-                    <img class="article-view__cover" id="article-cover" hidden alt="">
-                </header>
-
-                <div class="article-layout__main">
-                <div class="article-admin-actions" id="article-admin-actions" hidden>
-                    <button type="button" class="hub-btn hub-btn--secondary" id="article-edit-btn" data-i18n="articles_edit">✎ Edit</button>
-                    <button type="button" class="hub-btn hub-btn--secondary" id="article-delete-btn" data-i18n="articles_delete">🗑 Delete</button>
                 </div>
+            </header>
+        </section>
 
-                <div class="lsn-content" id="article-content"></div>
+        <div class="dashboard-shell lsn-dashboard">
+            <aside class="dashboard-sidebar lsn-sidebar">
+                <div class="lsn-sb-progress">
+                    <div class="lsn-sb-progress__label">
+                        <span data-i18n="articles_reading_progress">Reading progress</span>
+                        <span class="lsn-sb-progress__pct" id="lsn-scroll-pct">0%</span>
+                    </div>
+                    <div class="lsn-sb-progress__track"><div class="lsn-sb-progress__fill" id="lsn-scroll-fill"></div></div>
                 </div>
+                <div class="lsn-sb-toc" id="lsn-sb-toc">
+                    <span class="lsn-sb-section-label" data-i18n="articles_in_this">In this article</span>
+                    <div id="lsn-toc-list"></div>
+                </div>
+                <div class="lsn-sb-author" id="lsn-sb-author"></div>
+                <div class="lsn-course-nav" id="article-nav">
+                    <a href="articles.html" class="lsn-cnav-back">‹ <span data-i18n="articles_back_link">All articles</span></a>
+                    <input type="search" class="article-sidebar__search" id="article-more-search" data-i18n="articles_more_search" data-i18n-attr="placeholder" placeholder="Search articles…" autocomplete="off">
+                    <div id="article-nav-list"></div>
+                </div>
+            </aside>
 
-                <aside class="article-side">
-                    <section class="article-side__box">
-                        <h2 data-i18n="articles_side_published">Published</h2>
-                        <p class="article-side__date" id="article-side-date"></p>
-                        <p class="article-side__meta" id="article-side-meta"></p>
-                    </section>
-                    <nav class="article-side__box" id="article-toc-box" hidden>
-                        <h2 data-i18n="articles_side_chapters">Chapters</h2>
-                        <ol id="article-toc"></ol>
-                    </nav>
-                    <section class="article-side__box" id="article-refs-box" hidden>
-                        <h2 data-i18n="articles_side_references">References</h2>
-                        <ul id="article-refs"></ul>
-                    </section>
-                    <div class="article-view__consoles" id="article-consoles" hidden></div>
-                </aside>
-            </article>
-
+            <main class="dashboard-main lsn-main-wrapper">
+                <section class="lsn-content-section">
+                    <div class="lsn-article article-body">
+                        <img class="article-view__cover" id="article-cover" hidden alt="">
+                        <div class="article-admin-actions" id="article-admin-actions" hidden>
+                            <button type="button" class="hub-btn hub-btn--secondary" id="article-edit-btn" data-i18n="articles_edit">✎ Edit</button>
+                            <button type="button" class="hub-btn hub-btn--secondary" id="article-delete-btn" data-i18n="articles_delete">🗑 Delete</button>
+                        </div>
+                        <div class="lsn-content" id="article-content"></div>
+                        <div class="article-view__consoles" id="article-consoles" hidden></div>
+                    </div>
+                </section>
+            </main>
         </div>
-    </main>
     </div>
 
     <!-- Edit article modal (admin only) — same markup/classes as articles.html's create modal -->
@@ -151,8 +138,8 @@
     <div id="footer-placeholder"></div>
 
     <!-- Scripts -->
-    <script type="module" src="../../js/main.js?v=20261228h"></script>
-    <script type="module" src="../../js/pages/article.js?v=20261228i"></script>
+    <script type="module" src="../../js/main.js?v=20261228k"></script>
+    <script type="module" src="../../js/pages/article.js?v=20261228k"></script>
     <script src="/js/cookie-consent.js"></script>
     <script src="../js/components.js"></script>
 </body>
