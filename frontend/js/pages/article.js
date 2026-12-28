@@ -80,24 +80,22 @@ async function renderMore() {
         if (res.success) all = res.articles || [];
     } catch (_) { /* leave the lists empty */ }
     const others = all.filter(a => a.slug !== article.slug);
-    const empty = `<li class="article-more__empty">${escapeHtml(I18nModule.t('articles_more_empty'))}</li>`;
 
     function drawList() {
         const q = search.value.trim().toLowerCase();
-        const shown = others.filter(a => !q || `${a.title} ${a.excerpt || ''}`.toLowerCase().includes(q)).slice(0, 8);
+        const shown = others.filter(a => !q || `${a.title} ${a.excerpt || ''}`.toLowerCase().includes(q)).slice(0, 10);
         list.innerHTML = shown.length ? shown.map(a => `
-            <li><a href="article.html?slug=${encodeURIComponent(a.slug)}" class="article-more__item">
-                ${a.cover_image_url ? `<img src="${escapeHtml(a.cover_image_url)}" alt="" loading="lazy">` : ''}
-                <span><strong>${escapeHtml(a.title)}</strong>${categoryBadgeHtml(a.category)}</span>
-            </a></li>`).join('') : empty;
+            <a href="article.html?slug=${encodeURIComponent(a.slug)}" class="sidebar-link" title="${escapeHtml(a.title)}">
+                <span class="sidebar-link__text">${escapeHtml(a.title)}</span>
+            </a>`).join('') : `<span class="sidebar-empty">${escapeHtml(I18nModule.t('articles_more_empty'))}</span>`;
     }
     drawList();
     search.addEventListener('input', drawList);
 
     cats.innerHTML = ARTICLE_CATEGORIES.map(c => {
         const n = all.filter(a => a.category === c.id).length;
-        return `<li><a href="articles.html?category=${c.id}" class="${c.id === article.category ? 'is-active' : ''}">
-            <span>${escapeHtml(categoryLabel(c.id))}</span><em>${n}</em></a></li>`;
+        return `<a href="articles.html?category=${c.id}" class="sidebar-link${c.id === article.category ? ' active' : ''}">
+            <span class="sidebar-link__text">${escapeHtml(categoryLabel(c.id))}</span><em>${n}</em></a>`;
     }).join('');
 }
 

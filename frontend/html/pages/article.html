@@ -23,12 +23,31 @@
     <title id="article-doc-title">Article — Console Notebook</title>
     <link rel="stylesheet" href="../../css/main.css?v=20261126j">
     <link rel="stylesheet" href="../../css/pages/lesson.css?v=20260909">
-    <link rel="stylesheet" href="../../css/pages/articles.css?v=20261228h">
+    <link rel="stylesheet" href="../../css/pages/articles.css?v=20261228i">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body class="has-mbn">
     <div id="navbar-placeholder"></div>
+
+    <div class="article-shell">
+        <aside class="article-sidebar" id="article-more">
+            <div class="sidebar-section">
+                <input type="search" class="article-sidebar__search" id="article-more-search" data-i18n="articles_more_search" data-i18n-attr="placeholder" placeholder="Search articles…" autocomplete="off">
+            </div>
+            <div class="sidebar-section">
+                <h3 data-i18n="articles_title">Articles</h3>
+                <a href="articles.html" class="sidebar-link"><span data-i18n="articles_more_all">All articles →</span></a>
+            </div>
+            <div class="sidebar-section">
+                <h3 data-i18n="articles_more_categories">Categories</h3>
+                <div id="article-more-cats"></div>
+            </div>
+            <div class="sidebar-section">
+                <h3 data-i18n="articles_more_title">More articles</h3>
+                <div id="article-more-list"></div>
+            </div>
+        </aside>
 
     <main class="article-page">
         <div class="container article-wide">
@@ -53,19 +72,6 @@
                     </div>
                     <img class="article-view__cover" id="article-cover" hidden alt="">
                 </header>
-
-                <aside class="article-more" id="article-more">
-                    <section class="article-side__box">
-                        <h2 data-i18n="articles_more_title">More articles</h2>
-                        <input type="search" class="article-more__search" id="article-more-search" data-i18n="articles_more_search" data-i18n-attr="placeholder" placeholder="Search articles…" autocomplete="off">
-                        <ul class="article-more__list" id="article-more-list"></ul>
-                        <a href="articles.html" class="article-more__all" data-i18n="articles_more_all">All articles →</a>
-                    </section>
-                    <section class="article-side__box">
-                        <h2 data-i18n="articles_more_categories">Categories</h2>
-                        <ul class="article-more__cats" id="article-more-cats"></ul>
-                    </section>
-                </aside>
 
                 <div class="article-layout__main">
                 <div class="article-admin-actions" id="article-admin-actions" hidden>
@@ -96,6 +102,7 @@
 
         </div>
     </main>
+    </div>
 
     <!-- Edit article modal (admin only) — same markup/classes as articles.html's create modal -->
     <div class="article-modal-overlay" id="article-modal-overlay" hidden>
@@ -145,7 +152,7 @@
 
     <!-- Scripts -->
     <script type="module" src="../../js/main.js?v=20261228h"></script>
-    <script type="module" src="../../js/pages/article.js?v=20261228h"></script>
+    <script type="module" src="../../js/pages/article.js?v=20261228i"></script>
     <script src="/js/cookie-consent.js"></script>
     <script src="../js/components.js"></script>
 </body>

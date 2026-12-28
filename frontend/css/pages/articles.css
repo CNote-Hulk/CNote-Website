@@ -631,26 +631,34 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
 .articles-grid--preview .article-card__excerpt { font-size: 0.82rem; -webkit-line-clamp: 2; }
 @media (max-width: 900px) { .articles-grid--preview { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); } }
 
-/* ── Left sidebar: more articles, search, categories ───────── */
-.article-more { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; display: flex; flex-direction: column; gap: 16px; }
-.article-more__search { width: 100%; box-sizing: border-box; margin-bottom: 12px; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(255, 255, 255, 0.04); color: var(--text-light); font: inherit; font-size: 0.85rem; }
-.article-more__list, .article-more__cats { list-style: none; margin: 0; padding: 0; }
-.article-more__item { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; text-decoration: none; }
-.article-more__item img { width: 64px; height: 40px; flex: none; object-fit: cover; border-radius: 6px; }
-.article-more__item span { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.article-more__item strong { font-size: 0.85rem; line-height: 1.35; color: var(--text-light); font-weight: 600; }
-.article-more__item:hover strong { color: var(--accent-color); }
-.article-more__item .article-cat { font-size: 0.6rem; padding: 1px 8px; }
-.article-more__empty { color: var(--text-gray); font-size: 0.84rem; padding: 4px 0; }
-.article-more__all { display: inline-block; margin-top: 6px; font-size: 0.82rem; color: var(--text-gray); text-decoration: none; }
-.article-more__all:hover { color: var(--accent-color); }
-.article-more__cats a { display: flex; justify-content: space-between; padding: 7px 0; font-size: 0.86rem; color: var(--text-light); text-decoration: none; border-bottom: 1px dotted rgba(var(--accent-rgb), 0.15); }
-.article-more__cats a:hover, .article-more__cats a.is-active { color: var(--accent-color); }
-.article-more__cats em { font-style: normal; opacity: 0.6; }
-@media (max-width: 1180px) {
-    .article-layout:not([hidden]) { grid-template-columns: minmax(0, 1fr) 260px; }
-    .article-more { position: static; max-height: none; grid-column: 1 / -1; order: 3; }
+/* ── Left sidebar, same panel as home.html's dashboard sidebar ─────────── */
+.article-sidebar {
+    --text: #e7d4c4; --muted: #b1a294; --accent: var(--accent-color, #F5F0E8);
+    position: fixed; top: calc(var(--cn-nav-offset, 64px) + 10px); left: 10px; z-index: 100;
+    width: 280px; height: calc(100vh - var(--cn-nav-offset, 64px) - 20px);
+    padding: 24px 16px 10px; display: flex; flex-direction: column; overflow-y: auto;
+    background: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(var(--accent-rgb), 0.10); border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(2,6,20,0.55), inset -1px 0 0 rgba(255,255,255,0.03);
+    scrollbar-width: thin; scrollbar-color: var(--accent-color, #E06B58) transparent;
 }
+[data-theme="light"] .article-sidebar { --text: #111317; --muted: #6B7280; background: rgba(255,255,255,0.88); border-color: rgba(0,0,0,0.07); box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+.article-sidebar .sidebar-section { margin-bottom: 4px; }
+.article-sidebar .sidebar-section h3 { margin: 12px 0 4px; padding: 0 12px; color: var(--muted); font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.article-sidebar .sidebar-link { display: flex; align-items: center; gap: 10px; width: 100%; box-sizing: border-box; color: var(--muted); text-decoration: none; padding: 9px 12px; border-radius: 6px; border-left: 2px solid transparent; font-size: 0.82rem; font-weight: 500; transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease; }
+.article-sidebar .sidebar-link:hover { background: rgba(var(--accent-rgb), 0.08); color: var(--text); transform: translateX(2px); }
+.article-sidebar .sidebar-link.active { background: rgba(var(--accent-rgb), 0.14); color: var(--accent); border-left-color: var(--accent); padding-left: 10px; }
+.article-sidebar .sidebar-link__text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.article-sidebar .sidebar-link em { font-style: normal; opacity: 0.6; font-size: 0.75rem; }
+.article-sidebar .sidebar-empty { display: block; padding: 6px 12px; color: var(--muted); font-size: 0.8rem; }
+.article-sidebar__search { width: 100%; box-sizing: border-box; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(255,255,255,0.04); color: var(--text); font: inherit; font-size: 0.85rem; }
+
+/* The article sits beside the sidebar the way home's dashboard-main does. */
+.article-shell { min-height: 100vh; }
+.article-shell .article-page { margin-left: 300px; }
+.article-layout:not([hidden]) { max-width: 1040px; grid-template-columns: minmax(0, 1fr) 260px; }
 @media (max-width: 900px) {
-    .article-layout:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+    .article-sidebar { position: static; width: auto; height: auto; margin: 12px; }
+    .article-shell .article-page { margin-left: 0; }
 }
