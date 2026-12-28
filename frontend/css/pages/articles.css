@@ -662,3 +662,21 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
     .article-sidebar { position: static; width: auto; height: auto; margin: 12px; }
     .article-shell .article-page { margin-left: 0; }
 }
+
+/* ── Article page proportions (2026-12-28, after seeing it on the tablet) ──
+   The article was a narrow column floating in empty space. Now: one 1180px
+   block centred in the room beside the sidebar — hero across the top, text
+   column ≈ 75 characters wide, slim right column. */
+.article-shell .article-wide { padding: 0 32px; }
+.article-layout:not([hidden]) { max-width: 1180px; margin-inline: auto; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; }
+.article-view .lsn-content { max-width: none; }
+.article-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 480px); gap: 48px; padding: 28px 0 32px; margin-bottom: 8px; }
+.article-view .article-view__title { font-size: clamp(2rem, 3.2vw, 2.9rem); line-height: 1.15; }
+.article-view .article-hero .article-view__cover { aspect-ratio: 16 / 10; object-fit: cover; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+.article-view .art-fig--box { width: 210px; }
+.article-view .lsn-content h2 { margin-top: 2.2rem; }
+@media (max-width: 1100px) {
+    .article-shell .article-wide { padding: 0 20px; }
+    .article-layout:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+    .article-hero { grid-template-columns: minmax(0, 1fr); }
+}
