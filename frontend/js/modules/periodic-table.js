@@ -1,7 +1,7 @@
 // Floating periodic table for the chemistry and materials-science courses.
 // An edge tab (draggable up/down, position remembered) opens a bottom sheet with the
 // table; tapping an element shows its atomic mass = molar mass in g/mol.
-import { I18nModule } from './i18n.js?v=20261228';
+import { I18nModule } from './i18n.js?v=20261228h';
 import { ELEMENTS } from '../data/periodic-elements.js?v=20261227';
 
 const COURSES = ['chimie-generala', 'stiinta-materialelor'];

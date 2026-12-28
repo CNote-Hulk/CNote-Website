@@ -23,7 +23,7 @@
     <title id="article-doc-title">Article — Console Notebook</title>
     <link rel="stylesheet" href="../../css/main.css?v=20261126j">
     <link rel="stylesheet" href="../../css/pages/lesson.css?v=20260909">
-    <link rel="stylesheet" href="../../css/pages/articles.css?v=20261228g">
+    <link rel="stylesheet" href="../../css/pages/articles.css?v=20261228h">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
@@ -53,6 +53,19 @@
                     </div>
                     <img class="article-view__cover" id="article-cover" hidden alt="">
                 </header>
+
+                <aside class="article-more" id="article-more">
+                    <section class="article-side__box">
+                        <h2 data-i18n="articles_more_title">More articles</h2>
+                        <input type="search" class="article-more__search" id="article-more-search" data-i18n="articles_more_search" data-i18n-attr="placeholder" placeholder="Search articles…" autocomplete="off">
+                        <ul class="article-more__list" id="article-more-list"></ul>
+                        <a href="articles.html" class="article-more__all" data-i18n="articles_more_all">All articles →</a>
+                    </section>
+                    <section class="article-side__box">
+                        <h2 data-i18n="articles_more_categories">Categories</h2>
+                        <ul class="article-more__cats" id="article-more-cats"></ul>
+                    </section>
+                </aside>
 
                 <div class="article-layout__main">
                 <div class="article-admin-actions" id="article-admin-actions" hidden>
@@ -131,8 +144,8 @@
     <div id="footer-placeholder"></div>
 
     <!-- Scripts -->
-    <script type="module" src="../../js/main.js?v=20261228"></script>
-    <script type="module" src="../../js/pages/article.js?v=20261228"></script>
+    <script type="module" src="../../js/main.js?v=20261228h"></script>
+    <script type="module" src="../../js/pages/article.js?v=20261228h"></script>
     <script src="/js/cookie-consent.js"></script>
     <script src="../js/components.js"></script>
 </body>

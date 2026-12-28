@@ -2,7 +2,7 @@
  * Download page (/download, 2026-12-16) — the current CNote OS release for the PS2.
  * /api/downloads/cnote returns latest.json from the R2 bucket cnote-mods (see backend/routes/downloads.js).
  */
-import { I18nModule } from '../modules/i18n.js?v=20261228';
+import { I18nModule } from '../modules/i18n.js?v=20261228h';
 import { API_BASE_URL } from '../config.js';
 
 function formatSize(bytes) {

@@ -3,9 +3,9 @@
  * Admin sees Edit/Delete buttons (reusing the same modal markup as articles.js).
  */
 import { AuthModule } from '../modules/auth.js?v=20261005';
-import { I18nModule } from '../modules/i18n.js?v=20261228';
+import { I18nModule } from '../modules/i18n.js?v=20261228h';
 import { API_BASE_URL } from '../config.js';
-import { categoryBadgeHtml, fillCategorySelect, mountConsolePicker, loadConsoleNames } from '../modules/article-meta.js?v=20261126j';
+import { ARTICLE_CATEGORIES, categoryLabel, categoryBadgeHtml, fillCategorySelect, mountConsolePicker, loadConsoleNames } from '../modules/article-meta.js?v=20261126j';
 import { confirmModal } from '../utils/confirm-modal.js';
 
 async function api(method, path, body) {
@@ -60,11 +60,45 @@ async function loadArticle() {
         if (!res.success) { loadingEl.hidden = true; notfoundEl.hidden = false; return; }
         article = res.article;
         renderArticle();
+        renderMore();
     } catch (err) {
         console.error('Article load error:', err);
         loadingEl.hidden = true;
         notfoundEl.hidden = false;
     }
+}
+
+// Left sidebar: other articles (searchable, filtered in the browser), categories with counts.
+async function renderMore() {
+    const list = document.getElementById('article-more-list');
+    const cats = document.getElementById('article-more-cats');
+    const search = document.getElementById('article-more-search');
+    if (!list || !cats) return;
+    let all = [];
+    try {
+        const res = await api('GET', '/articles?limit=50');
+        if (res.success) all = res.articles || [];
+    } catch (_) { /* leave the lists empty */ }
+    const others = all.filter(a => a.slug !== article.slug);
+    const empty = `<li class="article-more__empty">${escapeHtml(I18nModule.t('articles_more_empty'))}</li>`;
+
+    function drawList() {
+        const q = search.value.trim().toLowerCase();
+        const shown = others.filter(a => !q || `${a.title} ${a.excerpt || ''}`.toLowerCase().includes(q)).slice(0, 8);
+        list.innerHTML = shown.length ? shown.map(a => `
+            <li><a href="article.html?slug=${encodeURIComponent(a.slug)}" class="article-more__item">
+                ${a.cover_image_url ? `<img src="${escapeHtml(a.cover_image_url)}" alt="" loading="lazy">` : ''}
+                <span><strong>${escapeHtml(a.title)}</strong>${categoryBadgeHtml(a.category)}</span>
+            </a></li>`).join('') : empty;
+    }
+    drawList();
+    search.addEventListener('input', drawList);
+
+    cats.innerHTML = ARTICLE_CATEGORIES.map(c => {
+        const n = all.filter(a => a.category === c.id).length;
+        return `<li><a href="articles.html?category=${c.id}" class="${c.id === article.category ? 'is-active' : ''}">
+            <span>${escapeHtml(categoryLabel(c.id))}</span><em>${n}</em></a></li>`;
+    }).join('');
 }
 
 function renderArticle() {

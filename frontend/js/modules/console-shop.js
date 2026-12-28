@@ -7,7 +7,7 @@
  * API: GET /api/shop/:consoleId (backend/routes/shop.js).
  */
 import { AuthModule } from './auth.js?v=20261005';
-import { I18nModule } from './i18n.js?v=20261228';
+import { I18nModule } from './i18n.js?v=20261228h';
 import { API_BASE_URL } from '../config.js';
 
 const t = key => I18nModule.t(key);
