@@ -4,7 +4,7 @@
 .ptw-tab {
     position: fixed; right: 0; z-index: 2500;
     width: 46px; height: 58px; padding: 0;
-    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0;
     background: var(--card-bg); color: var(--text-light);
     border: 1px solid var(--border-color); border-right: 0;
     border-radius: 12px 0 0 12px; box-shadow: -2px 2px 12px rgba(0, 0, 0, .35);
@@ -12,8 +12,7 @@
     font-family: inherit;
 }
 .ptw-tab:active { cursor: grabbing; }
-.ptw-tab__z { font-size: 10px; line-height: 1; color: var(--text-gray); }
-.ptw-tab__sym { font-size: 20px; font-weight: 700; line-height: 1; }
+.ptw-tab__ico { display: block; margin-bottom: 3px; }
 .ptw-tab__lbl { font-size: 8px; line-height: 1; color: var(--text-gray); text-transform: uppercase; letter-spacing: .04em; }
 .ptw-tab[hidden] { display: none; }
 

@@ -32,7 +32,7 @@ function ensureCss() {
     const link = document.createElement('link');
     link.id = 'ptw-css';
     link.rel = 'stylesheet';
-    link.href = new URL('../../css/components/periodic-table.css?v=20261227', import.meta.url).href;
+    link.href = new URL('../../css/components/periodic-table.css?v=20261228', import.meta.url).href;
     document.head.appendChild(link);
 }
 
@@ -148,7 +148,7 @@ export function initPeriodicTable() {
     tab = document.createElement('button');
     tab.type = 'button';
     tab.className = 'ptw-tab';
-    tab.innerHTML = '<span class="ptw-tab__z">26</span><span class="ptw-tab__sym">Fe</span><span class="ptw-tab__lbl"></span>';
+    tab.innerHTML = '<svg class="ptw-tab__ico" viewBox="0 0 24 12" width="26" height="13" fill="currentColor" aria-hidden="true"><rect x="0" y="0" width="2.4" height="2.4" rx=".5"/><rect x="21" y="0" width="2.4" height="2.4" rx=".5"/><rect x="0" y="3" width="2.4" height="2.4" rx=".5"/><rect x="3" y="3" width="2.4" height="2.4" rx=".5"/><rect x="18" y="3" width="2.4" height="2.4" rx=".5"/><rect x="21" y="3" width="2.4" height="2.4" rx=".5"/><rect x="0" y="6" width="2.4" height="2.4" rx=".5"/><rect x="3" y="6" width="2.4" height="2.4" rx=".5"/><rect x="9" y="6" width="2.4" height="2.4" rx=".5"/><rect x="12" y="6" width="2.4" height="2.4" rx=".5"/><rect x="15" y="6" width="2.4" height="2.4" rx=".5"/><rect x="18" y="6" width="2.4" height="2.4" rx=".5"/><rect x="21" y="6" width="2.4" height="2.4" rx=".5"/><rect x="0" y="9" width="2.4" height="2.4" rx=".5"/><rect x="3" y="9" width="2.4" height="2.4" rx=".5"/><rect x="9" y="9" width="2.4" height="2.4" rx=".5"/><rect x="12" y="9" width="2.4" height="2.4" rx=".5"/><rect x="15" y="9" width="2.4" height="2.4" rx=".5"/><rect x="18" y="9" width="2.4" height="2.4" rx=".5"/><rect x="21" y="9" width="2.4" height="2.4" rx=".5"/></svg><span class="ptw-tab__lbl"></span>';
 
     sheet = document.createElement('section');
     sheet.className = 'ptw-sheet';

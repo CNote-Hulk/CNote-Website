@@ -1,6 +1,6 @@
 import { AuthModule } from '../modules/auth.js?v=20261005';
 import { API_BASE_URL } from '../config.js';
-import { isPeriodicCourse, initPeriodicTable } from '../modules/periodic-table.js?v=20261227';
+import { isPeriodicCourse, initPeriodicTable } from '../modules/periodic-table.js?v=20261228';
 
 const params = new URLSearchParams(window.location.search);
 const lessonId = params.get('id');
