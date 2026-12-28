@@ -648,3 +648,37 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
 .article-view .lsn-hero__meta { margin-top: 4px; }
 .article-view .article-view__cat { margin-bottom: 10px; }
 .article-view [hidden], .article-view .lsn-sb-toc[hidden] { display: none !important; }
+
+/* ── Life in the article (2026-12-28) ─────────────────────────
+   Numbered chapters, a lead paragraph with a drop cap, a key-facts strip,
+   a big pull quote, photo-style tilted screenshots, a verdict box. */
+.article-view .lsn-content { counter-reset: chap; }
+.article-view .lsn-content h2 { counter-increment: chap; display: flex; align-items: center; gap: 14px; border-left: 0; padding-left: 0; font-size: 1.6rem; color: var(--text-light); }
+.article-view .lsn-content h2::before { content: counter(chap, decimal-leading-zero); font-family: var(--font-sans, 'DM Sans', sans-serif); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; color: var(--accent-color); background: rgba(var(--accent-rgb), 0.12); border: 1px solid rgba(var(--accent-rgb), 0.35); border-radius: 999px; padding: 3px 11px; }
+.article-view .lsn-content h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(var(--accent-rgb), 0.35), transparent); }
+.article-view .lsn-content > h2:first-child + p { font-size: 1.25rem; line-height: 1.7; color: var(--text-light); }
+.article-view .lsn-content > h2:first-child + p::first-letter { float: left; font-family: var(--font-serif, 'Playfair Display', serif); font-size: 4rem; line-height: 0.82; font-weight: 700; padding: 8px 12px 0 0; color: var(--accent-color); }
+
+.art-facts { clear: both; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 1.8rem 0 2.2rem; }
+.art-fact { display: flex; flex-direction: column; gap: 4px; padding: 16px 16px 14px; border-radius: 14px; border: 1px solid rgba(var(--accent-rgb), 0.22); background: linear-gradient(160deg, rgba(var(--accent-rgb), 0.12), rgba(var(--accent-rgb), 0.03)); }
+.art-fact b { font-family: var(--font-serif, 'Playfair Display', serif); font-size: 1.55rem; line-height: 1.1; color: var(--accent-color); }
+.art-fact span { font-size: 0.78rem; line-height: 1.35; color: var(--text-gray); }
+
+.article-view .art-quote { clear: both; position: relative; margin: 2.4rem 0; padding: 26px 30px 24px 34px; border-left: 4px solid var(--accent-color); border-radius: 0 16px 16px 0; background: linear-gradient(90deg, rgba(var(--accent-rgb), 0.12), transparent 85%); font-family: var(--font-serif, 'Playfair Display', serif); font-size: 1.45rem; line-height: 1.5; font-style: italic; color: var(--text-light); }
+.article-view .art-quote::before { content: "“"; position: absolute; left: 10px; top: -6px; font-size: 4rem; line-height: 1; color: var(--accent-color); opacity: 0.5; }
+.article-view .art-quote cite { display: block; margin-top: 12px; font-family: var(--font-sans, 'DM Sans', sans-serif); font-size: 0.85rem; font-style: normal; color: var(--text-gray); }
+
+.article-view .art-fig img { padding: 6px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(var(--accent-rgb), 0.28); border-radius: 12px; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45); box-sizing: border-box; }
+.article-view .art-fig { transition: transform 0.25s ease; }
+.article-view .art-fig--left { transform: rotate(-1deg); }
+.article-view .art-fig--right { transform: rotate(1deg); }
+.article-view .art-pair .art-fig:first-child { transform: rotate(-0.8deg); }
+.article-view .art-pair .art-fig:last-child { transform: rotate(0.8deg); }
+.article-view .art-fig:hover { transform: rotate(0) scale(1.01); }
+.article-view .art-fig--box img { aspect-ratio: auto; }
+.article-view .art-fig figcaption::before { content: "▸ "; color: var(--accent-color); }
+
+.article-view .art-verdict { clear: both; margin: 1.4rem 0 0; padding: 22px 28px 8px; border-radius: 18px; border: 1px solid rgba(var(--accent-rgb), 0.35); background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.18), rgba(var(--accent-rgb), 0.04)); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); }
+.article-view .art-verdict__label { display: inline-block; margin-bottom: 8px; padding: 3px 12px; border-radius: 999px; background: var(--accent-color); color: var(--primary-color, #111); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
+.article-view .art-verdict p { font-size: 1.15rem; line-height: 1.7; color: var(--text-light); }
+@media (max-width: 640px) { .article-view .lsn-content h2 { font-size: 1.3rem; } .article-view .art-quote { font-size: 1.15rem; padding: 20px 20px 18px 24px; } .article-view .art-fig--left, .article-view .art-fig--right { transform: none; } }
