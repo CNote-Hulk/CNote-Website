@@ -416,3 +416,4 @@ Nothing breaks if the app stays as it is (Gson ignores unknown JSON fields; ever
 - 2026-12-28: pagina de articol pe coloana de 1200px a site-ului, antet ca la console, poze doar pe dreapta; pe Home articolele sunt rânduri compacte. De confirmat de Andrei pe live.
 
 - 2026-12-28: home articles preview back to box cards (3-col grid); the compact-row override was removed from articles.css (`?v=20261228d`). Article page layout under review with Andrei.
+- 2026-12-28: article page reworked editorial-style (720px reading column + slim sidebar, screenshots full column width at 16:9, box art floats small); home articles card is a small box (200-236px). Cars article (id 2) rewritten in the DB: "Introduction" heading, figures after their paragraphs, captions from what the screenshots show, 16:9 crops (`*-16x9.webp`; originals kept). Backup of the old content: /root/Projects/CNote-Website/scripts/cars-backup.html. `articles.css?v=20261228e`.
