@@ -597,3 +597,33 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
     .article-view .art-fig--right, .article-view .art-fig--left { float: none; width: 100%; margin-left: 0; }
     .article-view .art-fig--box { width: 70%; margin-inline: auto; }
 }
+
+/* ── Editorial article (2026-12-28) ───────────────────────────
+   One readable column (~70 characters a line) beside a slim sidebar; every
+   screenshot full column width at the same 16:9 frame, caption underneath;
+   only the box art floats, small, like an infobox. Later rules win over the
+   older float layout above. */
+.article-layout:not([hidden]) { max-width: 1080px; margin-inline: auto; grid-template-columns: minmax(0, 1fr) 280px; }
+.article-view .lsn-content { max-width: 720px; }
+.article-view .lsn-content > p { text-align: left; }
+.article-view .art-fig,
+.article-view .art-fig--left,
+.article-view .art-fig--right { float: none; clear: both; width: 100%; margin: 1.6em 0; }
+.article-view .art-fig img { aspect-ratio: 16 / 9; object-fit: cover; height: auto; }
+.article-view .art-fig figcaption { margin-top: 10px; padding-left: 12px; border-left: 2px solid var(--accent-color); text-align: left; font-size: 0.84rem; line-height: 1.5; }
+.article-view .art-fig--box { float: right; width: 190px; margin: 0.3em 0 1em 28px; }
+.article-view .art-fig--box img { aspect-ratio: auto; object-fit: initial; }
+.article-view .art-pair { grid-template-columns: 1fr 1fr; gap: 16px; margin: 1.6em 0; }
+.article-view .art-pair .art-fig { margin: 0; }
+@media (max-width: 640px) {
+    .article-view .art-fig--box { width: 38%; margin-left: 18px; }
+    .article-view .art-pair { grid-template-columns: 1fr; gap: 24px; }
+}
+
+/* Home preview: a small box card, not a third of the screen. */
+.articles-grid--preview { grid-template-columns: repeat(auto-fill, minmax(200px, 236px)); }
+.articles-grid--preview .article-card__cover { aspect-ratio: 16 / 9; }
+.articles-grid--preview .article-card__body { padding: 12px 14px 14px; gap: 6px; }
+.articles-grid--preview .article-card__title { font-size: 0.95rem; }
+.articles-grid--preview .article-card__excerpt { font-size: 0.82rem; -webkit-line-clamp: 2; }
+@media (max-width: 900px) { .articles-grid--preview { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); } }
