@@ -598,7 +598,7 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
     .article-view .art-fig--box { width: 70%; margin-inline: auto; }
 }
 
-/* ── Editorial article (2026-12-28) ───────────────────────────
+/* ── Editorial article (2026-12-28; screenshots are all 16:10 originals) ───────────────────────────
    One readable column (~70 characters a line) beside a slim sidebar; every
    screenshot full column width at the same 16:9 frame, caption underneath;
    only the box art floats, small, like an infobox. Later rules win over the
@@ -611,7 +611,7 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
 .article-view .art-fig--right { width: 46%; margin-top: 0.4em; margin-bottom: 1em; }
 .article-view .art-fig--right { float: right; margin-left: 26px; }
 .article-view .art-fig--left { float: left; margin-right: 26px; }
-.article-view .art-fig img { aspect-ratio: 16 / 9; object-fit: cover; height: auto; }
+.article-view .art-fig img { aspect-ratio: 16 / 10; object-fit: cover; height: auto; }
 .article-view .art-fig figcaption { margin-top: 10px; padding-left: 12px; border-left: 2px solid var(--accent-color); text-align: left; font-size: 0.84rem; line-height: 1.5; }
 .article-view .art-fig--box { float: right; width: 190px; margin: 0.3em 0 1em 28px; }
 .article-view .art-fig--box img { aspect-ratio: auto; object-fit: initial; }

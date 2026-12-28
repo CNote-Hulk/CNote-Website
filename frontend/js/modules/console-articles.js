@@ -14,7 +14,7 @@ import { API_BASE_URL } from '../config.js';
 import { ARTICLE_CATEGORIES, categoryLabel, categoryBadgeHtml } from './article-meta.js?v=20261126j';
 
 const PER_TAB = 6;
-const ARTICLES_CSS = '/css/pages/articles.css?v=20261228f';
+const ARTICLES_CSS = '/css/pages/articles.css?v=20261228g';
 
 function escapeHtml(str) {
     const div = document.createElement('div');
