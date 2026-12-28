@@ -414,3 +414,5 @@ Nothing breaks if the app stays as it is (Gson ignores unknown JSON fields; ever
 **2026-12-28 (2):** pagina de articol pe toată lățimea, bară în dreapta (data, capitole, referințe, console), text ca la paginile de console; reparat fereastra de editare care apărea singură (`hidden` suprascris de `display:flex`).
 
 - 2026-12-28: pagina de articol pe coloana de 1200px a site-ului, antet ca la console, poze doar pe dreapta; pe Home articolele sunt rânduri compacte. De confirmat de Andrei pe live.
+
+- 2026-12-28: home articles preview back to box cards (3-col grid); the compact-row override was removed from articles.css (`?v=20261228d`). Article page layout under review with Andrei.

@@ -597,10 +597,3 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
     .article-view .art-fig--right, .article-view .art-fig--left { float: none; width: 100%; margin-left: 0; }
     .article-view .art-fig--box { width: 70%; margin-inline: auto; }
 }
-
-/* Home preview: one compact row per article, like the dashboard's other cards. */
-.articles-grid--preview { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-.articles-grid--preview .article-card { flex-direction: row; align-items: center; }
-.articles-grid--preview .article-card__cover { width: 168px; flex: 0 0 168px; aspect-ratio: 16 / 10; }
-.articles-grid--preview .article-card__body { min-width: 0; justify-content: center; }
-@media (max-width: 520px) { .articles-grid--preview .article-card__cover { width: 104px; flex-basis: 104px; } .articles-grid--preview .article-card__excerpt { display: none; } }
