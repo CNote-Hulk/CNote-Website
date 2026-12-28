@@ -322,3 +322,5 @@ Complete file index for this repository (509 files, excluding `node_modules/`, `
 - STATUS.md — current-state snapshot (done/in-progress/next/open problems), separate from this file's complete file map; update whenever the project's state changes meaningfully, not on every commit
 
 - **Articole (2026-12-28):** `frontend/assets/images/articles/<slug-scurt>/*.webp` = pozele articolelor puse direct în site (ex. `cars-2006/`); `articles.css` are `.art-fig` (`--left`/`--right`/`--box`) și `.art-pair` pentru poze lângă text; `routes/articles.js` lasă `cover_image_key` ca URL dacă începe cu `https://consolenotebook.com/assets/`.
+
+- **Pagina de articol (2026-12-28):** `article.html` = text + `aside.article-side`; capitolele se fac din `h2`, iar secțiunea „Sources” din conținut e mutată în bară (`renderSidebar()` în `js/pages/article.js`).

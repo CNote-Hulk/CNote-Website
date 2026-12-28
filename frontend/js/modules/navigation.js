@@ -4,7 +4,7 @@
  */
 
 import { DOMUtils } from '../utils/dom.js';
-import { I18nModule } from './i18n.js?v=20261227b';
+import { I18nModule } from './i18n.js?v=20261228';
 
 export const NavigationModule = {
     init() {

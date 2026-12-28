@@ -3,7 +3,7 @@
  * Admin sees Edit/Delete buttons (reusing the same modal markup as articles.js).
  */
 import { AuthModule } from '../modules/auth.js?v=20261005';
-import { I18nModule } from '../modules/i18n.js?v=20261227b';
+import { I18nModule } from '../modules/i18n.js?v=20261228';
 import { API_BASE_URL } from '../config.js';
 import { categoryBadgeHtml, fillCategorySelect, mountConsolePicker, loadConsoleNames } from '../modules/article-meta.js?v=20261126j';
 import { confirmModal } from '../utils/confirm-modal.js';
@@ -95,6 +95,7 @@ function renderArticle() {
     document.getElementById('article-date').textContent = formatDate(article.created_at);
     document.getElementById('article-views').textContent = `${article.views} ${I18nModule.t('articles_views_label') || 'views'}`;
     document.getElementById('article-content').innerHTML = article.content_html;
+    renderSidebar();
 
     // Category pill above the title; a speculation also says plainly it is unconfirmed.
     const catEl = document.getElementById('article-category');
@@ -111,6 +112,39 @@ function renderArticle() {
             document.getElementById('article-title').after(badge);
         }
     }
+}
+
+// Right-hand column: date, chapters (the content's h2s) and references. A closing
+// "Sources" heading + list in the content moves here instead of showing twice.
+function renderSidebar() {
+    const content = document.getElementById('article-content');
+    document.getElementById('article-side-date').textContent = formatDate(article.created_at);
+    document.getElementById('article-side-meta').textContent =
+        `${article.author_name} · ${article.views} ${I18nModule.t('articles_views_label') || 'views'}`;
+
+    const refs = document.getElementById('article-refs');
+    refs.innerHTML = '';
+    const sources = [...content.querySelectorAll('h2')].find(h => /^(sources|references|surse|referin)/i.test(h.textContent.trim()));
+    if (sources && sources.nextElementSibling?.matches('ul, ol')) {
+        const list = sources.nextElementSibling;
+        refs.append(...list.children);
+        list.remove();
+        sources.remove();
+    }
+    document.getElementById('article-refs-box').hidden = !refs.children.length;
+
+    const toc = document.getElementById('article-toc');
+    toc.innerHTML = '';
+    content.querySelectorAll('h2').forEach((heading, i) => {
+        heading.id = `chapter-${i + 1}`;
+        const link = document.createElement('a');
+        link.href = `#chapter-${i + 1}`;
+        link.textContent = heading.textContent;
+        const item = document.createElement('li');
+        item.append(link);
+        toc.append(item);
+    });
+    document.getElementById('article-toc-box').hidden = !toc.children.length;
 }
 
 async function renderConsoleLinks() {

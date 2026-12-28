@@ -540,3 +540,40 @@
     .article-view .art-pair { grid-template-columns: 1fr; gap: 0; }
 }
 .article-view .lsn-content a { color: var(--accent-color); }
+
+/* `display: flex` on the overlay would beat the `hidden` attribute and leave the
+   edit modal open on page load, with X and Cancel doing nothing. */
+.article-modal-overlay[hidden] { display: none; }
+
+/* ── Article page: full width, sidebar on the right ─────── */
+.article-wide { padding: 0 clamp(16px, 3vw, 48px); }
+.article-layout:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: clamp(24px, 3vw, 48px); align-items: start; }
+.article-side { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; display: flex; flex-direction: column; gap: 16px; }
+.article-side__box { border: 1px solid rgba(var(--accent-rgb), 0.18); border-radius: 12px; padding: 16px 18px; }
+.article-side__box[hidden] { display: none; }
+.article-side__box h2 { margin: 0 0 10px; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent-color); }
+.article-side__date { margin: 0; font-size: 1.1rem; font-weight: 700; color: var(--text-light); }
+.article-side__meta { margin: 4px 0 0; font-size: 0.85rem; color: var(--text-gray); }
+.article-side ol, .article-side ul { margin: 0; padding-left: 1.2em; }
+.article-side li { margin-bottom: 8px; line-height: 1.45; color: var(--text-gray); overflow-wrap: anywhere; }
+.article-side a { color: var(--text-light); text-decoration: none; }
+.article-side a:hover { color: var(--accent-color); text-decoration: underline; }
+.article-view .lsn-content h2 { scroll-margin-top: 90px; }
+.article-view .article-view__cover { max-height: 520px; }
+
+@media (min-width: 1100px) {
+    .article-view .art-fig--right, .article-view .art-fig--left { width: 46%; }
+    .article-view .art-fig--box { width: 28%; }
+}
+@media (max-width: 900px) {
+    .article-layout:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+    .article-side { position: static; max-height: none; }
+}
+
+/* Same trap for every other `hidden` element here (admin buttons showed to everyone). */
+.article-page [hidden], .articles-page [hidden] { display: none !important; }
+/* Article text set like a console page's history text. */
+.article-view .lsn-content > p { text-align: justify; font-size: 1.05rem; line-height: 1.85; margin-bottom: 1.2rem; }
+
+/* `overflow-x: hidden` on body makes it a scroll box, which stops `position: sticky`; `clip` does not. */
+html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y: visible; }

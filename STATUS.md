@@ -410,3 +410,5 @@ Nothing breaks if the app stays as it is (Gson ignores unknown JSON fields; ever
 - Atenție: sursele cursului (`facultate/`, generatorul de figuri) nu sunt pe mașina asta; dacă `node load.js algebra` se rulează de pe cealaltă mașină, rescrie lecțiile cu vechiul aranjament. Generatorul de acolo trebuie corectat la fel.
 
 - 2026-12-28: periodic-table tab now shows a table glyph (was a fixed 'Fe'); ~17 chemistry/materials lessons got full step-by-step arithmetic in worked examples (photon energy, calorimetry, diffusion, solidification…) — patched in the DB only; sources on the other machine still have the short versions.
+
+**2026-12-28 (2):** pagina de articol pe toată lățimea, bară în dreapta (data, capitole, referințe, console), text ca la paginile de console; reparat fereastra de editare care apărea singură (`hidden` suprascris de `display:flex`).
