@@ -126,6 +126,11 @@ function renderArticle() {
     document.getElementById('article-date').textContent = formatDate(article.created_at);
     document.getElementById('article-views').textContent = `${article.views} ${I18nModule.t('articles_views_label') || 'views'}`;
     document.getElementById('article-content').innerHTML = article.content_html;
+    // The key-facts box floats right inside the text: put it before the lead paragraph so the text wraps around it.
+    const contentEl = document.getElementById('article-content');
+    const factsEl = contentEl.querySelector('.art-facts');
+    const leadEl = contentEl.querySelector(':scope > h2:first-child ~ p');
+    if (factsEl && leadEl) leadEl.before(factsEl);
     renderSidebar();
 
     // Category pill above the title; a speculation also says plainly it is unconfirmed.

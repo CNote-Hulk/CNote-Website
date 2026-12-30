@@ -324,3 +324,5 @@ Complete file index for this repository (509 files, excluding `node_modules/`, `
 - **Articole (2026-12-28):** `frontend/assets/images/articles/<slug-scurt>/*.webp` = pozele articolelor puse direct în site (ex. `cars-2006/`); `articles.css` are `.art-fig` (`--left`/`--right`/`--box`) și `.art-pair` pentru poze lângă text; `routes/articles.js` lasă `cover_image_key` ca URL dacă începe cu `https://consolenotebook.com/assets/`.
 
 - **Pagina de articol (2026-12-28):** `article.html` = text + `aside.article-side`; capitolele se fac din `h2`, iar secțiunea „Sources” din conținut e mutată în bară (`renderSidebar()` în `js/pages/article.js`).
+
+- **Casetele cu date din articol (2026-12-30):** `.art-facts` plutește pe dreapta în text (300px, 2 coloane), iar `article.js` o mută înaintea primului paragraf ca textul să curgă pe lângă ea; sub 800px devine bandă pe toată lățimea.
