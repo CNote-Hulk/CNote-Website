@@ -691,3 +691,8 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
 .article-view .art-fig--left, .article-view .art-fig--right { width: 440px; max-width: 46%; }
 .article-view .art-fig--box { float: left; width: 190px; max-width: none; margin: 0.3em 28px 1em 0; transform: rotate(-1deg); }
 @media (max-width: 640px) { .article-view .art-fig--left, .article-view .art-fig--right { width: 100%; max-width: none; } .article-view .art-fig--box { width: 38%; } }
+
+/* No forced clearing: a figure must sit beside the text, not push everything below the previous one (2026-12-30). */
+.article-view .art-fig, .article-view .art-fig--left, .article-view .art-fig--right, .article-view .art-fig--box { clear: none; }
+.article-view .lsn-content h2 { clear: none; }
+.article-view .lsn-content .art-fig--left, .article-view .lsn-content .art-fig--right, .article-view .lsn-content .art-fig--box { margin-top: 0.4em; margin-bottom: 1em; }
