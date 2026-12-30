@@ -131,6 +131,12 @@ function renderArticle() {
     const factsEl = contentEl.querySelector('.art-facts');
     const leadEl = contentEl.querySelector(':scope > h2:first-child ~ p');
     if (factsEl && leadEl) leadEl.before(factsEl);
+    // A small box-art cover goes to the start of its chapter, on the left, so it never hangs alone under the text.
+    contentEl.querySelectorAll('.art-fig--box').forEach(fig => {
+        let h = fig.previousElementSibling;
+        while (h && h.tagName !== 'H2') h = h.previousElementSibling;
+        if (h) h.after(fig);
+    });
     renderSidebar();
 
     // Category pill above the title; a speculation also says plainly it is unconfirmed.

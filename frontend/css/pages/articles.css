@@ -686,3 +686,8 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
 .article-view .art-verdict__label { display: inline-block; margin-bottom: 8px; padding: 3px 12px; border-radius: 999px; background: var(--accent-color); color: var(--primary-color, #111); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
 .article-view .art-verdict p { font-size: 1.15rem; line-height: 1.7; color: var(--text-light); }
 @media (max-width: 640px) { .article-view .lsn-content h2 { font-size: 1.3rem; } .article-view .art-quote { font-size: 1.15rem; padding: 20px 20px 18px 24px; } .article-view .art-fig--left, .article-view .art-fig--right { transform: none; } }
+
+/* Figures keep a fixed size now that the text column is full width (2026-12-30). */
+.article-view .art-fig--left, .article-view .art-fig--right { width: 440px; max-width: 46%; }
+.article-view .art-fig--box { float: left; width: 190px; max-width: none; margin: 0.3em 28px 1em 0; transform: rotate(-1deg); }
+@media (max-width: 640px) { .article-view .art-fig--left, .article-view .art-fig--right { width: 100%; max-width: none; } .article-view .art-fig--box { width: 38%; } }
