@@ -699,3 +699,5 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
 .article-view .lsn-content:has(.art-facts) > h2:nth-of-type(2) { clear: none; }
 .article-view .lsn-content .art-fig--left, .article-view .lsn-content .art-fig--right, .article-view .lsn-content .art-fig--box { margin-top: 0.4em; margin-bottom: 1em; }
 .article-view .art-fig--left, .article-view .art-fig--right { width: 380px; }
+.article-view .lsn-content .art-fig--box { width: 190px; }
+.article-view .lsn-content .art-fig--box { float: left; clear: left; margin-left: 0; margin-right: 28px; }
