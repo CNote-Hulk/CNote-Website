@@ -634,7 +634,7 @@ html:has(.article-page), body:has(.article-page) { overflow-x: clip; overflow-y:
 /* ── Article page on the lesson layout (2026-12-28) ──────────────────
    Header + sidebar + content come from lesson.css (lsn-*); only the article
    bits live here. Text stays a readable width, left-aligned like a lesson. */
-.article-view .article-body { max-width: 1040px; }
+.article-view .article-body { max-width: none; }
 .article-view .article-body .lsn-content { max-width: none; }
 .article-view .lsn-hero-section { padding-top: calc(var(--cn-nav-offset, 64px) + 36px); }
 .article-view .article-hero-inner { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: 48px; align-items: center; }
